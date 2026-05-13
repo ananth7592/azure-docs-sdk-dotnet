@@ -1,7 +1,7 @@
 {
   "Name": "Azure.AI.Projects.Agents",
-  "Version": "2.1.0-beta.1",
-  "DevVersion": null,
+  "Version": "2.1.0-alpha.20260513.1",
+  "DevVersion": "2.1.0-alpha.20260513.1",
   "DirectoryPath": "sdk/ai/Azure.AI.Projects.Agents",
   "ServiceDirectory": "ai",
   "ReadMePath": "sdk/ai/Azure.AI.Projects.Agents/README.md",
@@ -10,14 +10,14 @@
   "SdkType": "client",
   "IsNewSdk": true,
   "ArtifactName": "Azure.AI.Projects.Agents",
-  "ReleaseStatus": "2026-04-21",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "AzureAIProjectsAgents",
     "triggeringPaths": [
       "/sdk/ai/ci.projects.yml"
     ],
+    "safeName": "AzureAIProjectsAgents",
     "name": "Azure.AI.Projects.Agents"
   },
   "CIParameters": {
@@ -26,6 +26,7 @@
   },
   "SpecProjectPath": "specification/ai-foundry/data-plane/Foundry/src/sdk-projects-agents",
   "Namespaces": [
-    "Azure.AI.Projects.Agents"
+    "Azure.AI.Projects.Agents",
+    "OpenAI"
   ]
 }
