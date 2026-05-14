@@ -360,10 +360,7 @@
       href: ~/api/overview/azure/{moniker}/microsoft.azure.webjobs.extensions.authenticationevents-readme.md
       children:
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.Framework
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Actions
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Data
   - name: Authorization
     href: ~/api/overview/azure/{moniker}/authorization.md
     landingPageType: Service
@@ -728,7 +725,6 @@
       href: ~/api/overview/azure/{moniker}/ai.language.questionanswering.inference-readme.md
       children:
       - Azure.AI.Language.QuestionAnswering.Inference
-      - Microsoft.Extensions.Azure
     - name: Language Text
       href: ~/api/overview/azure/{moniker}/ai.language.text-readme.md
       children:
@@ -2550,6 +2546,10 @@
       href: ~/api/overview/azure/{moniker}/iot.modelsrepository-readme.md
       children:
       - Azure.IoT.ModelsRepository
+    - name: Time Series Insights
+      href: ~/api/overview/azure/{moniker}/iot.timeseriesinsights-readme.md
+      children:
+      - Azure.IoT.TimeSeriesInsights
     - name: Microsoft.Azure.Devices
       href: ~/api/overview/azure/{moniker}/microsoft.azure.devices-readme.md
       children:
@@ -3433,7 +3433,31 @@
         - Microsoft.WindowsAzure.Management.Monitoring.Metrics.Models
         - Microsoft.WindowsAzure.Management.Monitoring.Models
         - Microsoft.WindowsAzure.Management.Monitoring.Utilities
-  - name: Mysql
+  - name: Monitor.Pipelinegroups
+    href: ~/api/overview/azure/{moniker}/monitor.pipelinegroups.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Monitor.Pipelinegroups
+        href: ~/api/overview/azure/{moniker}/resourcemanager.monitor.pipelinegroups-readme.md
+        children:
+        - Azure.ResourceManager.Monitor.PipelineGroups
+        - Azure.ResourceManager.Monitor.PipelineGroups.Mocking
+        - Azure.ResourceManager.Monitor.PipelineGroups.Models
+  - name: Monitor.Slis
+    href: ~/api/overview/azure/{moniker}/monitor.slis.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Monitor.Slis
+        href: ~/api/overview/azure/{moniker}/resourcemanager.monitor.slis-readme.md
+        children:
+        - Azure.ResourceManager.Monitor.Slis
+        - Azure.ResourceManager.Monitor.Slis.Mocking
+        - Azure.ResourceManager.Monitor.Slis.Models
+  - name: MySQL
     href: ~/api/overview/azure/{moniker}/mysql.md
     landingPageType: Service
     items:
@@ -5522,6 +5546,7 @@
       href: ~/api/overview/azure/{moniker}/ai.projects.agents-readme.md
       children:
       - Azure.AI.Projects.Agents
+      - OpenAI
     - name: unknown
       href: ~/api/overview/azure/{moniker}/microsoft.azure.postgresql.auth-readme.md
       children:
