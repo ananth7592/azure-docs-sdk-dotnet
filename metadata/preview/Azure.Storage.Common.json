@@ -1,7 +1,7 @@
 {
   "Name": "Azure.Storage.Common",
-  "Version": "12.28.0-alpha.20260515.1",
-  "DevVersion": "12.28.0-alpha.20260515.1",
+  "Version": "12.28.0-alpha.20260515.2",
+  "DevVersion": "12.28.0-alpha.20260515.2",
   "DirectoryPath": "sdk/storage/Azure.Storage.Common",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/Azure.Storage.Common/README.md",
@@ -14,12 +14,12 @@
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "AzureStorageCommon",
-    "skipSmokeTests": true,
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
-    "name": "Azure.Storage.Common"
+    "skipSmokeTests": true,
+    "name": "Azure.Storage.Common",
+    "safeName": "AzureStorageCommon"
   },
   "CIParameters": {
     "CIMatrixConfigs": [],

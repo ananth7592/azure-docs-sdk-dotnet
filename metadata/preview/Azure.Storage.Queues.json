@@ -1,7 +1,7 @@
 {
   "Name": "Azure.Storage.Queues",
-  "Version": "12.27.0-alpha.20260515.1",
-  "DevVersion": "12.27.0-alpha.20260515.1",
+  "Version": "12.27.0-alpha.20260515.2",
+  "DevVersion": "12.27.0-alpha.20260515.2",
   "DirectoryPath": "sdk/storage/Azure.Storage.Queues",
   "ServiceDirectory": "storage",
   "ReadMePath": "sdk/storage/Azure.Storage.Queues/README.md",
@@ -14,12 +14,12 @@
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "AzureStorageQueues",
-    "skipSmokeTests": true,
     "triggeringPaths": [
       "/sdk/storage/ci.yml"
     ],
-    "name": "Azure.Storage.Queues"
+    "skipSmokeTests": true,
+    "name": "Azure.Storage.Queues",
+    "safeName": "AzureStorageQueues"
   },
   "CIParameters": {
     "CIMatrixConfigs": [],
