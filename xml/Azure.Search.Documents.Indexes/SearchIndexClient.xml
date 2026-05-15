@@ -17,6 +17,7 @@
     <AssemblyVersion>11.7.0.0</AssemblyVersion>
     <AssemblyVersion>11.8.0.0</AssemblyVersion>
     <AssemblyVersion>12.0.0.0</AssemblyVersion>
+    <AssemblyVersion>12.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -35,8 +36,8 @@
       <MemberType>Constructor</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
@@ -56,9 +57,10 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
-        <Parameter Name="settings" Type="Azure.Search.Documents.Indexes.SearchIndexClientSettings" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="settings" Type="Azure.Search.Documents.Indexes.SearchIndexClientSettings" />
       </Parameters>
       <Docs>
         <param name="settings"> The settings for SearchIndexClient. </param>
@@ -75,8 +77,8 @@
       <MemberType>Constructor</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
@@ -106,8 +108,8 @@
       <MemberType>Constructor</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
@@ -136,8 +138,8 @@
       <MemberType>Constructor</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
@@ -169,8 +171,8 @@
       <MemberType>Constructor</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
         <Parameter Name="endpoint" Type="System.Uri" />
@@ -202,14 +204,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -236,8 +239,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;System.Collections.Generic.IReadOnlyList&lt;Azure.Search.Documents.Indexes.Models.AnalyzedTokenInfo&gt;&gt;</ReturnType>
@@ -272,14 +275,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -306,8 +310,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;System.Collections.Generic.IReadOnlyList&lt;Azure.Search.Documents.Indexes.Models.AnalyzedTokenInfo&gt;&gt;&gt;</ReturnType>
@@ -342,13 +346,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -372,8 +377,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;</ReturnType>
@@ -404,13 +409,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -434,8 +440,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt;</ReturnType>
@@ -466,13 +472,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -496,8 +503,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;</ReturnType>
@@ -530,13 +537,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -560,8 +568,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;&gt;</ReturnType>
@@ -594,13 +602,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -616,32 +625,26 @@
       </Docs>
     </Member>
     <Member MemberName="CreateKnowledgeBase">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.CreateKnowledgeBase(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateKnowledgeBase (knowledgeBase As KnowledgeBase, Optional cancellationToken As CancellationToken = Nothing) As Response(Of KnowledgeBase)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="abstract member CreateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&#xA;override this.CreateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;" Usage="searchIndexClient.CreateKnowledgeBase (knowledgeBase, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateKnowledgeBase (KnowledgeBase As KnowledgeBase, Optional cancellationToken As CancellationToken = Nothing) As Response(Of KnowledgeBase)" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member CreateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&#xA;override this.CreateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;" Usage="searchIndexClient.CreateKnowledgeBase (KnowledgeBase, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateKnowledgeBase (knowledgeBase As KnowledgeBase, Optional cancellationToken As CancellationToken = Nothing) As Response(Of KnowledgeBase)" />
+      <MemberSignature Language="F#" Value="abstract member CreateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&#xA;override this.CreateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;" Usage="searchIndexClient.CreateKnowledgeBase (knowledgeBase, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="KnowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" />
+        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="knowledgeBase"> The definition of the knowledge base to create. </param>
-        <param name="KnowledgeBase"> The definition of the knowledge base to create. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary> Creates a new knowledge base. </summary>
         <returns>To be added.</returns>
@@ -660,13 +663,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -682,32 +686,26 @@
       </Docs>
     </Member>
     <Member MemberName="CreateKnowledgeBaseAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.CreateKnowledgeBaseAsync(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateKnowledgeBaseAsync (knowledgeBase As KnowledgeBase, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of KnowledgeBase))" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="abstract member CreateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;&#xA;override this.CreateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;" Usage="searchIndexClient.CreateKnowledgeBaseAsync (knowledgeBase, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateKnowledgeBaseAsync (KnowledgeBase As KnowledgeBase, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of KnowledgeBase))" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member CreateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;&#xA;override this.CreateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;" Usage="searchIndexClient.CreateKnowledgeBaseAsync (KnowledgeBase, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateKnowledgeBaseAsync (knowledgeBase As KnowledgeBase, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of KnowledgeBase))" />
+      <MemberSignature Language="F#" Value="abstract member CreateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;&#xA;override this.CreateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;" Usage="searchIndexClient.CreateKnowledgeBaseAsync (knowledgeBase, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="KnowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" />
+        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="knowledgeBase"> The definition of the knowledge base to create. </param>
-        <param name="KnowledgeBase"> The definition of the knowledge base to create. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary> Creates a new knowledge base. </summary>
         <returns>To be added.</returns>
@@ -726,13 +724,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -756,8 +755,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;</ReturnType>
@@ -786,13 +785,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -816,8 +816,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;&gt;</ReturnType>
@@ -846,52 +846,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="alias">The definition of the alias to create or update.</param>
-        <param name="onlyIfUnchanged">
-            True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.SearchAlias.ETag" /> does not match the current alias version;
-            otherwise, the current version will be overwritten.
-            </param>
-        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
-        <summary>
-            Creates a new search alias or updates an alias if it already exists.
-            </summary>
-        <returns>
-          <see cref="T:Azure.Search.Documents.Indexes.Models.SearchAlias" /> defined by <c>aliasName</c>.</returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="CreateOrUpdateAlias">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt; CreateOrUpdateAlias (string aliasName, Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.SearchAlias&gt; CreateOrUpdateAlias(string aliasName, class Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.CreateOrUpdateAlias(System.String,Azure.Search.Documents.Indexes.Models.SearchAlias,System.Boolean,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateAlias (aliasName As String, alias As SearchAlias, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Response(Of SearchAlias)" />
-      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateAlias : string * Azure.Search.Documents.Indexes.Models.SearchAlias * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&#xA;override this.CreateOrUpdateAlias : string * Azure.Search.Documents.Indexes.Models.SearchAlias * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;" Usage="searchIndexClient.CreateOrUpdateAlias (aliasName, alias, onlyIfUnchanged, cancellationToken)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="aliasName">The name of the alias to create or update.</param>
         <param name="alias">The definition of the alias to create or update.</param>
         <param name="onlyIfUnchanged">
             True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.SearchAlias.ETag" /> does not match the current alias version;
@@ -916,52 +881,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="alias">The definition of the alias to create or update.</param>
-        <param name="onlyIfUnchanged">
-            True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.SearchAlias.ETag" /> does not match the current alias version;
-            otherwise, the current version will be overwritten.
-            </param>
-        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
-        <summary>
-            Creates a new search alias or updates an alias if it already exists.
-            </summary>
-        <returns>
-          <see cref="T:Azure.Search.Documents.Indexes.Models.SearchAlias" /> defined by <c>aliasName</c>.</returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="CreateOrUpdateAliasAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt; CreateOrUpdateAliasAsync (string aliasName, Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt; CreateOrUpdateAliasAsync(string aliasName, class Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.CreateOrUpdateAliasAsync(System.String,Azure.Search.Documents.Indexes.Models.SearchAlias,System.Boolean,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateAliasAsync (aliasName As String, alias As SearchAlias, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of SearchAlias))" />
-      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateAliasAsync : string * Azure.Search.Documents.Indexes.Models.SearchAlias * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt;&#xA;override this.CreateOrUpdateAliasAsync : string * Azure.Search.Documents.Indexes.Models.SearchAlias * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt;" Usage="searchIndexClient.CreateOrUpdateAliasAsync (aliasName, alias, onlyIfUnchanged, cancellationToken)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="aliasName">The name of the alias to create or update.</param>
         <param name="alias">The definition of the alias to create or update.</param>
         <param name="onlyIfUnchanged">
             True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.SearchAlias.ETag" /> does not match the current alias version;
@@ -985,8 +915,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;</ReturnType>
@@ -1030,8 +960,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;&gt;</ReturnType>
@@ -1067,33 +997,27 @@
       </Docs>
     </Member>
     <Member MemberName="CreateOrUpdateKnowledgeBase">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateOrUpdateKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateOrUpdateKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateOrUpdateKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateOrUpdateKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.CreateOrUpdateKnowledgeBase(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Boolean,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateKnowledgeBase (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Response(Of KnowledgeBase)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&#xA;override this.CreateOrUpdateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;" Usage="searchIndexClient.CreateOrUpdateKnowledgeBase (knowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateOrUpdateKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt; CreateOrUpdateKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateKnowledgeBase (KnowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Response(Of KnowledgeBase)" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&#xA;override this.CreateOrUpdateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;" Usage="searchIndexClient.CreateOrUpdateKnowledgeBase (KnowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateKnowledgeBase (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Response(Of KnowledgeBase)" />
+      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&#xA;override this.CreateOrUpdateKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;" Usage="searchIndexClient.CreateOrUpdateKnowledgeBase (knowledgeBase, onlyIfUnchanged, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="KnowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" />
+        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="knowledgeBase"> The definition of the knowledge base to create or update. </param>
-        <param name="KnowledgeBase"> The definition of the knowledge base to create or update. </param>
         <param name="onlyIfUnchanged">
             True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.KnowledgeBase.ETag" /> does not match the current service version;
             otherwise, the current service version will be overwritten.
@@ -1107,33 +1031,27 @@
       </Docs>
     </Member>
     <Member MemberName="CreateOrUpdateKnowledgeBaseAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateOrUpdateKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateOrUpdateKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateOrUpdateKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateOrUpdateKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.CreateOrUpdateKnowledgeBaseAsync(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Boolean,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateKnowledgeBaseAsync (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of KnowledgeBase))" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;&#xA;override this.CreateOrUpdateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;" Usage="searchIndexClient.CreateOrUpdateKnowledgeBaseAsync (knowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateOrUpdateKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt; CreateOrUpdateKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateKnowledgeBaseAsync (KnowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of KnowledgeBase))" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;&#xA;override this.CreateOrUpdateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;" Usage="searchIndexClient.CreateOrUpdateKnowledgeBaseAsync (KnowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function CreateOrUpdateKnowledgeBaseAsync (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of KnowledgeBase))" />
+      <MemberSignature Language="F#" Value="abstract member CreateOrUpdateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;&#xA;override this.CreateOrUpdateKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;" Usage="searchIndexClient.CreateOrUpdateKnowledgeBaseAsync (knowledgeBase, onlyIfUnchanged, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="KnowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" />
+        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="knowledgeBase"> The definition of the knowledge base to create or update. </param>
-        <param name="KnowledgeBase"> The definition of the knowledge base to create or update. </param>
         <param name="onlyIfUnchanged">
             True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.KnowledgeBase.ETag" /> does not match the current service version;
             otherwise, the current service version will be overwritten.
@@ -1155,8 +1073,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;</ReturnType>
@@ -1189,8 +1107,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;&gt;</ReturnType>
@@ -1223,8 +1141,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;</ReturnType>
@@ -1262,8 +1180,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;&gt;</ReturnType>
@@ -1302,13 +1220,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -1332,8 +1251,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;</ReturnType>
@@ -1366,13 +1285,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="content" Type="Azure.Core.RequestContent" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="content" Type="Azure.Core.RequestContent" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="content"> The content to send as the body of the request. </param>
@@ -1396,8 +1316,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;&gt;</ReturnType>
@@ -1421,35 +1341,6 @@
       </Docs>
     </Member>
     <Member MemberName="DeleteAlias">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteAlias (string aliasName, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteAlias(string aliasName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteAlias(System.String,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteAlias (aliasName As String, Optional cancellationToken As CancellationToken = Nothing) As Response" />
-      <MemberSignature Language="F#" Value="abstract member DeleteAlias : string * System.Threading.CancellationToken -&gt; Azure.Response&#xA;override this.DeleteAlias : string * System.Threading.CancellationToken -&gt; Azure.Response" Usage="searchIndexClient.DeleteAlias (aliasName, cancellationToken)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.Response</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="aliasName">The name of the alias to delete.</param>
-        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
-        <summary>
-            Deletes a search alias and its associated mapping to an index. This operation is permanent, with no recovery option. The mapped index is untouched by this operation.
-            </summary>
-        <returns>
-          <see cref="T:Azure.Response" /> from the service.</returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DeleteAlias">
       <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteAlias (Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
       <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteAlias(class Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteAlias(Azure.Search.Documents.Indexes.Models.SearchAlias,System.Boolean,System.Threading.CancellationToken)" />
@@ -1459,14 +1350,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="alias">The definition of the alias to delete.</param>
@@ -1493,14 +1385,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="aliasName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="aliasName"> The name of the alias. </param>
@@ -1528,14 +1421,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="aliasName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="aliasName"> The name of the alias. </param>
@@ -1552,35 +1446,6 @@
       </Docs>
     </Member>
     <Member MemberName="DeleteAliasAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteAliasAsync (string aliasName, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteAliasAsync(string aliasName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteAliasAsync(System.String,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteAliasAsync (aliasName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response)" />
-      <MemberSignature Language="F#" Value="abstract member DeleteAliasAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;&#xA;override this.DeleteAliasAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;" Usage="searchIndexClient.DeleteAliasAsync (aliasName, cancellationToken)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="aliasName">The name of the alias to delete.</param>
-        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
-        <summary>
-            Deletes a search alias and its associated mapping to an index. This operation is permanent, with no recovery option. The mapped index is untouched by this operation.
-            </summary>
-        <returns>
-          <see cref="T:Azure.Response" /> from the service.</returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DeleteAliasAsync">
       <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteAliasAsync (Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
       <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteAliasAsync(class Azure.Search.Documents.Indexes.Models.SearchAlias alias, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteAliasAsync(Azure.Search.Documents.Indexes.Models.SearchAlias,System.Boolean,System.Threading.CancellationToken)" />
@@ -1590,14 +1455,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="alias" Type="Azure.Search.Documents.Indexes.Models.SearchAlias" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="alias">The definition of the alias to delete.</param>
@@ -1624,14 +1490,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="aliasName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="aliasName"> The name of the alias. </param>
@@ -1659,14 +1526,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="aliasName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="aliasName"> The name of the alias. </param>
@@ -1691,8 +1559,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
@@ -1722,8 +1590,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
@@ -1759,14 +1627,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -1794,14 +1663,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -1826,8 +1696,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
@@ -1857,8 +1727,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
@@ -1894,14 +1764,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -1929,14 +1800,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -1953,31 +1825,37 @@
       </Docs>
     </Member>
     <Member MemberName="DeleteKnowledgeBase">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteKnowledgeBase (string knowledgeBaseName, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteKnowledgeBase(string knowledgeBaseName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeBase(System.String,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBase (knowledgeBaseName As String, Optional cancellationToken As CancellationToken = Nothing) As Response" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBase : string * System.Threading.CancellationToken -&gt; Azure.Response&#xA;override this.DeleteKnowledgeBase : string * System.Threading.CancellationToken -&gt; Azure.Response" Usage="searchIndexClient.DeleteKnowledgeBase (knowledgeBaseName, cancellationToken)" />
+      <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeBase(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Boolean,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBase (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Response" />
+      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&#xA;override this.DeleteKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response" Usage="searchIndexClient.DeleteKnowledgeBase (knowledgeBase, onlyIfUnchanged, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
+        <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="knowledgeBaseName"> The name of the knowledge base to delete. </param>
-        <param name="cancellationToken"> The cancellation token to use. </param>
+        <param name="knowledgeBase"> The definition of the knowledge base to delete. </param>
+        <param name="onlyIfUnchanged">
+            True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.KnowledgeBase.ETag" /> does not match the current service version;
+            otherwise, the current service version will be overwritten.
+            </param>
+        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
         <summary> Deletes an existing knowledge base. </summary>
         <returns>The <see cref="T:Azure.Response" /> from the server.</returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
-          <paramref name="knowledgeBaseName" /> is null. </exception>
+          <paramref name="knowledgeBase" /> is null. </exception>
       </Docs>
     </Member>
     <Member MemberName="DeleteKnowledgeBase">
@@ -1990,14 +1868,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="knowledgeBaseName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="knowledgeBaseName"> The name of the knowledge base. </param>
@@ -2025,14 +1904,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="knowledgeBaseName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="knowledgeBaseName"> The name of the knowledge base. </param>
@@ -2048,34 +1928,28 @@
         <exception cref="T:Azure.RequestFailedException"> Service returned a non-success status code. </exception>
       </Docs>
     </Member>
-    <Member MemberName="DeleteKnowledgeBase">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeBase(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Boolean,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBase (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Response" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&#xA;override this.DeleteKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response" Usage="searchIndexClient.DeleteKnowledgeBase (knowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteKnowledgeBase (Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteKnowledgeBase(class Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBase (KnowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Response" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response&#xA;override this.DeleteKnowledgeBase : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; Azure.Response" Usage="searchIndexClient.DeleteKnowledgeBase (KnowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
+    <Member MemberName="DeleteKnowledgeBaseAsync">
+      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeBaseAsync(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Boolean,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBaseAsync (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response)" />
+      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;&#xA;override this.DeleteKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;" Usage="searchIndexClient.DeleteKnowledgeBaseAsync (knowledgeBase, onlyIfUnchanged, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.Response</ReturnType>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="KnowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" />
+        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" />
+        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="knowledgeBase"> The definition of the knowledge base to delete. </param>
-        <param name="KnowledgeBase"> The definition of the knowledge base to delete. </param>
         <param name="onlyIfUnchanged">
             True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.KnowledgeBase.ETag" /> does not match the current service version;
             otherwise, the current service version will be overwritten.
@@ -2089,34 +1963,6 @@
       </Docs>
     </Member>
     <Member MemberName="DeleteKnowledgeBaseAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteKnowledgeBaseAsync (string knowledgeBaseName, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteKnowledgeBaseAsync(string knowledgeBaseName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeBaseAsync(System.String,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBaseAsync (knowledgeBaseName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response)" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBaseAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;&#xA;override this.DeleteKnowledgeBaseAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;" Usage="searchIndexClient.DeleteKnowledgeBaseAsync (knowledgeBaseName, cancellationToken)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="knowledgeBaseName"> The name of the knowledge base to delete. </param>
-        <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>To be added.</summary>
-        <returns>The <see cref="T:Azure.Response" /> from the server.</returns>
-        <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="knowledgeBaseName" /> is null. </exception>
-      </Docs>
-    </Member>
-    <Member MemberName="DeleteKnowledgeBaseAsync">
       <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteKnowledgeBaseAsync (string knowledgeBaseName, Azure.MatchConditions matchConditions, Azure.RequestContext context);" />
       <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteKnowledgeBaseAsync(string knowledgeBaseName, class Azure.MatchConditions matchConditions, class Azure.RequestContext context) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeBaseAsync(System.String,Azure.MatchConditions,Azure.RequestContext)" />
@@ -2126,14 +1972,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="knowledgeBaseName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="knowledgeBaseName"> The name of the knowledge base. </param>
@@ -2161,14 +2008,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="knowledgeBaseName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="knowledgeBaseName"> The name of the knowledge base. </param>
@@ -2184,74 +2032,6 @@
         <exception cref="T:Azure.RequestFailedException"> Service returned a non-success status code. </exception>
       </Docs>
     </Member>
-    <Member MemberName="DeleteKnowledgeBaseAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase knowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeBaseAsync(Azure.Search.Documents.Indexes.Models.KnowledgeBase,System.Boolean,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBaseAsync (knowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;&#xA;override this.DeleteKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;" Usage="searchIndexClient.DeleteKnowledgeBaseAsync (knowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteKnowledgeBaseAsync (Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteKnowledgeBaseAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeBase KnowledgeBase, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeBaseAsync (KnowledgeBase As KnowledgeBase, Optional onlyIfUnchanged As Boolean = false, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response)" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;&#xA;override this.DeleteKnowledgeBaseAsync : Azure.Search.Documents.Indexes.Models.KnowledgeBase * bool * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;" Usage="searchIndexClient.DeleteKnowledgeBaseAsync (KnowledgeBase, onlyIfUnchanged, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-        <AssemblyVersion>12.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="knowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="KnowledgeBase" Type="Azure.Search.Documents.Indexes.Models.KnowledgeBase" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="onlyIfUnchanged" Type="System.Boolean" Index="1" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" />
-      </Parameters>
-      <Docs>
-        <param name="knowledgeBase"> The definition of the knowledge base to delete. </param>
-        <param name="KnowledgeBase"> The definition of the knowledge base to delete. </param>
-        <param name="onlyIfUnchanged">
-            True to throw a <see cref="T:Azure.RequestFailedException" /> if the <see cref="P:Azure.Search.Documents.Indexes.Models.KnowledgeBase.ETag" /> does not match the current service version;
-            otherwise, the current service version will be overwritten.
-            </param>
-        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
-        <summary> Deletes an existing knowledge base. </summary>
-        <returns>The <see cref="T:Azure.Response" /> from the server.</returns>
-        <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="knowledgeBase" /> is null. </exception>
-      </Docs>
-    </Member>
-    <Member MemberName="DeleteKnowledgeSource">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteKnowledgeSource (string sourceName, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteKnowledgeSource(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeSource(System.String,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeSource (sourceName As String, Optional cancellationToken As CancellationToken = Nothing) As Response" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeSource : string * System.Threading.CancellationToken -&gt; Azure.Response&#xA;override this.DeleteKnowledgeSource : string * System.Threading.CancellationToken -&gt; Azure.Response" Usage="searchIndexClient.DeleteKnowledgeSource (sourceName, cancellationToken)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.Response</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="sourceName"> The name of the knowledge source to delete. </param>
-        <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary> Deletes an existing knowledge source. </summary>
-        <returns>The <see cref="T:Azure.Response" /> from the server.</returns>
-        <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="sourceName" /> is null. </exception>
-      </Docs>
-    </Member>
     <Member MemberName="DeleteKnowledgeSource">
       <MemberSignature Language="C#" Value="public virtual Azure.Response DeleteKnowledgeSource (Azure.Search.Documents.Indexes.Models.KnowledgeSource knowledgeSource, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
       <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response DeleteKnowledgeSource(class Azure.Search.Documents.Indexes.Models.KnowledgeSource knowledgeSource, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
@@ -2261,8 +2041,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
@@ -2296,14 +2076,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -2331,14 +2112,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -2355,34 +2137,6 @@
       </Docs>
     </Member>
     <Member MemberName="DeleteKnowledgeSourceAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteKnowledgeSourceAsync (string sourceName, System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteKnowledgeSourceAsync(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeSourceAsync(System.String,System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function DeleteKnowledgeSourceAsync (sourceName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response)" />
-      <MemberSignature Language="F#" Value="abstract member DeleteKnowledgeSourceAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;&#xA;override this.DeleteKnowledgeSourceAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&gt;" Usage="searchIndexClient.DeleteKnowledgeSourceAsync (sourceName, cancellationToken)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="sourceName"> The name of the knowledge source to delete. </param>
-        <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary> Deletes an existing knowledge source. </summary>
-        <returns>The <see cref="T:Azure.Response" /> from the server.</returns>
-        <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="sourceName" /> is null. </exception>
-      </Docs>
-    </Member>
-    <Member MemberName="DeleteKnowledgeSourceAsync">
       <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&gt; DeleteKnowledgeSourceAsync (Azure.Search.Documents.Indexes.Models.KnowledgeSource knowledgeSource, bool onlyIfUnchanged = false, System.Threading.CancellationToken cancellationToken = default);" />
       <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response&gt; DeleteKnowledgeSourceAsync(class Azure.Search.Documents.Indexes.Models.KnowledgeSource knowledgeSource, bool onlyIfUnchanged, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.DeleteKnowledgeSourceAsync(Azure.Search.Documents.Indexes.Models.KnowledgeSource,System.Boolean,System.Threading.CancellationToken)" />
@@ -2391,8 +2145,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
@@ -2426,14 +2180,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -2461,14 +2216,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -2493,8 +2249,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
@@ -2524,8 +2280,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
@@ -2561,14 +2317,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="synonymMapName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="synonymMapName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="synonymMapName"> The name of the synonym map. </param>
@@ -2596,14 +2353,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="synonymMapName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="synonymMapName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="synonymMapName"> The name of the synonym map. </param>
@@ -2628,8 +2386,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
@@ -2659,8 +2417,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
@@ -2696,14 +2454,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="synonymMapName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="synonymMapName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="synonymMapName"> The name of the synonym map. </param>
@@ -2731,14 +2490,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="synonymMapName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="matchConditions" Type="Azure.MatchConditions" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="synonymMapName" Type="System.String" />
+        <Parameter Name="matchConditions" Type="Azure.MatchConditions" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="synonymMapName"> The name of the synonym map. </param>
@@ -2763,8 +2523,8 @@
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Uri</ReturnType>
@@ -2788,13 +2548,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="aliasName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="aliasName"> The name of the alias. </param>
@@ -2820,8 +2581,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;</ReturnType>
@@ -2854,13 +2615,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="aliasName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="aliasName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="aliasName"> The name of the alias. </param>
@@ -2886,8 +2648,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;&gt;</ReturnType>
@@ -2920,12 +2682,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -2946,8 +2709,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;</ReturnType>
@@ -2973,12 +2736,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -2999,8 +2763,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.Search.Documents.Indexes.Models.SearchAlias&gt;</ReturnType>
@@ -3026,13 +2790,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -3058,8 +2823,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;</ReturnType>
@@ -3091,13 +2856,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -3123,8 +2889,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;&gt;</ReturnType>
@@ -3156,12 +2922,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -3182,8 +2949,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;</ReturnType>
@@ -3211,12 +2978,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -3237,8 +3005,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.Search.Documents.Indexes.Models.SearchIndex&gt;</ReturnType>
@@ -3266,13 +3034,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="select"> Selects which top-level properties to retrieve. Specified as a comma-separated list of JSON property names, or '*' for all properties. The default is all properties. </param>
@@ -3295,13 +3064,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.Search.Documents.Indexes.Models.SearchIndexResponse&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="select"> Selects which top-level properties to retrieve. Specified as a comma-separated list of JSON property names, or '*' for all properties. The default is all properties. </param>
@@ -3322,13 +3092,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="select"> Selects which top-level properties to retrieve. Specified as a comma-separated list of JSON property names, or '*' for all properties. The default is all properties. </param>
@@ -3351,13 +3122,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.Search.Documents.Indexes.Models.SearchIndexResponse&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="select" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
         <param name="select"> Selects which top-level properties to retrieve. Specified as a comma-separated list of JSON property names, or '*' for all properties. The default is all properties. </param>
@@ -3377,8 +3149,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;System.String&gt;</ReturnType>
@@ -3405,8 +3177,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;System.String&gt;</ReturnType>
@@ -3434,13 +3206,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -3466,8 +3239,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndexStatistics&gt;</ReturnType>
@@ -3499,13 +3272,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="indexName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="indexName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="indexName"> The name of the index. </param>
@@ -3531,8 +3305,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchIndexStatistics&gt;&gt;</ReturnType>
@@ -3554,60 +3328,6 @@
         <exception cref="T:Azure.RequestFailedException"> Service returned a non-success status code. </exception>
       </Docs>
     </Member>
-    <Member MemberName="GetIndexStatsSummary">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt; GetIndexStatsSummary (System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt; GetIndexStatsSummary(valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.GetIndexStatsSummary(System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetIndexStatsSummary (Optional cancellationToken As CancellationToken = Nothing) As Response(Of ListIndexStatsSummary)" />
-      <MemberSignature Language="F#" Value="abstract member GetIndexStatsSummary : System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;&#xA;override this.GetIndexStatsSummary : System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;" Usage="searchIndexClient.GetIndexStatsSummary cancellationToken" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
-        <summary>
-            Retrieves a summary of statistics for all indexes in the search service.
-            </summary>
-        <returns>The <see cref="T:Azure.Response`1" /> from the server containing <see cref="T:Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary" />.</returns>
-        <remarks>To be added.</remarks>
-        <exception cref="T:Azure.RequestFailedException">Thrown when a failure is returned by the Search service.</exception>
-      </Docs>
-    </Member>
-    <Member MemberName="GetIndexStatsSummaryAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;&gt; GetIndexStatsSummaryAsync (System.Threading.CancellationToken cancellationToken = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;&gt; GetIndexStatsSummaryAsync(valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.GetIndexStatsSummaryAsync(System.Threading.CancellationToken)" />
-      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetIndexStatsSummaryAsync (Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of ListIndexStatsSummary))" />
-      <MemberSignature Language="F#" Value="abstract member GetIndexStatsSummaryAsync : System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;&gt;&#xA;override this.GetIndexStatsSummaryAsync : System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;&gt;" Usage="searchIndexClient.GetIndexStatsSummaryAsync cancellationToken" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary&gt;&gt;</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="cancellationToken">Optional <see cref="T:System.Threading.CancellationToken" /> to propagate notifications that the operation should be canceled.</param>
-        <summary>
-            Retrieves a summary of statistics for all indexes in the search service.
-            </summary>
-        <returns>The <see cref="T:Azure.Response`1" /> from the server containing <see cref="T:Azure.Search.Documents.Indexes.Models.ListIndexStatsSummary" />.</returns>
-        <remarks>To be added.</remarks>
-        <exception cref="T:Azure.RequestFailedException">Thrown when a failure is returned by the Search service.</exception>
-      </Docs>
-    </Member>
     <Member MemberName="GetKnowledgeBase">
       <MemberSignature Language="C#" Value="public virtual Azure.Response GetKnowledgeBase (string knowledgeBaseName, Azure.RequestContext context);" />
       <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response GetKnowledgeBase(string knowledgeBaseName, class Azure.RequestContext context) cil managed" />
@@ -3618,13 +3338,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="knowledgeBaseName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="knowledgeBaseName"> The name of the knowledge base. </param>
@@ -3650,8 +3371,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;</ReturnType>
@@ -3683,13 +3404,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="knowledgeBaseName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="knowledgeBaseName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="knowledgeBaseName"> The name of the knowledge base. </param>
@@ -3715,8 +3437,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;&gt;</ReturnType>
@@ -3748,12 +3470,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -3774,8 +3497,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;</ReturnType>
@@ -3801,12 +3524,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -3827,8 +3551,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.Search.Documents.Indexes.Models.KnowledgeBase&gt;</ReturnType>
@@ -3854,13 +3578,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -3886,8 +3611,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;</ReturnType>
@@ -3919,13 +3644,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -3951,8 +3677,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;&gt;</ReturnType>
@@ -3984,12 +3710,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -4010,8 +3737,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;</ReturnType>
@@ -4037,12 +3764,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;System.BinaryData&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -4063,8 +3791,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSource&gt;</ReturnType>
@@ -4090,13 +3818,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -4114,23 +3843,19 @@
       </Docs>
     </Member>
     <Member MemberName="GetKnowledgeSourceStatus">
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt; GetKnowledgeSourceStatus (string sourceName, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt; GetKnowledgeSourceStatus(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt; GetKnowledgeSourceStatus (string sourceName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt; GetKnowledgeSourceStatus(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.GetKnowledgeSourceStatus(System.String,System.Threading.CancellationToken)" />
       <MemberSignature Language="VB.NET" Value="Public Overridable Function GetKnowledgeSourceStatus (sourceName As String, Optional cancellationToken As CancellationToken = Nothing) As Response(Of KnowledgeSourceStatus)" />
-      <MemberSignature Language="F#" Value="abstract member GetKnowledgeSourceStatus : string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&#xA;override this.GetKnowledgeSourceStatus : string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;" Usage="searchIndexClient.GetKnowledgeSourceStatus (sourceName, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt; GetKnowledgeSourceStatus (string sourceName, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt; GetKnowledgeSourceStatus(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member GetKnowledgeSourceStatus : string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;&#xA;override this.GetKnowledgeSourceStatus : string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;" Usage="searchIndexClient.GetKnowledgeSourceStatus (sourceName, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="F#" Value="abstract member GetKnowledgeSourceStatus : string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&#xA;override this.GetKnowledgeSourceStatus : string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;" Usage="searchIndexClient.GetKnowledgeSourceStatus (sourceName, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType FrameworkAlternate="azure-dotnet">Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;</ReturnType>
-        <ReturnType FrameworkAlternate="azure-dotnet-preview">Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;</ReturnType>
+        <ReturnType>Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
         <Parameter Name="sourceName" Type="System.String" />
@@ -4159,13 +3884,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="sourceName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="sourceName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="sourceName"> The name of the knowledge source. </param>
@@ -4183,23 +3909,19 @@
       </Docs>
     </Member>
     <Member MemberName="GetKnowledgeSourceStatusAsync">
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt; GetKnowledgeSourceStatusAsync (string sourceName, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt; GetKnowledgeSourceStatusAsync(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt; GetKnowledgeSourceStatusAsync (string sourceName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt; GetKnowledgeSourceStatusAsync(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.Search.Documents.Indexes.SearchIndexClient.GetKnowledgeSourceStatusAsync(System.String,System.Threading.CancellationToken)" />
       <MemberSignature Language="VB.NET" Value="Public Overridable Function GetKnowledgeSourceStatusAsync (sourceName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of KnowledgeSourceStatus))" />
-      <MemberSignature Language="F#" Value="abstract member GetKnowledgeSourceStatusAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt;&#xA;override this.GetKnowledgeSourceStatusAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt;" Usage="searchIndexClient.GetKnowledgeSourceStatusAsync (sourceName, cancellationToken)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;&gt; GetKnowledgeSourceStatusAsync (string sourceName, System.Threading.CancellationToken cancellationToken = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;&gt; GetKnowledgeSourceStatusAsync(string sourceName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="abstract member GetKnowledgeSourceStatusAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;&gt;&#xA;override this.GetKnowledgeSourceStatusAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;&gt;" Usage="searchIndexClient.GetKnowledgeSourceStatusAsync (sourceName, cancellationToken)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="F#" Value="abstract member GetKnowledgeSourceStatusAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt;&#xA;override this.GetKnowledgeSourceStatusAsync : string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt;" Usage="searchIndexClient.GetKnowledgeSourceStatusAsync (sourceName, cancellationToken)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType FrameworkAlternate="azure-dotnet">System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt;</ReturnType>
-        <ReturnType FrameworkAlternate="azure-dotnet-preview">System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.KnowledgeSourceStatus&gt;&gt;</ReturnType>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.KnowledgeBases.Models.KnowledgeSourceStatus&gt;&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
         <Parameter Name="sourceName" Type="System.String" />
@@ -4227,8 +3949,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Search.Documents.SearchClient</ReturnType>
@@ -4260,12 +3982,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -4286,8 +4009,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchServiceStatistics&gt;</ReturnType>
@@ -4313,12 +4036,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="context" Type="Azure.RequestContext" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="context"> The request options, which can override default behaviors of the client pipeline on a per-call basis. </param>
@@ -4339,8 +4063,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SearchServiceStatistics&gt;&gt;</ReturnType>
@@ -4366,13 +4090,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="synonymMapName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="synonymMapName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="synonymMapName"> The name of the synonym map. </param>
@@ -4398,8 +4123,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;</ReturnType>
@@ -4431,13 +4156,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&gt;</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="synonymMapName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="context" Type="Azure.RequestContext" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="synonymMapName" Type="System.String" />
+        <Parameter Name="context" Type="Azure.RequestContext" />
       </Parameters>
       <Docs>
         <param name="synonymMapName"> The name of the synonym map. </param>
@@ -4463,8 +4189,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;&gt;</ReturnType>
@@ -4495,8 +4221,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;System.Collections.Generic.IReadOnlyList&lt;System.String&gt;&gt;</ReturnType>
@@ -4523,8 +4249,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;System.Collections.Generic.IReadOnlyList&lt;System.String&gt;&gt;&gt;</ReturnType>
@@ -4551,8 +4277,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;System.Collections.Generic.IReadOnlyList&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;&gt;</ReturnType>
@@ -4579,8 +4305,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;System.Collections.Generic.IReadOnlyList&lt;Azure.Search.Documents.Indexes.Models.SynonymMap&gt;&gt;&gt;</ReturnType>
@@ -4607,8 +4333,8 @@
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.Pipeline.HttpPipeline</ReturnType>
@@ -4628,8 +4354,8 @@
       <MemberType>Property</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.Search.Documents</AssemblyName>
-        <AssemblyVersion>11.8.0.0</AssemblyVersion>
         <AssemblyVersion>12.0.0.0</AssemblyVersion>
+        <AssemblyVersion>12.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>

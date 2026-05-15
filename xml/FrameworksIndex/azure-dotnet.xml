@@ -272,15 +272,15 @@
     <Assembly Name="Azure.Security.KeyVault.Certificates" Version="4.8.0.0" />
     <Assembly Name="Azure.Security.KeyVault.Keys" Version="4.10.0.0" />
     <Assembly Name="Azure.Security.KeyVault.Secrets" Version="4.11.0.0" />
-    <Assembly Name="Azure.Storage.Blobs.Batch" Version="12.24.0.0" />
-    <Assembly Name="Azure.Storage.Blobs" Version="12.27.0.0" />
-    <Assembly Name="Azure.Storage.Common" Version="12.26.0.0" />
+    <Assembly Name="Azure.Storage.Blobs.Batch" Version="12.25.0.0" />
+    <Assembly Name="Azure.Storage.Blobs" Version="12.28.0.0" />
+    <Assembly Name="Azure.Storage.Common" Version="12.27.0.0" />
     <Assembly Name="Azure.Storage.DataMovement.Blobs" Version="12.3.0.0" />
     <Assembly Name="Azure.Storage.DataMovement" Version="12.3.0.0" />
     <Assembly Name="Azure.Storage.DataMovement.Files.Shares" Version="12.3.0.0" />
-    <Assembly Name="Azure.Storage.Files.DataLake" Version="12.25.0.0" />
-    <Assembly Name="Azure.Storage.Files.Shares" Version="12.25.0.0" />
-    <Assembly Name="Azure.Storage.Queues" Version="12.25.0.0" />
+    <Assembly Name="Azure.Storage.Files.DataLake" Version="12.26.0.0" />
+    <Assembly Name="Azure.Storage.Files.Shares" Version="12.26.0.0" />
+    <Assembly Name="Azure.Storage.Queues" Version="12.26.0.0" />
     <Assembly Name="Microsoft.ApplicationInsights" Version="2.21.0.429" />
     <Assembly Name="Microsoft.Azure.AppConfiguration.AspNetCore" Version="8.5.0.0" />
     <Assembly Name="Microsoft.Azure.AppConfiguration.Functions.Worker" Version="8.5.0.0" />
@@ -384,7 +384,7 @@
     <Assembly Name="Microsoft.ServiceFabric.Services.Remoting" Version="6.0.0.0" />
     <Assembly Name="Microsoft.ServiceFabric.Services.Wcf" Version="6.0.0.0" />
     <Assembly Name="StartupServicesModel" Version="11.0.0.0" />
-    <Assembly Name="System.ClientModel" Version="1.11.0.0" />
+    <Assembly Name="System.ClientModel" Version="1.12.0.0" />
     <Assembly Name="System.Fabric" Version="11.0.0.0" />
     <Assembly Name="System.Fabric.Management.ServiceModel" Version="11.0.0.0" />
     <Assembly Name="system.fabric.strings" Version="11.0.0.0" />
@@ -401293,6 +401293,7 @@
       <Member Id="F:Azure.Storage.Blobs.BlobClientOptions.ServiceVersion.V2025_07_05" />
       <Member Id="F:Azure.Storage.Blobs.BlobClientOptions.ServiceVersion.V2025_11_05" />
       <Member Id="F:Azure.Storage.Blobs.BlobClientOptions.ServiceVersion.V2026_02_06" />
+      <Member Id="F:Azure.Storage.Blobs.BlobClientOptions.ServiceVersion.V2026_04_06" />
     </Type>
     <Type Name="Azure.Storage.Blobs.BlobContainerClient" Id="T:Azure.Storage.Blobs.BlobContainerClient">
       <Member Id="F:Azure.Storage.Blobs.BlobContainerClient.LogsBlobContainerName" />
@@ -401408,7 +401409,9 @@
       <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.GetPropertiesAsync(System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.GetStatistics(System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.GetStatisticsAsync(System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.GetUserDelegationKey(Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.GetUserDelegationKey(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.GetUserDelegationKeyAsync(Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.GetUserDelegationKeyAsync(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.SetProperties(Azure.Storage.Blobs.Models.BlobServiceProperties,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.BlobServiceClient.SetPropertiesAsync(Azure.Storage.Blobs.Models.BlobServiceProperties,System.Threading.CancellationToken)" />
@@ -401483,6 +401486,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.AppendBlobAppendBlockFromUriOptions.SourceAuthentication" />
       <Member Id="P:Azure.Storage.Blobs.Models.AppendBlobAppendBlockFromUriOptions.SourceConditions" />
       <Member Id="P:Azure.Storage.Blobs.Models.AppendBlobAppendBlockFromUriOptions.SourceContentHash" />
+      <Member Id="P:Azure.Storage.Blobs.Models.AppendBlobAppendBlockFromUriOptions.SourceCustomerProvidedKey" />
       <Member Id="P:Azure.Storage.Blobs.Models.AppendBlobAppendBlockFromUriOptions.SourceRange" />
       <Member Id="P:Azure.Storage.Blobs.Models.AppendBlobAppendBlockFromUriOptions.SourceShareTokenIntent" />
     </Type>
@@ -401664,6 +401668,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadDetails.BlobSequenceNumber" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadDetails.BlobType" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadDetails.CacheControl" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadDetails.ContentCrc" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadDetails.ContentDisposition" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadDetails.ContentEncoding" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadDetails.ContentHash" />
@@ -401704,6 +401709,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadInfo.ContentLength" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadInfo.ContentType" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadInfo.Details" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadInfo.ExpectTrailingDetails" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.BlobDownloadOptions" Id="T:Azure.Storage.Blobs.Models.BlobDownloadOptions">
       <Member Id="M:Azure.Storage.Blobs.Models.BlobDownloadOptions.#ctor" />
@@ -401720,6 +401726,7 @@
       <Member Id="M:Azure.Storage.Blobs.Models.BlobDownloadStreamingResult.Dispose" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadStreamingResult.Content" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadStreamingResult.Details" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobDownloadStreamingResult.ExpectTrailingDetails" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.BlobDownloadToOptions" Id="T:Azure.Storage.Blobs.Models.BlobDownloadToOptions">
       <Member Id="M:Azure.Storage.Blobs.Models.BlobDownloadToOptions.#ctor" />
@@ -401779,6 +401786,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.BlobErrorCode.EmptyMetadataKey" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobErrorCode.FeatureVersionMismatch" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobErrorCode.IncrementalCopyBlobMismatch" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobErrorCode.IncrementalCopyOfEarlierSnapshotNotAllowed" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobErrorCode.IncrementalCopyOfEarlierVersionSnapshotNotAllowed" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobErrorCode.IncrementalCopyOfEralierVersionSnapshotNotAllowed" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobErrorCode.IncrementalCopySourceMustBeSnapshot" />
@@ -401867,6 +401875,12 @@
       <Member Id="F:Azure.Storage.Blobs.Models.BlobGeoReplicationStatus.Bootstrap" />
       <Member Id="F:Azure.Storage.Blobs.Models.BlobGeoReplicationStatus.Live" />
       <Member Id="F:Azure.Storage.Blobs.Models.BlobGeoReplicationStatus.Unavailable" />
+    </Type>
+    <Type Name="Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions" Id="T:Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions">
+      <Member Id="M:Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions.#ctor(System.DateTimeOffset)" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions.DelegatedUserTenantId" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions.ExpiresOn" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobGetUserDelegationKeyOptions.StartsOn" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.BlobHierarchyItem" Id="T:Azure.Storage.Blobs.Models.BlobHierarchyItem">
       <Member Id="P:Azure.Storage.Blobs.Models.BlobHierarchyItem.Blob" />
@@ -402095,6 +402109,8 @@
     <Type Name="Azure.Storage.Blobs.Models.BlobRequestConditions" Id="T:Azure.Storage.Blobs.Models.BlobRequestConditions">
       <Member Id="M:Azure.Storage.Blobs.Models.BlobRequestConditions.#ctor" />
       <Member Id="M:Azure.Storage.Blobs.Models.BlobRequestConditions.ToString" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobRequestConditions.AccessTierIfModifiedSince" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobRequestConditions.AccessTierIfUnmodifiedSince" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobRequestConditions.LeaseId" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.BlobRetentionPolicy" Id="T:Azure.Storage.Blobs.Models.BlobRetentionPolicy">
@@ -402185,7 +402201,9 @@
       <Member Id="M:Azure.Storage.Blobs.Models.BlobsModelFactory.TaggedBlobItem(System.String,System.String)" />
       <Member Id="M:Azure.Storage.Blobs.Models.BlobsModelFactory.TaggedBlobItem(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.String})" />
       <Member Id="M:Azure.Storage.Blobs.Models.BlobsModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String)" />
+      <Member Id="M:Azure.Storage.Blobs.Models.BlobsModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String,System.String)" />
       <Member Id="M:Azure.Storage.Blobs.Models.BlobsModelFactory.UserDelegationKey(System.String,System.String,System.String,System.String,System.String,System.DateTimeOffset,System.DateTimeOffset)" />
+      <Member Id="M:Azure.Storage.Blobs.Models.BlobsModelFactory.UserDelegationKey(System.String,System.String,System.String,System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String)" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.BlobSnapshotInfo" Id="T:Azure.Storage.Blobs.Models.BlobSnapshotInfo">
       <Member Id="P:Azure.Storage.Blobs.Models.BlobSnapshotInfo.ETag" />
@@ -402221,6 +402239,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.BlobSyncUploadFromUriOptions.Metadata" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobSyncUploadFromUriOptions.SourceAuthentication" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobSyncUploadFromUriOptions.SourceConditions" />
+      <Member Id="P:Azure.Storage.Blobs.Models.BlobSyncUploadFromUriOptions.SourceCustomerProvidedKey" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobSyncUploadFromUriOptions.SourceShareTokenIntent" />
       <Member Id="P:Azure.Storage.Blobs.Models.BlobSyncUploadFromUriOptions.Tags" />
     </Type>
@@ -402442,6 +402461,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.PageBlobUploadPagesFromUriOptions.SourceAuthentication" />
       <Member Id="P:Azure.Storage.Blobs.Models.PageBlobUploadPagesFromUriOptions.SourceConditions" />
       <Member Id="P:Azure.Storage.Blobs.Models.PageBlobUploadPagesFromUriOptions.SourceContentHash" />
+      <Member Id="P:Azure.Storage.Blobs.Models.PageBlobUploadPagesFromUriOptions.SourceCustomerProvidedKey" />
       <Member Id="P:Azure.Storage.Blobs.Models.PageBlobUploadPagesFromUriOptions.SourceShareTokenIntent" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.PageBlobUploadPagesOptions" Id="T:Azure.Storage.Blobs.Models.PageBlobUploadPagesOptions">
@@ -402520,9 +402540,12 @@
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.SkuName" Id="T:Azure.Storage.Blobs.Models.SkuName">
       <Member Id="F:Azure.Storage.Blobs.Models.SkuName.PremiumLrs" />
+      <Member Id="F:Azure.Storage.Blobs.Models.SkuName.PremiumZrs" />
       <Member Id="F:Azure.Storage.Blobs.Models.SkuName.StandardGrs" />
+      <Member Id="F:Azure.Storage.Blobs.Models.SkuName.StandardGzrs" />
       <Member Id="F:Azure.Storage.Blobs.Models.SkuName.StandardLrs" />
       <Member Id="F:Azure.Storage.Blobs.Models.SkuName.StandardRagrs" />
+      <Member Id="F:Azure.Storage.Blobs.Models.SkuName.StandardRagzrs" />
       <Member Id="F:Azure.Storage.Blobs.Models.SkuName.StandardZrs" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.StageBlockFromUriOptions" Id="T:Azure.Storage.Blobs.Models.StageBlockFromUriOptions">
@@ -402531,6 +402554,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.StageBlockFromUriOptions.SourceAuthentication" />
       <Member Id="P:Azure.Storage.Blobs.Models.StageBlockFromUriOptions.SourceConditions" />
       <Member Id="P:Azure.Storage.Blobs.Models.StageBlockFromUriOptions.SourceContentHash" />
+      <Member Id="P:Azure.Storage.Blobs.Models.StageBlockFromUriOptions.SourceCustomerProvidedKey" />
       <Member Id="P:Azure.Storage.Blobs.Models.StageBlockFromUriOptions.SourceRange" />
       <Member Id="P:Azure.Storage.Blobs.Models.StageBlockFromUriOptions.SourceShareTokenIntent" />
     </Type>
@@ -402540,6 +402564,7 @@
       <Member Id="P:Azure.Storage.Blobs.Models.TaggedBlobItem.Tags" />
     </Type>
     <Type Name="Azure.Storage.Blobs.Models.UserDelegationKey" Id="T:Azure.Storage.Blobs.Models.UserDelegationKey">
+      <Member Id="P:Azure.Storage.Blobs.Models.UserDelegationKey.SignedDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Blobs.Models.UserDelegationKey.SignedExpiresOn" />
       <Member Id="P:Azure.Storage.Blobs.Models.UserDelegationKey.SignedObjectId" />
       <Member Id="P:Azure.Storage.Blobs.Models.UserDelegationKey.SignedService" />
@@ -402660,6 +402685,7 @@
       <Member Id="M:Azure.Storage.Blobs.Specialized.BlobBaseClient.GetPropertiesAsync(Azure.Storage.Blobs.Models.BlobRequestConditions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.Specialized.BlobBaseClient.GetTags(Azure.Storage.Blobs.Models.BlobRequestConditions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.Specialized.BlobBaseClient.GetTagsAsync(Azure.Storage.Blobs.Models.BlobRequestConditions,System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Blobs.Specialized.BlobBaseClient.GetUriWithSas(Azure.Storage.Blobs.Specialized.BlobBaseClient)" />
       <Member Id="M:Azure.Storage.Blobs.Specialized.BlobBaseClient.OpenRead(Azure.Storage.Blobs.Models.BlobOpenReadOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.Specialized.BlobBaseClient.OpenRead(System.Boolean,System.Int64,System.Nullable{System.Int32},System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Blobs.Specialized.BlobBaseClient.OpenRead(System.Int64,System.Nullable{System.Int32},Azure.Storage.Blobs.Models.BlobRequestConditions,System.Threading.CancellationToken)" />
@@ -403304,6 +403330,7 @@
       <Member Id="F:Azure.Storage.Files.DataLake.DataLakeClientOptions.ServiceVersion.V2025_07_05" />
       <Member Id="F:Azure.Storage.Files.DataLake.DataLakeClientOptions.ServiceVersion.V2025_11_05" />
       <Member Id="F:Azure.Storage.Files.DataLake.DataLakeClientOptions.ServiceVersion.V2026_02_06" />
+      <Member Id="F:Azure.Storage.Files.DataLake.DataLakeClientOptions.ServiceVersion.V2026_04_06" />
     </Type>
     <Type Name="Azure.Storage.Files.DataLake.DataLakeDirectoryClient" Id="T:Azure.Storage.Files.DataLake.DataLakeDirectoryClient">
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeDirectoryClient.#ctor" />
@@ -403663,7 +403690,9 @@
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.GetFileSystemsAsync(Azure.Storage.Files.DataLake.Models.FileSystemTraits,System.String,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.GetProperties(System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.GetPropertiesAsync(System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.GetUserDelegationKey(Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.GetUserDelegationKey(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.GetUserDelegationKeyAsync(Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.GetUserDelegationKeyAsync(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.SetProperties(Azure.Storage.Files.DataLake.Models.DataLakeServiceProperties,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.DataLake.DataLakeServiceClient.SetPropertiesAsync(Azure.Storage.Files.DataLake.Models.DataLakeServiceProperties,System.Threading.CancellationToken)" />
@@ -403889,6 +403918,12 @@
       <Member Id="P:Azure.Storage.Files.DataLake.Models.DataLakeGetPathsOptions.StartFrom" />
       <Member Id="P:Azure.Storage.Files.DataLake.Models.DataLakeGetPathsOptions.UserPrincipalName" />
     </Type>
+    <Type Name="Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions" Id="T:Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions">
+      <Member Id="M:Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions.#ctor(System.DateTimeOffset)" />
+      <Member Id="P:Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions.DelegatedUserTenantId" />
+      <Member Id="P:Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions.ExpiresOn" />
+      <Member Id="P:Azure.Storage.Files.DataLake.Models.DataLakeGetUserDelegationKeyOptions.StartsOn" />
+    </Type>
     <Type Name="Azure.Storage.Files.DataLake.Models.DataLakeLease" Id="T:Azure.Storage.Files.DataLake.Models.DataLakeLease">
       <Member Id="P:Azure.Storage.Files.DataLake.Models.DataLakeLease.ETag" />
       <Member Id="P:Azure.Storage.Files.DataLake.Models.DataLakeLease.LastModified" />
@@ -403951,6 +403986,7 @@
       <Member Id="M:Azure.Storage.Files.DataLake.Models.DataLakeModelFactory.PathProperties(System.DateTimeOffset,System.DateTimeOffset,System.Collections.Generic.IDictionary{System.String,System.String},System.DateTimeOffset,System.String,System.String,System.String,System.Uri,Azure.Storage.Files.DataLake.Models.CopyStatus,System.Boolean,Azure.Storage.Files.DataLake.Models.DataLakeLeaseDuration,Azure.Storage.Files.DataLake.Models.DataLakeLeaseState,Azure.Storage.Files.DataLake.Models.DataLakeLeaseStatus,System.Int64,System.String,Azure.ETag,System.Byte[],System.String,System.String,System.String,System.String,System.String,System.Boolean,System.String,System.String,System.String,System.DateTimeOffset,System.Boolean,System.String,System.String,System.String,System.String)" />
       <Member Id="M:Azure.Storage.Files.DataLake.Models.DataLakeModelFactory.PathProperties(System.DateTimeOffset,System.DateTimeOffset,System.Collections.Generic.IDictionary{System.String,System.String},System.DateTimeOffset,System.String,System.String,System.String,System.Uri,Azure.Storage.Files.DataLake.Models.CopyStatus,System.Boolean,Azure.Storage.Files.DataLake.Models.DataLakeLeaseDuration,Azure.Storage.Files.DataLake.Models.DataLakeLeaseState,Azure.Storage.Files.DataLake.Models.DataLakeLeaseStatus,System.Int64,System.String,Azure.ETag,System.Byte[],System.String,System.String,System.String,System.String,System.String,System.Boolean,System.String,System.String,System.String,System.DateTimeOffset,System.Boolean,System.String,System.String,System.String,System.String,System.Collections.Generic.IList{Azure.Storage.Files.DataLake.Models.PathAccessControlItem})" />
       <Member Id="M:Azure.Storage.Files.DataLake.Models.DataLakeModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String)" />
+      <Member Id="M:Azure.Storage.Files.DataLake.Models.DataLakeModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String,System.String)" />
     </Type>
     <Type Name="Azure.Storage.Files.DataLake.Models.DataLakeOpenReadOptions" Id="T:Azure.Storage.Files.DataLake.Models.DataLakeOpenReadOptions">
       <Member Id="M:Azure.Storage.Files.DataLake.Models.DataLakeOpenReadOptions.#ctor(System.Boolean)" />
@@ -404320,6 +404356,7 @@
       <Member Id="F:Azure.Storage.Files.DataLake.Models.RolePermissions.Write" />
     </Type>
     <Type Name="Azure.Storage.Files.DataLake.Models.UserDelegationKey" Id="T:Azure.Storage.Files.DataLake.Models.UserDelegationKey">
+      <Member Id="P:Azure.Storage.Files.DataLake.Models.UserDelegationKey.SignedDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Files.DataLake.Models.UserDelegationKey.SignedExpiresOn" />
       <Member Id="P:Azure.Storage.Files.DataLake.Models.UserDelegationKey.SignedObjectId" />
       <Member Id="P:Azure.Storage.Files.DataLake.Models.UserDelegationKey.SignedService" />
@@ -404597,7 +404634,10 @@
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.FeatureVersionMismatch" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.FileLockConflict" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.FileShareProvisionedBandwidthDowngradeNotAllowed" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.FileShareProvisionedBandwidthInvalid" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.FileShareProvisionedIopsDowngradeNotAllowed" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.FileShareProvisionedIopsInvalid" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.FileShareProvisionedStorageInvalid" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.InsufficientAccountPermissions" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.InternalError" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.InvalidAuthenticationInfo" />
@@ -404642,6 +404682,10 @@
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.ShareSnapshotNotFound" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.ShareSnapshotOperationNotSupported" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.SharingViolation" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.TotalSharesCountExceedsAccountLimit" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.TotalSharesProvisionedBandwidthExceedsAccountLimit" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.TotalSharesProvisionedCapacityExceedsAccountLimit" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.TotalSharesProvisionedIopsExceedsAccountLimit" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.UnsupportedHeader" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.UnsupportedHttpVerb" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareErrorCode.UnsupportedQueryParameter" />
@@ -404712,6 +404756,7 @@
     <Type Name="Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo" Id="T:Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo">
       <Member Id="M:Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo.Dispose" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo.Content" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo.ContentCrc" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo.ContentHash" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo.ContentLength" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareFileDownloadInfo.ContentType" />
@@ -404925,6 +404970,12 @@
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareFileUploadRangeOptions.TransactionalContentHash" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareFileUploadRangeOptions.TransferValidation" />
     </Type>
+    <Type Name="Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions" Id="T:Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions">
+      <Member Id="M:Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions.#ctor(System.DateTimeOffset)" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions.DelegatedUserTenantId" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions.ExpiresOn" />
+      <Member Id="P:Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions.StartsOn" />
+    </Type>
     <Type Name="Azure.Storage.Files.Shares.Models.ShareInfo" Id="T:Azure.Storage.Files.Shares.Models.ShareInfo">
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareInfo.ETag" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.ShareInfo.LastModified" />
@@ -404986,6 +405037,7 @@
       <Member Id="M:Azure.Storage.Files.Shares.Models.ShareModelFactory.StorageClosedHandlesSegment(System.String,System.Int32)" />
       <Member Id="M:Azure.Storage.Files.Shares.Models.ShareModelFactory.StorageClosedHandlesSegment(System.String,System.Int32,System.Int32)" />
       <Member Id="M:Azure.Storage.Files.Shares.Models.ShareModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String)" />
+      <Member Id="M:Azure.Storage.Files.Shares.Models.ShareModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String,System.String)" />
     </Type>
     <Type Name="Azure.Storage.Files.Shares.Models.ShareNfsSettings" Id="T:Azure.Storage.Files.Shares.Models.ShareNfsSettings">
       <Member Id="M:Azure.Storage.Files.Shares.Models.ShareNfsSettings.#ctor" />
@@ -405127,6 +405179,7 @@
       <Member Id="P:Azure.Storage.Files.Shares.Models.StorageClosedHandlesSegment.NumberOfHandlesFailedToClose" />
     </Type>
     <Type Name="Azure.Storage.Files.Shares.Models.UserDelegationKey" Id="T:Azure.Storage.Files.Shares.Models.UserDelegationKey">
+      <Member Id="P:Azure.Storage.Files.Shares.Models.UserDelegationKey.SignedDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.UserDelegationKey.SignedExpiresOn" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.UserDelegationKey.SignedObjectId" />
       <Member Id="P:Azure.Storage.Files.Shares.Models.UserDelegationKey.SignedService" />
@@ -405261,6 +405314,7 @@
       <Member Id="F:Azure.Storage.Files.Shares.ShareClientOptions.ServiceVersion.V2025_07_05" />
       <Member Id="F:Azure.Storage.Files.Shares.ShareClientOptions.ServiceVersion.V2025_11_05" />
       <Member Id="F:Azure.Storage.Files.Shares.ShareClientOptions.ServiceVersion.V2026_02_06" />
+      <Member Id="F:Azure.Storage.Files.Shares.ShareClientOptions.ServiceVersion.V2026_04_06" />
     </Type>
     <Type Name="Azure.Storage.Files.Shares.ShareDirectoryClient" Id="T:Azure.Storage.Files.Shares.ShareDirectoryClient">
       <Member Id="M:Azure.Storage.Files.Shares.ShareDirectoryClient.#ctor" />
@@ -405405,6 +405459,7 @@
       <Member Id="M:Azure.Storage.Files.Shares.ShareFileClient.GetRangeListDiffAsync(Azure.Storage.Files.Shares.Models.ShareFileGetRangeListDiffOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareFileClient.GetSymbolicLink(System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareFileClient.GetSymbolicLinkAsync(System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Files.Shares.ShareFileClient.GetUriWithSas(Azure.Storage.Files.Shares.ShareFileClient)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareFileClient.OpenRead(Azure.Storage.Files.Shares.Models.ShareFileOpenReadOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareFileClient.OpenRead(System.Boolean,System.Int64,System.Nullable{System.Int32},System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareFileClient.OpenRead(System.Int64,System.Nullable{System.Int32},Azure.Storage.Files.Shares.Models.ShareFileRequestConditions,System.Threading.CancellationToken)" />
@@ -405482,7 +405537,9 @@
       <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.GetShareClient(System.String)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.GetShares(Azure.Storage.Files.Shares.Models.ShareTraits,Azure.Storage.Files.Shares.Models.ShareStates,System.String,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.GetSharesAsync(Azure.Storage.Files.Shares.Models.ShareTraits,Azure.Storage.Files.Shares.Models.ShareStates,System.String,System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.GetUserDelegationKey(Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.GetUserDelegationKey(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.GetUserDelegationKeyAsync(Azure.Storage.Files.Shares.Models.ShareGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.GetUserDelegationKeyAsync(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.SetProperties(Azure.Storage.Files.Shares.Models.ShareServiceProperties,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Files.Shares.ShareServiceClient.SetPropertiesAsync(Azure.Storage.Files.Shares.Models.ShareServiceProperties,System.Threading.CancellationToken)" />
@@ -405666,6 +405723,12 @@
       <Member Id="F:Azure.Storage.Queues.Models.QueueGeoReplicationStatus.Live" />
       <Member Id="F:Azure.Storage.Queues.Models.QueueGeoReplicationStatus.Unavailable" />
     </Type>
+    <Type Name="Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions" Id="T:Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions">
+      <Member Id="M:Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions.#ctor(System.DateTimeOffset)" />
+      <Member Id="P:Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions.DelegatedUserTenantId" />
+      <Member Id="P:Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions.ExpiresOn" />
+      <Member Id="P:Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions.StartsOn" />
+    </Type>
     <Type Name="Azure.Storage.Queues.Models.QueueItem" Id="T:Azure.Storage.Queues.Models.QueueItem">
       <Member Id="P:Azure.Storage.Queues.Models.QueueItem.Metadata" />
       <Member Id="P:Azure.Storage.Queues.Models.QueueItem.Name" />
@@ -405727,6 +405790,7 @@
       <Member Id="M:Azure.Storage.Queues.Models.QueuesModelFactory.SendReceipt(System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.DateTimeOffset)" />
       <Member Id="M:Azure.Storage.Queues.Models.QueuesModelFactory.UpdateReceipt(System.String,System.DateTimeOffset)" />
       <Member Id="M:Azure.Storage.Queues.Models.QueuesModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String)" />
+      <Member Id="M:Azure.Storage.Queues.Models.QueuesModelFactory.UserDelegationKey(System.String,System.String,System.DateTimeOffset,System.DateTimeOffset,System.String,System.String,System.String,System.String)" />
     </Type>
     <Type Name="Azure.Storage.Queues.Models.QueueTraits" Id="T:Azure.Storage.Queues.Models.QueueTraits">
       <Member Id="F:Azure.Storage.Queues.Models.QueueTraits.Metadata" />
@@ -405744,6 +405808,7 @@
       <Member Id="P:Azure.Storage.Queues.Models.UpdateReceipt.PopReceipt" />
     </Type>
     <Type Name="Azure.Storage.Queues.Models.UserDelegationKey" Id="T:Azure.Storage.Queues.Models.UserDelegationKey">
+      <Member Id="P:Azure.Storage.Queues.Models.UserDelegationKey.SignedDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Queues.Models.UserDelegationKey.SignedExpiresOn" />
       <Member Id="P:Azure.Storage.Queues.Models.UserDelegationKey.SignedObjectId" />
       <Member Id="P:Azure.Storage.Queues.Models.UserDelegationKey.SignedService" />
@@ -405866,6 +405931,7 @@
       <Member Id="F:Azure.Storage.Queues.QueueClientOptions.ServiceVersion.V2025_07_05" />
       <Member Id="F:Azure.Storage.Queues.QueueClientOptions.ServiceVersion.V2025_11_05" />
       <Member Id="F:Azure.Storage.Queues.QueueClientOptions.ServiceVersion.V2026_02_06" />
+      <Member Id="F:Azure.Storage.Queues.QueueClientOptions.ServiceVersion.V2026_04_06" />
     </Type>
     <Type Name="Azure.Storage.Queues.QueueMessageDecodingFailedEventArgs" Id="T:Azure.Storage.Queues.QueueMessageDecodingFailedEventArgs">
       <Member Id="M:Azure.Storage.Queues.QueueMessageDecodingFailedEventArgs.#ctor(Azure.Storage.Queues.QueueClient,Azure.Storage.Queues.Models.QueueMessage,Azure.Storage.Queues.Models.PeekedMessage,System.Boolean,System.Threading.CancellationToken)" />
@@ -405900,7 +405966,9 @@
       <Member Id="M:Azure.Storage.Queues.QueueServiceClient.GetQueuesAsync(Azure.Storage.Queues.Models.QueueTraits,System.String,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Queues.QueueServiceClient.GetStatistics(System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Queues.QueueServiceClient.GetStatisticsAsync(System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Queues.QueueServiceClient.GetUserDelegationKey(Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Queues.QueueServiceClient.GetUserDelegationKey(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
+      <Member Id="M:Azure.Storage.Queues.QueueServiceClient.GetUserDelegationKeyAsync(Azure.Storage.Queues.Models.QueueGetUserDelegationKeyOptions,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Queues.QueueServiceClient.GetUserDelegationKeyAsync(System.Nullable{System.DateTimeOffset},System.DateTimeOffset,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Queues.QueueServiceClient.SetProperties(Azure.Storage.Queues.Models.QueueServiceProperties,System.Threading.CancellationToken)" />
       <Member Id="M:Azure.Storage.Queues.QueueServiceClient.SetPropertiesAsync(Azure.Storage.Queues.Models.QueueServiceProperties,System.Threading.CancellationToken)" />
@@ -406049,6 +406117,8 @@
       <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.Permissions" />
       <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.PreauthorizedAgentObjectId" />
       <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.Protocol" />
+      <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.RequestHeaders" />
+      <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.RequestQueryParameters" />
       <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.Resource" />
       <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.Snapshot" />
       <Member Id="P:Azure.Storage.Sas.BlobSasBuilder.StartsOn" />
@@ -406072,6 +406142,7 @@
     <Type Name="Azure.Storage.Sas.BlobSasQueryParameters" Id="T:Azure.Storage.Sas.BlobSasQueryParameters">
       <Member Id="M:Azure.Storage.Sas.BlobSasQueryParameters.ToString" />
       <Member Id="P:Azure.Storage.Sas.BlobSasQueryParameters.Empty" />
+      <Member Id="P:Azure.Storage.Sas.BlobSasQueryParameters.KeyDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Sas.BlobSasQueryParameters.KeyExpiresOn" />
       <Member Id="P:Azure.Storage.Sas.BlobSasQueryParameters.KeyObjectId" />
       <Member Id="P:Azure.Storage.Sas.BlobSasQueryParameters.KeyService" />
@@ -406141,6 +406212,8 @@
       <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.Permissions" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.PreauthorizedAgentObjectId" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.Protocol" />
+      <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.RequestHeaders" />
+      <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.RequestQueryParameters" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.Resource" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.StartsOn" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasBuilder.Version" />
@@ -406161,6 +406234,7 @@
     <Type Name="Azure.Storage.Sas.DataLakeSasQueryParameters" Id="T:Azure.Storage.Sas.DataLakeSasQueryParameters">
       <Member Id="M:Azure.Storage.Sas.DataLakeSasQueryParameters.ToString" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasQueryParameters.Empty" />
+      <Member Id="P:Azure.Storage.Sas.DataLakeSasQueryParameters.KeyDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasQueryParameters.KeyExpiresOn" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasQueryParameters.KeyObjectId" />
       <Member Id="P:Azure.Storage.Sas.DataLakeSasQueryParameters.KeyService" />
@@ -406213,6 +406287,7 @@
     <Type Name="Azure.Storage.Sas.QueueSasQueryParameters" Id="T:Azure.Storage.Sas.QueueSasQueryParameters">
       <Member Id="M:Azure.Storage.Sas.QueueSasQueryParameters.ToString" />
       <Member Id="P:Azure.Storage.Sas.QueueSasQueryParameters.Empty" />
+      <Member Id="P:Azure.Storage.Sas.QueueSasQueryParameters.KeyDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Sas.QueueSasQueryParameters.KeyExpiresOn" />
       <Member Id="P:Azure.Storage.Sas.QueueSasQueryParameters.KeyObjectId" />
       <Member Id="P:Azure.Storage.Sas.QueueSasQueryParameters.KeyService" />
@@ -406245,12 +406320,14 @@
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.#ctor(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32})" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.#ctor(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32},System.String)" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.#ctor(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32},System.String,System.String)" />
+      <Member Id="M:Azure.Storage.Sas.SasQueryParameters.#ctor(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32},System.String,System.String,System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String})" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.AppendProperties(System.Text.StringBuilder)" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.Create(System.Collections.Generic.IDictionary{System.String,System.String})" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.Create(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String)" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.Create(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32})" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.Create(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32},System.String)" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.Create(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32},System.String,System.String)" />
+      <Member Id="M:Azure.Storage.Sas.SasQueryParameters.Create(System.String,System.Nullable{Azure.Storage.Sas.AccountSasServices},System.Nullable{Azure.Storage.Sas.AccountSasResourceTypes},Azure.Storage.Sas.SasProtocol,System.DateTimeOffset,System.DateTimeOffset,Azure.Storage.Sas.SasIPRange,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Nullable{System.Int32},System.String,System.String,System.Collections.Generic.List{System.String},System.Collections.Generic.List{System.String})" />
       <Member Id="M:Azure.Storage.Sas.SasQueryParameters.ToString" />
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.AgentObjectId" />
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.CacheControl" />
@@ -406269,6 +406346,8 @@
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.Permissions" />
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.PreauthorizedAgentObjectId" />
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.Protocol" />
+      <Member Id="P:Azure.Storage.Sas.SasQueryParameters.RequestHeaders" />
+      <Member Id="P:Azure.Storage.Sas.SasQueryParameters.RequestQueryParameters" />
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.Resource" />
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.ResourceTypes" />
       <Member Id="P:Azure.Storage.Sas.SasQueryParameters.Services" />
@@ -406335,6 +406414,7 @@
     </Type>
     <Type Name="Azure.Storage.Sas.ShareSasQueryParameters" Id="T:Azure.Storage.Sas.ShareSasQueryParameters">
       <Member Id="M:Azure.Storage.Sas.ShareSasQueryParameters.ToString" />
+      <Member Id="P:Azure.Storage.Sas.ShareSasQueryParameters.KeyDelegatedUserTenantId" />
       <Member Id="P:Azure.Storage.Sas.ShareSasQueryParameters.KeyExpiresOn" />
       <Member Id="P:Azure.Storage.Sas.ShareSasQueryParameters.KeyObjectId" />
       <Member Id="P:Azure.Storage.Sas.ShareSasQueryParameters.KeyService" />
@@ -459663,6 +459743,7 @@
       <Member Id="M:System.ClientModel.Primitives.CredentialSettings.#ctor(Microsoft.Extensions.Configuration.IConfigurationSection)" />
       <Member Id="P:System.ClientModel.Primitives.CredentialSettings.AdditionalProperties" />
       <Member Id="P:System.ClientModel.Primitives.CredentialSettings.CredentialSource" />
+      <Member Id="P:System.ClientModel.Primitives.CredentialSettings.Item(System.String)" />
       <Member Id="P:System.ClientModel.Primitives.CredentialSettings.Key" />
     </Type>
     <Type Name="System.ClientModel.Primitives.GetTokenOptions" Id="T:System.ClientModel.Primitives.GetTokenOptions">

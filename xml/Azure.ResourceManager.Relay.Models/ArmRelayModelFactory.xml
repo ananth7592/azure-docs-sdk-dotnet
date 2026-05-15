@@ -9,6 +9,7 @@
     <AssemblyVersion>1.2.0.0</AssemblyVersion>
     <AssemblyVersion>1.2.1.0</AssemblyVersion>
     <AssemblyVersion>1.2.2.0</AssemblyVersion>
+    <AssemblyVersion>1.3.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -28,8 +29,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.Models.RelayAccessKeys</ReturnType>
@@ -61,8 +62,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.RelayAuthorizationRuleData</ReturnType>
@@ -96,8 +97,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.RelayHybridConnectionData</ReturnType>
@@ -140,12 +141,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.Models.RelayNameAvailabilityContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="name" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="name"> The namespace name to check for availability. The namespace name can contain only letters, numbers, and hyphens. The namespace must start with a letter, and it must end with a letter or number. </param>
@@ -163,8 +165,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.Models.RelayNameAvailabilityResult</ReturnType>
@@ -192,8 +194,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.RelayNamespaceData</ReturnType>
@@ -245,8 +247,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.Models.RelayNamespacePatch</ReturnType>
@@ -288,21 +290,19 @@
       </Docs>
     </Member>
     <Member MemberName="RelayNetworkRuleSetData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Relay.RelayNetworkRuleSetData RelayNetworkRuleSetData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction? defaultAction, Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess? publicNetworkAccess, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule&gt; ipRules);" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Relay.RelayNetworkRuleSetData RelayNetworkRuleSetData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction? defaultAction, Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess? publicNetworkAccess, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule&gt; ipRules);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Relay.RelayNetworkRuleSetData RelayNetworkRuleSetData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction&gt; defaultAction, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess&gt; publicNetworkAccess, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule&gt; ipRules) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.Relay.Models.ArmRelayModelFactory.RelayNetworkRuleSetData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction},System.Nullable{Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess},System.Collections.Generic.IEnumerable{Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RelayNetworkRuleSetData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, defaultAction As Nullable(Of RelayNetworkRuleSetDefaultAction), publicNetworkAccess As Nullable(Of RelayPublicNetworkAccess), ipRules As IEnumerable(Of RelayNetworkRuleSetIPRule)) As RelayNetworkRuleSetData" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RelayNetworkRuleSetData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, defaultAction As Nullable(Of RelayNetworkRuleSetDefaultAction), publicNetworkAccess As Nullable(Of RelayPublicNetworkAccess), ipRules As IEnumerable(Of RelayNetworkRuleSetIPRule)) As RelayNetworkRuleSetData" />
       <MemberSignature Language="F#" Value="static member RelayNetworkRuleSetData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction&gt; * Nullable&lt;Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess&gt; * seq&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule&gt; -&gt; Azure.ResourceManager.Relay.RelayNetworkRuleSetData" Usage="Azure.ResourceManager.Relay.Models.ArmRelayModelFactory.RelayNetworkRuleSetData (id, name, resourceType, systemData, defaultAction, publicNetworkAccess, ipRules)" />
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Relay.RelayNetworkRuleSetData RelayNetworkRuleSetData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction? defaultAction = default, Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess? publicNetworkAccess = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule&gt; ipRules = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RelayNetworkRuleSetData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional defaultAction As Nullable(Of RelayNetworkRuleSetDefaultAction) = Nothing, Optional publicNetworkAccess As Nullable(Of RelayPublicNetworkAccess) = Nothing, Optional ipRules As IEnumerable(Of RelayNetworkRuleSetIPRule) = Nothing) As RelayNetworkRuleSetData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
-        <Attribute FrameworkAlternate="azure-dotnet">
+        <Attribute>
           <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
           <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
         </Attribute>
@@ -342,19 +342,20 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.RelayNetworkRuleSetData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="trustedServiceAccessEnabled" Type="System.Nullable&lt;System.Boolean&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="defaultAction" Type="System.Nullable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction&gt;" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="publicNetworkAccess" Type="System.Nullable&lt;Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess&gt;" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="ipRules" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule&gt;" Index="7" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="trustedServiceAccessEnabled" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="defaultAction" Type="System.Nullable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetDefaultAction&gt;" />
+        <Parameter Name="publicNetworkAccess" Type="System.Nullable&lt;Azure.ResourceManager.Relay.Models.RelayPublicNetworkAccess&gt;" />
+        <Parameter Name="ipRules" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Relay.Models.RelayNetworkRuleSetIPRule&gt;" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -379,8 +380,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.RelayPrivateEndpointConnectionData</ReturnType>
@@ -418,8 +419,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.RelayPrivateLinkResourceData</ReturnType>
@@ -456,13 +457,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.Models.RelayRegenerateAccessKeyContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="keyType" Type="Azure.ResourceManager.Relay.Models.RelayAccessKeyType" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="key" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="keyType" Type="Azure.ResourceManager.Relay.Models.RelayAccessKeyType" />
+        <Parameter Name="key" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="keyType"> The access key to regenerate. </param>
@@ -481,8 +483,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Relay</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.2.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Relay.WcfRelayData</ReturnType>

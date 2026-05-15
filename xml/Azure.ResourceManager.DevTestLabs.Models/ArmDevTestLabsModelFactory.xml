@@ -9,6 +9,7 @@
     <AssemblyVersion>1.1.0.0</AssemblyVersion>
     <AssemblyVersion>1.1.1.0</AssemblyVersion>
     <AssemblyVersion>1.1.2.0</AssemblyVersion>
+    <AssemblyVersion>1.2.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -28,8 +29,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.ComputeDataDisk</ReturnType>
@@ -59,8 +60,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.ComputeVmInstanceViewStatus</ReturnType>
@@ -88,8 +89,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.ComputeVmProperties</ReturnType>
@@ -125,8 +126,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabAnnouncement</ReturnType>
@@ -162,8 +163,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabApplicableSchedule</ReturnType>
@@ -201,8 +202,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabArmTemplateData</ReturnType>
@@ -252,8 +253,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabArmTemplateInfo</ReturnType>
@@ -279,8 +280,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabArtifactData</ReturnType>
@@ -330,8 +331,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactDeploymentStatus</ReturnType>
@@ -360,15 +361,16 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactGenerateArmTemplateContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="vmName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="parameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabParameter&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="fileUploadOptions" Type="System.Nullable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabFileUploadOption&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="vmName" Type="System.String" />
+        <Parameter Name="parameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabParameter&gt;" />
+        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" />
+        <Parameter Name="fileUploadOptions" Type="System.Nullable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabFileUploadOption&gt;" />
       </Parameters>
       <Docs>
         <param name="vmName"> The resource name of the virtual machine. </param>
@@ -390,18 +392,19 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactInstallInfo</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="artifactId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="artifactTitle" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="parameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactParameter&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="status" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="deploymentStatusMessage" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="vmExtensionStatusMessage" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="installOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="6" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="artifactId" Type="System.String" />
+        <Parameter Name="artifactTitle" Type="System.String" />
+        <Parameter Name="parameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactParameter&gt;" />
+        <Parameter Name="status" Type="System.String" />
+        <Parameter Name="deploymentStatusMessage" Type="System.String" />
+        <Parameter Name="vmExtensionStatusMessage" Type="System.String" />
+        <Parameter Name="installOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
       </Parameters>
       <Docs>
         <param name="artifactId"> The artifact's identifier. </param>
@@ -425,8 +428,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabArtifactSourceData</ReturnType>
@@ -483,12 +486,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactSourcePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -506,8 +510,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabCostData</ReturnType>
@@ -561,8 +565,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabCostDetails</ReturnType>
@@ -590,8 +594,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabCustomImageData</ReturnType>
@@ -650,12 +654,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabCustomImagePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -673,8 +678,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabData</ReturnType>
@@ -725,8 +730,8 @@
         <param name="createdOn"> The creation date of the lab. </param>
         <param name="premiumDataDisks">
             The setting to enable usage of premium data disks.
-                        When its value is 'Enabled', creation of standard or premium data disks is allowed.
-                        When its value is 'Disabled', only creation of standard data disks is allowed.
+                                    When its value is 'Enabled', creation of standard or premium data disks is allowed.
+                                    When its value is 'Disabled', only creation of standard data disks is allowed.
             </param>
         <param name="environmentPermission"> The access rights to be granted to the user when provisioning an environment. </param>
         <param name="announcement"> The properties of any lab announcement associated with this lab. </param>
@@ -752,8 +757,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabDiskData</ReturnType>
@@ -810,12 +815,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabDiskPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -833,8 +839,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabEnvironmentData</ReturnType>
@@ -881,13 +887,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabEnvironmentDeployment</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="armTemplateId" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="parameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArmTemplateParameter&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="armTemplateId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="parameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArmTemplateParameter&gt;" />
       </Parameters>
       <Docs>
         <param name="armTemplateId"> The Azure Resource Manager template's identifier. </param>
@@ -907,12 +914,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabEnvironmentPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -931,12 +939,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabEvaluatePoliciesContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="policies" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabEvaluatePolicy&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="policies" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabEvaluatePolicy&gt;" />
       </Parameters>
       <Docs>
         <param name="policies"> Policies to evaluate. </param>
@@ -954,8 +963,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabEvaluatePoliciesResult</ReturnType>
@@ -979,8 +988,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabExternalSubnet</ReturnType>
@@ -1006,8 +1015,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabFormulaData</ReturnType>
@@ -1058,12 +1067,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabFormulaPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1081,8 +1091,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabGalleryImage</ReturnType>
@@ -1132,8 +1142,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabGenerateUploadUriResult</ReturnType>
@@ -1157,8 +1167,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabNotificationChannelData</ReturnType>
@@ -1209,12 +1219,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabNotificationChannelPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1232,8 +1243,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabParametersValueFileInfo</ReturnType>
@@ -1260,12 +1271,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1283,8 +1295,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabPolicyData</ReturnType>
@@ -1337,12 +1349,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabPolicyPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1360,8 +1373,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabPolicySetResult</ReturnType>
@@ -1387,8 +1400,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabPolicyViolation</ReturnType>
@@ -1414,8 +1427,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabRdpConnection</ReturnType>
@@ -1439,8 +1452,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabResourceCost</ReturnType>
@@ -1481,12 +1494,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabResourcePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1504,8 +1518,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabScheduleCreationParameter</ReturnType>
@@ -1549,8 +1563,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabScheduleData</ReturnType>
@@ -1607,12 +1621,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabSchedulePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1630,8 +1645,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabSecretData</ReturnType>
@@ -1672,12 +1687,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabSecretPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1695,8 +1711,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabServiceFabricData</ReturnType>
@@ -1741,12 +1757,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabServiceFabricPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1764,8 +1781,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabServiceRunnerData</ReturnType>
@@ -1802,17 +1819,18 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabTargetCost</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabTargetCostStatus&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="target" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="costThresholds" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabCostThreshold&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cycleStartOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cycleEndOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cycleType" Type="System.Nullable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabReportingCycleType&gt;" Index="5" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabTargetCostStatus&gt;" />
+        <Parameter Name="target" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="costThresholds" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabCostThreshold&gt;" />
+        <Parameter Name="cycleStartOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="cycleEndOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="cycleType" Type="System.Nullable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabReportingCycleType&gt;" />
       </Parameters>
       <Docs>
         <param name="status"> Target cost status. </param>
@@ -1835,8 +1853,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabUserData</ReturnType>
@@ -1881,12 +1899,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabUserPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -1905,12 +1924,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabVhd</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="System.Uri" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="System.Uri" />
       </Parameters>
       <Docs>
         <param name="id"> The URI to the VHD. </param>
@@ -1928,8 +1948,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabVirtualNetworkData</ReturnType>
@@ -1980,12 +2000,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabVirtualNetworkPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -2004,12 +2025,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabVmApplyArtifactsContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="artifacts" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactInstallInfo&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="artifacts" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactInstallInfo&gt;" />
       </Parameters>
       <Docs>
         <param name="artifacts"> The list of artifacts to apply. </param>
@@ -2028,38 +2050,39 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabVmCreationContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="notes" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="ownerObjectId" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="ownerUserPrincipalName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="createdOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="customImageId" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="size" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="userName" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="password" Type="System.String" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sshKey" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="isAuthenticationWithSshKey" Type="System.Nullable&lt;System.Boolean&gt;" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="labSubnetName" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="labVirtualNetworkId" Type="Azure.Core.ResourceIdentifier" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="disallowPublicIPAddress" Type="System.Nullable&lt;System.Boolean&gt;" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="artifacts" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactInstallInfo&gt;" Index="13" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="galleryImageReference" Type="Azure.ResourceManager.DevTestLabs.Models.DevTestLabGalleryImageReference" Index="14" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="planId" Type="System.String" Index="15" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="networkInterface" Type="Azure.ResourceManager.DevTestLabs.Models.DevTestLabNetworkInterface" Index="16" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="expireOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="17" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="allowClaim" Type="System.Nullable&lt;System.Boolean&gt;" Index="18" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="storageType" Type="System.String" Index="19" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="environmentId" Type="System.String" Index="20" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="dataDiskParameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabDataDiskProperties&gt;" Index="21" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="scheduleParameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabScheduleCreationParameter&gt;" Index="22" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="bulkCreationParametersInstanceCount" Type="System.Nullable&lt;System.Int32&gt;" Index="23" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="24" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" Index="25" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="26" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="notes" Type="System.String" />
+        <Parameter Name="ownerObjectId" Type="System.String" />
+        <Parameter Name="ownerUserPrincipalName" Type="System.String" />
+        <Parameter Name="createdOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="customImageId" Type="System.String" />
+        <Parameter Name="size" Type="System.String" />
+        <Parameter Name="userName" Type="System.String" />
+        <Parameter Name="password" Type="System.String" />
+        <Parameter Name="sshKey" Type="System.String" />
+        <Parameter Name="isAuthenticationWithSshKey" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="labSubnetName" Type="System.String" />
+        <Parameter Name="labVirtualNetworkId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="disallowPublicIPAddress" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="artifacts" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabArtifactInstallInfo&gt;" />
+        <Parameter Name="galleryImageReference" Type="Azure.ResourceManager.DevTestLabs.Models.DevTestLabGalleryImageReference" />
+        <Parameter Name="planId" Type="System.String" />
+        <Parameter Name="networkInterface" Type="Azure.ResourceManager.DevTestLabs.Models.DevTestLabNetworkInterface" />
+        <Parameter Name="expireOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="allowClaim" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="storageType" Type="System.String" />
+        <Parameter Name="environmentId" Type="System.String" />
+        <Parameter Name="dataDiskParameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabDataDiskProperties&gt;" />
+        <Parameter Name="scheduleParameters" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevTestLabs.Models.DevTestLabScheduleCreationParameter&gt;" />
+        <Parameter Name="bulkCreationParametersInstanceCount" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="notes"> The notes of the virtual machine. </param>
@@ -2103,8 +2126,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.DevTestLabVmData</ReturnType>
@@ -2209,12 +2232,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabVmPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> The tags of the resource. </param>
@@ -2233,13 +2257,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevTestLabs</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevTestLabs.Models.DevTestLabWeekDetails</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="weekdays" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="time" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="weekdays" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="time" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="weekdays"> The days of the week for which the schedule is set (e.g. Sunday, Monday, Tuesday, etc.). </param>

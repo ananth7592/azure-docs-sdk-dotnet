@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -37,38 +38,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters>
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="name" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="resourceType"> The type of the resource, "Microsoft.CodeSigning/codeSigningAccounts". </param>
         <param name="name"> Trusted signing account name. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent" />. </summary>
-        <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentNullException">
-          <paramref name="name" /> is null. </exception>
-      </Docs>
-    </Member>
-    <Member MemberName=".ctor">
-      <MemberSignature Language="C#" Value="public TrustedSigningAccountNameAvailabilityContent (string name, Azure.Core.ResourceType resourceType);" />
-      <MemberSignature Language="ILAsm" Value=".method public hidebysig specialname rtspecialname instance void .ctor(string name, valuetype Azure.Core.ResourceType resourceType) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent.#ctor(System.String,Azure.Core.ResourceType)" />
-      <MemberSignature Language="VB.NET" Value="Public Sub New (name As String, resourceType As ResourceType)" />
-      <MemberSignature Language="F#" Value="new Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent : string * Azure.Core.ResourceType -&gt; Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent" Usage="new Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent (name, resourceType)" />
-      <MemberType>Constructor</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="name"> Trusted signing account name. </param>
-        <param name="resourceType"> The type of the resource, "Microsoft.CodeSigning/codeSigningAccounts". </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent" />. </summary>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -85,13 +63,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="reader" Type="System.Text.Json.Utf8JsonReader" RefType="ref" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="reader" Type="System.Text.Json.Utf8JsonReader" RefType="ref" />
+        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" />
       </Parameters>
       <Docs>
         <param name="reader"> The JSON reader. </param>
@@ -111,6 +90,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -136,6 +116,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -156,13 +137,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="data" Type="System.BinaryData" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="data" Type="System.BinaryData" />
+        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" />
       </Parameters>
       <Docs>
         <param name="data"> The data to parse. </param>
@@ -182,12 +164,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.BinaryData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="options" Type="System.ClientModel.Primitives.ModelReaderWriterOptions" />
       </Parameters>
       <Docs>
         <param name="options"> The client options for reading and writing models. </param>
@@ -206,6 +189,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Core.ResourceType</ReturnType>
@@ -229,6 +213,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent</ReturnType>
@@ -261,6 +246,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Void</ReturnType>
@@ -292,6 +278,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.TrustedSigning.Models.TrustedSigningAccountNameAvailabilityContent</ReturnType>
@@ -324,6 +311,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.String</ReturnType>
@@ -353,6 +341,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.TrustedSigning</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.BinaryData</ReturnType>

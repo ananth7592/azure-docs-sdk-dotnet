@@ -14,12 +14,16 @@
     <AssemblyVersion>1.3.0.0</AssemblyVersion>
     <AssemblyVersion>1.4.0.0</AssemblyVersion>
     <AssemblyVersion>1.4.1.0</AssemblyVersion>
+    <AssemblyVersion>1.5.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Enum</BaseTypeName>
   </Base>
   <Docs>
-    <summary> Size of the machines. </summary>
+    <summary>
+            Size of the machines.
+            Serialized Name: WorkerSizeOptions
+            </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
@@ -32,15 +36,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>3</MemberValue>
       <Docs>
-        <summary> D1. </summary>
+        <summary>
+            D1
+            Serialized Name: WorkerSizeOptions.D1
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="D2">
@@ -52,15 +59,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>4</MemberValue>
       <Docs>
-        <summary> D2. </summary>
+        <summary>
+            D2
+            Serialized Name: WorkerSizeOptions.D2
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="D3">
@@ -72,15 +82,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>5</MemberValue>
       <Docs>
-        <summary> D3. </summary>
+        <summary>
+            D3
+            Serialized Name: WorkerSizeOptions.D3
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="Default">
@@ -92,15 +105,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>11</MemberValue>
       <Docs>
-        <summary> Default. </summary>
+        <summary>
+            Default
+            Serialized Name: WorkerSizeOptions.Default
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="Large">
@@ -112,15 +128,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>2</MemberValue>
       <Docs>
-        <summary> Large. </summary>
+        <summary>
+            Large
+            Serialized Name: WorkerSizeOptions.Large
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="LargeV3">
@@ -132,15 +151,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>8</MemberValue>
       <Docs>
-        <summary> LargeV3. </summary>
+        <summary>
+            LargeV3
+            Serialized Name: WorkerSizeOptions.LargeV3
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="Medium">
@@ -152,15 +174,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>1</MemberValue>
       <Docs>
-        <summary> Medium. </summary>
+        <summary>
+            Medium
+            Serialized Name: WorkerSizeOptions.Medium
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="MediumV3">
@@ -172,15 +197,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>7</MemberValue>
       <Docs>
-        <summary> MediumV3. </summary>
+        <summary>
+            MediumV3
+            Serialized Name: WorkerSizeOptions.MediumV3
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="NestedSmall">
@@ -192,15 +220,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>9</MemberValue>
       <Docs>
-        <summary> NestedSmall. </summary>
+        <summary>
+            NestedSmall
+            Serialized Name: WorkerSizeOptions.NestedSmall
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="NestedSmallLinux">
@@ -212,15 +243,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>10</MemberValue>
       <Docs>
-        <summary> NestedSmallLinux. </summary>
+        <summary>
+            NestedSmallLinux
+            Serialized Name: WorkerSizeOptions.NestedSmallLinux
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="Small">
@@ -232,15 +266,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>0</MemberValue>
       <Docs>
-        <summary> Small. </summary>
+        <summary>
+            Small
+            Serialized Name: WorkerSizeOptions.Small
+            </summary>
       </Docs>
     </Member>
     <Member MemberName="SmallV3">
@@ -252,15 +289,18 @@
       <MemberType>Field</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.AppService</AssemblyName>
-        <AssemblyVersion>1.3.0.0</AssemblyVersion>
         <AssemblyVersion>1.4.1.0</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.AppService.Models.WorkerSizeOption</ReturnType>
       </ReturnValue>
       <MemberValue>6</MemberValue>
       <Docs>
-        <summary> SmallV3. </summary>
+        <summary>
+            SmallV3
+            Serialized Name: WorkerSizeOptions.SmallV3
+            </summary>
       </Docs>
     </Member>
   </Members>
