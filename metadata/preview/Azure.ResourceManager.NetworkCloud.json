@@ -1,7 +1,7 @@
 {
   "Name": "Azure.ResourceManager.NetworkCloud",
-  "Version": "1.3.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.4.0-alpha.20260515.1",
+  "DevVersion": "1.4.0-alpha.20260515.1",
   "DirectoryPath": "sdk/networkcloud/Azure.ResourceManager.NetworkCloud",
   "ServiceDirectory": "networkcloud",
   "ReadMePath": "sdk/networkcloud/Azure.ResourceManager.NetworkCloud/README.md",
@@ -10,7 +10,7 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "Azure.ResourceManager.NetworkCloud",
-  "ReleaseStatus": "2025-11-18",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
@@ -22,10 +22,9 @@
   },
   "CIParameters": {
     "CIMatrixConfigs": [],
-    "CheckAOTCompat": false,
-    "BuildSnippets": true,
-    "AOTTestInputs": []
+    "BuildSnippets": true
   },
+  "SpecProjectPath": "specification/networkcloud/NetworkCloud.Management",
   "Namespaces": [
     "Azure.ResourceManager.NetworkCloud",
     "Azure.ResourceManager.NetworkCloud.Mocking",
