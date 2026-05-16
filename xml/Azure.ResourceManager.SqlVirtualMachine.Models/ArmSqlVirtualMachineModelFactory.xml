@@ -9,6 +9,7 @@
     <AssemblyVersion>1.1.0.0</AssemblyVersion>
     <AssemblyVersion>1.1.1.0</AssemblyVersion>
     <AssemblyVersion>1.1.2.0</AssemblyVersion>
+    <AssemblyVersion>1.2.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -28,8 +29,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.AvailabilityGroupListenerData</ReturnType>
@@ -74,16 +75,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.AvailabilityGroupListenerLoadBalancerConfiguration</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="privateIPAddress" Type="Azure.ResourceManager.SqlVirtualMachine.Models.AvailabilityGroupListenerPrivateIPAddress" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="publicIPAddressResourceId" Type="Azure.Core.ResourceIdentifier" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="loadBalancerResourceId" Type="Azure.Core.ResourceIdentifier" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="probePort" Type="System.Nullable&lt;System.Int32&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlVmInstances" Type="System.Collections.Generic.IEnumerable&lt;Azure.Core.ResourceIdentifier&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="privateIPAddress" Type="Azure.ResourceManager.SqlVirtualMachine.Models.AvailabilityGroupListenerPrivateIPAddress" />
+        <Parameter Name="publicIPAddressResourceId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="loadBalancerResourceId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="probePort" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="sqlVmInstances" Type="System.Collections.Generic.IEnumerable&lt;Azure.Core.ResourceIdentifier&gt;" />
       </Parameters>
       <Docs>
         <param name="privateIPAddress"> Private IP address. </param>
@@ -106,14 +108,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.SqlStorageSettings</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="luns" Type="System.Collections.Generic.IEnumerable&lt;System.Int32&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="defaultFilePath" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="useStoragePool" Type="System.Nullable&lt;System.Boolean&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="luns" Type="System.Collections.Generic.IEnumerable&lt;System.Int32&gt;" />
+        <Parameter Name="defaultFilePath" Type="System.String" />
+        <Parameter Name="useStoragePool" Type="System.Nullable&lt;System.Boolean&gt;" />
       </Parameters>
       <Docs>
         <param name="luns"> Logical Unit Numbers for the disks. </param>
@@ -134,21 +137,22 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.SqlTempDBSettings</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="dataFileSize" Type="System.Nullable&lt;System.Int32&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="dataGrowth" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="logFileSize" Type="System.Nullable&lt;System.Int32&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="logGrowth" Type="System.Nullable&lt;System.Int32&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="dataFileCount" Type="System.Nullable&lt;System.Int32&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="persistFolder" Type="System.Nullable&lt;System.Boolean&gt;" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="persistFolderPath" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="logicalUnitNumbers" Type="System.Collections.Generic.IEnumerable&lt;System.Int32&gt;" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="defaultFilePath" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="useStoragePool" Type="System.Nullable&lt;System.Boolean&gt;" Index="9" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="dataFileSize" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="dataGrowth" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="logFileSize" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="logGrowth" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="dataFileCount" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="persistFolder" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="persistFolderPath" Type="System.String" />
+        <Parameter Name="logicalUnitNumbers" Type="System.Collections.Generic.IEnumerable&lt;System.Int32&gt;" />
+        <Parameter Name="defaultFilePath" Type="System.String" />
+        <Parameter Name="useStoragePool" Type="System.Nullable&lt;System.Boolean&gt;" />
       </Parameters>
       <Docs>
         <param name="dataFileSize"> SQL Server tempdb data file size. </param>
@@ -176,25 +180,26 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="isEnabled" Type="System.Nullable&lt;System.Boolean&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="isEncryptionEnabled" Type="System.Nullable&lt;System.Boolean&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="retentionPeriodInDays" Type="System.Nullable&lt;System.Int32&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="storageAccountUri" Type="System.Uri" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="storageContainerName" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="storageAccessKey" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="password" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="areSystemDbsIncludedInBackup" Type="System.Nullable&lt;System.Boolean&gt;" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="backupScheduleType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqVmBackupScheduleType&gt;" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="fullBackupFrequency" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmFullBackupFrequency&gt;" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="daysOfWeek" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupDayOfWeek&gt;" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="fullBackupStartHour" Type="System.Nullable&lt;System.Int32&gt;" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="fullBackupWindowHours" Type="System.Nullable&lt;System.Int32&gt;" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="logBackupFrequency" Type="System.Nullable&lt;System.Int32&gt;" Index="13" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="isEnabled" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="isEncryptionEnabled" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="retentionPeriodInDays" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="storageAccountUri" Type="System.Uri" />
+        <Parameter Name="storageContainerName" Type="System.String" />
+        <Parameter Name="storageAccessKey" Type="System.String" />
+        <Parameter Name="password" Type="System.String" />
+        <Parameter Name="areSystemDbsIncludedInBackup" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="backupScheduleType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqVmBackupScheduleType&gt;" />
+        <Parameter Name="fullBackupFrequency" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmFullBackupFrequency&gt;" />
+        <Parameter Name="daysOfWeek" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupDayOfWeek&gt;" />
+        <Parameter Name="fullBackupStartHour" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="fullBackupWindowHours" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="logBackupFrequency" Type="System.Nullable&lt;System.Int32&gt;" />
       </Parameters>
       <Docs>
         <param name="isEnabled"> Enable or disable autobackup on SQL virtual machine. </param>
@@ -217,21 +222,19 @@
       </Docs>
     </Member>
     <Member MemberName="SqlVmData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.SqlVirtualMachine.SqlVmData SqlVmData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, Azure.ResourceManager.Models.ManagedServiceIdentity identity, Azure.Core.ResourceIdentifier virtualMachineResourceId, string provisioningState, string sqlImageOffer, Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType? sqlServerLicenseType, Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode? sqlManagement, Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku? sqlImageSku, Azure.Core.ResourceIdentifier sqlVmGroupResourceId, Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials windowsServerFailoverClusterDomainCredentials, System.Net.IPAddress windowsServerFailoverClusterStaticIP, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings autoPatchingSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings autoBackupSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings keyVaultCredentialSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings serverConfigurationsManagementSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings storageConfigurationSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings assessmentSettings);" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.SqlVirtualMachine.SqlVmData SqlVmData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, Azure.ResourceManager.Models.ManagedServiceIdentity identity, Azure.Core.ResourceIdentifier virtualMachineResourceId, string provisioningState, string sqlImageOffer, Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType? sqlServerLicenseType, Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode? sqlManagement, Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku? sqlImageSku, Azure.Core.ResourceIdentifier sqlVmGroupResourceId, Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials windowsServerFailoverClusterDomainCredentials, System.Net.IPAddress windowsServerFailoverClusterStaticIP, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings autoPatchingSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings autoBackupSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings keyVaultCredentialSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings serverConfigurationsManagementSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings storageConfigurationSettings, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings assessmentSettings);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.SqlVirtualMachine.SqlVmData SqlVmData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.Models.ManagedServiceIdentity identity, class Azure.Core.ResourceIdentifier virtualMachineResourceId, string provisioningState, string sqlImageOffer, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType&gt; sqlServerLicenseType, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode&gt; sqlManagement, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku&gt; sqlImageSku, class Azure.Core.ResourceIdentifier sqlVmGroupResourceId, class Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials windowsServerFailoverClusterDomainCredentials, class System.Net.IPAddress windowsServerFailoverClusterStaticIP, class Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings autoPatchingSettings, class Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings autoBackupSettings, class Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings keyVaultCredentialSettings, class Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings serverConfigurationsManagementSettings, class Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings storageConfigurationSettings, class Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings assessmentSettings) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.SqlVirtualMachine.Models.ArmSqlVirtualMachineModelFactory.SqlVmData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.ResourceManager.Models.ManagedServiceIdentity,Azure.Core.ResourceIdentifier,System.String,System.String,System.Nullable{Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType},System.Nullable{Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode},System.Nullable{Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku},Azure.Core.ResourceIdentifier,Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials,System.Net.IPAddress,Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings,Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings,Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings,Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings,Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings,Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SqlVmData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, identity As ManagedServiceIdentity, virtualMachineResourceId As ResourceIdentifier, provisioningState As String, sqlImageOffer As String, sqlServerLicenseType As Nullable(Of SqlServerLicenseType), sqlManagement As Nullable(Of SqlManagementMode), sqlImageSku As Nullable(Of SqlImageSku), sqlVmGroupResourceId As ResourceIdentifier, windowsServerFailoverClusterDomainCredentials As WindowsServerFailoverClusterDomainCredentials, windowsServerFailoverClusterStaticIP As IPAddress, autoPatchingSettings As SqlVmAutoPatchingSettings, autoBackupSettings As SqlVmAutoBackupSettings, keyVaultCredentialSettings As SqlVmKeyVaultCredentialSettings, serverConfigurationsManagementSettings As SqlServerConfigurationsManagementSettings, storageConfigurationSettings As SqlVmStorageConfigurationSettings, assessmentSettings As SqlVmAssessmentSettings) As SqlVmData" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function SqlVmData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, identity As ManagedServiceIdentity, virtualMachineResourceId As ResourceIdentifier, provisioningState As String, sqlImageOffer As String, sqlServerLicenseType As Nullable(Of SqlServerLicenseType), sqlManagement As Nullable(Of SqlManagementMode), sqlImageSku As Nullable(Of SqlImageSku), sqlVmGroupResourceId As ResourceIdentifier, windowsServerFailoverClusterDomainCredentials As WindowsServerFailoverClusterDomainCredentials, windowsServerFailoverClusterStaticIP As IPAddress, autoPatchingSettings As SqlVmAutoPatchingSettings, autoBackupSettings As SqlVmAutoBackupSettings, keyVaultCredentialSettings As SqlVmKeyVaultCredentialSettings, serverConfigurationsManagementSettings As SqlServerConfigurationsManagementSettings, storageConfigurationSettings As SqlVmStorageConfigurationSettings, assessmentSettings As SqlVmAssessmentSettings) As SqlVmData" />
       <MemberSignature Language="F#" Value="static member SqlVmData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.Models.ManagedServiceIdentity * Azure.Core.ResourceIdentifier * string * string * Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType&gt; * Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode&gt; * Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku&gt; * Azure.Core.ResourceIdentifier * Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials * System.Net.IPAddress * Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings * Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings * Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings * Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings * Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings * Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings -&gt; Azure.ResourceManager.SqlVirtualMachine.SqlVmData" Usage="Azure.ResourceManager.SqlVirtualMachine.Models.ArmSqlVirtualMachineModelFactory.SqlVmData (id, name, resourceType, systemData, tags, location, identity, virtualMachineResourceId, provisioningState, sqlImageOffer, sqlServerLicenseType, sqlManagement, sqlImageSku, sqlVmGroupResourceId, windowsServerFailoverClusterDomainCredentials, windowsServerFailoverClusterStaticIP, autoPatchingSettings, autoBackupSettings, keyVaultCredentialSettings, serverConfigurationsManagementSettings, storageConfigurationSettings, assessmentSettings)" />
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.SqlVirtualMachine.SqlVmData SqlVmData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.Core.ResourceIdentifier virtualMachineResourceId = default, string provisioningState = default, string sqlImageOffer = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType? sqlServerLicenseType = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode? sqlManagement = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku? sqlImageSku = default, Azure.Core.ResourceIdentifier sqlVmGroupResourceId = default, Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials windowsServerFailoverClusterDomainCredentials = default, System.Net.IPAddress windowsServerFailoverClusterStaticIP = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings autoPatchingSettings = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings autoBackupSettings = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings keyVaultCredentialSettings = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings serverConfigurationsManagementSettings = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings storageConfigurationSettings = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings assessmentSettings = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SqlVmData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional virtualMachineResourceId As ResourceIdentifier = Nothing, Optional provisioningState As String = Nothing, Optional sqlImageOffer As String = Nothing, Optional sqlServerLicenseType As Nullable(Of SqlServerLicenseType) = Nothing, Optional sqlManagement As Nullable(Of SqlManagementMode) = Nothing, Optional sqlImageSku As Nullable(Of SqlImageSku) = Nothing, Optional sqlVmGroupResourceId As ResourceIdentifier = Nothing, Optional windowsServerFailoverClusterDomainCredentials As WindowsServerFailoverClusterDomainCredentials = Nothing, Optional windowsServerFailoverClusterStaticIP As IPAddress = Nothing, Optional autoPatchingSettings As SqlVmAutoPatchingSettings = Nothing, Optional autoBackupSettings As SqlVmAutoBackupSettings = Nothing, Optional keyVaultCredentialSettings As SqlVmKeyVaultCredentialSettings = Nothing, Optional serverConfigurationsManagementSettings As SqlServerConfigurationsManagementSettings = Nothing, Optional storageConfigurationSettings As SqlVmStorageConfigurationSettings = Nothing, Optional assessmentSettings As SqlVmAssessmentSettings = Nothing) As SqlVmData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
-        <Attribute FrameworkAlternate="azure-dotnet">
+        <Attribute>
           <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
           <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
         </Attribute>
@@ -301,40 +304,41 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.SqlVmData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="virtualMachineResourceId" Type="Azure.Core.ResourceIdentifier" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.String" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlImageOffer" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlServerLicenseType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType&gt;" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlManagement" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode&gt;" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="leastPrivilegeMode" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmLeastPrivilegeMode&gt;" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlImageSku" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku&gt;" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlVmGroupResourceId" Type="Azure.Core.ResourceIdentifier" Index="13" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="windowsServerFailoverClusterDomainCredentials" Type="Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials" Index="14" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="windowsServerFailoverClusterStaticIP" Type="System.Net.IPAddress" Index="15" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="autoPatchingSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings" Index="16" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="autoBackupSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings" Index="17" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="keyVaultCredentialSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings" Index="18" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="serverConfigurationsManagementSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings" Index="19" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="storageConfigurationSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings" Index="20" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="troubleshootingStatus" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshootingStatus" Index="21" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="assessmentSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings" Index="22" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="enableAutomaticUpgrade" Type="System.Nullable&lt;System.Boolean&gt;" Index="23" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="additionalVmPatch" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAdditionalOsPatch&gt;" Index="24" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="virtualMachineIdentitySettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmIdentity" Index="25" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="osType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmOsType&gt;" Index="26" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlVmName" Type="System.String" Index="27" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="28" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="virtualMachineResourceId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="provisioningState" Type="System.String" />
+        <Parameter Name="sqlImageOffer" Type="System.String" />
+        <Parameter Name="sqlServerLicenseType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerLicenseType&gt;" />
+        <Parameter Name="sqlManagement" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlManagementMode&gt;" />
+        <Parameter Name="leastPrivilegeMode" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmLeastPrivilegeMode&gt;" />
+        <Parameter Name="sqlImageSku" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlImageSku&gt;" />
+        <Parameter Name="sqlVmGroupResourceId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="windowsServerFailoverClusterDomainCredentials" Type="Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainCredentials" />
+        <Parameter Name="windowsServerFailoverClusterStaticIP" Type="System.Net.IPAddress" />
+        <Parameter Name="autoPatchingSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoPatchingSettings" />
+        <Parameter Name="autoBackupSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAutoBackupSettings" />
+        <Parameter Name="keyVaultCredentialSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmKeyVaultCredentialSettings" />
+        <Parameter Name="serverConfigurationsManagementSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlServerConfigurationsManagementSettings" />
+        <Parameter Name="storageConfigurationSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmStorageConfigurationSettings" />
+        <Parameter Name="troubleshootingStatus" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshootingStatus" />
+        <Parameter Name="assessmentSettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAssessmentSettings" />
+        <Parameter Name="enableAutomaticUpgrade" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="additionalVmPatch" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmAdditionalOsPatch&gt;" />
+        <Parameter Name="virtualMachineIdentitySettings" Type="Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmIdentity" />
+        <Parameter Name="osType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmOsType&gt;" />
+        <Parameter Name="sqlVmName" Type="System.String" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -372,21 +376,19 @@
       </Docs>
     </Member>
     <Member MemberName="SqlVmGroupData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.SqlVirtualMachine.SqlVmGroupData SqlVmGroupData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, string provisioningState, string sqlImageOffer, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku? sqlImageSku, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType? scaleType, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType? clusterManagerType, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration? clusterConfiguration, Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile windowsServerFailoverClusterDomainProfile);" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.SqlVirtualMachine.SqlVmGroupData SqlVmGroupData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, string provisioningState, string sqlImageOffer, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku? sqlImageSku, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType? scaleType, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType? clusterManagerType, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration? clusterConfiguration, Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile windowsServerFailoverClusterDomainProfile);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.SqlVirtualMachine.SqlVmGroupData SqlVmGroupData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, string provisioningState, string sqlImageOffer, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku&gt; sqlImageSku, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType&gt; scaleType, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType&gt; clusterManagerType, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration&gt; clusterConfiguration, class Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile windowsServerFailoverClusterDomainProfile) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.SqlVirtualMachine.Models.ArmSqlVirtualMachineModelFactory.SqlVmGroupData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.String,System.String,System.Nullable{Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku},System.Nullable{Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType},System.Nullable{Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType},System.Nullable{Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration},Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SqlVmGroupData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, provisioningState As String, sqlImageOffer As String, sqlImageSku As Nullable(Of SqlVmGroupImageSku), scaleType As Nullable(Of SqlVmGroupScaleType), clusterManagerType As Nullable(Of SqlVmClusterManagerType), clusterConfiguration As Nullable(Of SqlVmClusterConfiguration), windowsServerFailoverClusterDomainProfile As WindowsServerFailoverClusterDomainProfile) As SqlVmGroupData" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function SqlVmGroupData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, provisioningState As String, sqlImageOffer As String, sqlImageSku As Nullable(Of SqlVmGroupImageSku), scaleType As Nullable(Of SqlVmGroupScaleType), clusterManagerType As Nullable(Of SqlVmClusterManagerType), clusterConfiguration As Nullable(Of SqlVmClusterConfiguration), windowsServerFailoverClusterDomainProfile As WindowsServerFailoverClusterDomainProfile) As SqlVmGroupData" />
       <MemberSignature Language="F#" Value="static member SqlVmGroupData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * string * string * Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku&gt; * Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType&gt; * Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType&gt; * Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration&gt; * Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile -&gt; Azure.ResourceManager.SqlVirtualMachine.SqlVmGroupData" Usage="Azure.ResourceManager.SqlVirtualMachine.Models.ArmSqlVirtualMachineModelFactory.SqlVmGroupData (id, name, resourceType, systemData, tags, location, provisioningState, sqlImageOffer, sqlImageSku, scaleType, clusterManagerType, clusterConfiguration, windowsServerFailoverClusterDomainProfile)" />
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.SqlVirtualMachine.SqlVmGroupData SqlVmGroupData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, string provisioningState = default, string sqlImageOffer = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku? sqlImageSku = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType? scaleType = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType? clusterManagerType = default, Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration? clusterConfiguration = default, Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile windowsServerFailoverClusterDomainProfile = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SqlVmGroupData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional provisioningState As String = Nothing, Optional sqlImageOffer As String = Nothing, Optional sqlImageSku As Nullable(Of SqlVmGroupImageSku) = Nothing, Optional scaleType As Nullable(Of SqlVmGroupScaleType) = Nothing, Optional clusterManagerType As Nullable(Of SqlVmClusterManagerType) = Nothing, Optional clusterConfiguration As Nullable(Of SqlVmClusterConfiguration) = Nothing, Optional windowsServerFailoverClusterDomainProfile As WindowsServerFailoverClusterDomainProfile = Nothing) As SqlVmGroupData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
-        <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
-        <Attribute FrameworkAlternate="azure-dotnet">
+        <Attribute>
           <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
           <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
         </Attribute>
@@ -438,25 +440,26 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.SqlVmGroupData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlImageOffer" Type="System.String" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlImageSku" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku&gt;" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="scaleType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType&gt;" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="clusterManagerType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType&gt;" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="clusterConfiguration" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration&gt;" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="windowsServerFailoverClusterDomainProfile" Type="Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sqlVmGroupName" Type="System.String" Index="13" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="provisioningState" Type="System.String" />
+        <Parameter Name="sqlImageOffer" Type="System.String" />
+        <Parameter Name="sqlImageSku" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupImageSku&gt;" />
+        <Parameter Name="scaleType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupScaleType&gt;" />
+        <Parameter Name="clusterManagerType" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterManagerType&gt;" />
+        <Parameter Name="clusterConfiguration" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmClusterConfiguration&gt;" />
+        <Parameter Name="windowsServerFailoverClusterDomainProfile" Type="Azure.ResourceManager.SqlVirtualMachine.Models.WindowsServerFailoverClusterDomainProfile" />
+        <Parameter Name="sqlVmGroupName" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -488,12 +491,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmGroupPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> Resource tags. </param>
@@ -512,12 +516,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> Resource tags. </param>
@@ -536,16 +541,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshooting</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="startTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="endTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="troubleshootingScenario" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshootingScenario&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="troubleshootingAdditionalUnhealthyReplicaInfoAvailabilityGroupName" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="virtualMachineResourceId" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="startTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="endTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="troubleshootingScenario" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshootingScenario&gt;" />
+        <Parameter Name="troubleshootingAdditionalUnhealthyReplicaInfoAvailabilityGroupName" Type="System.String" />
+        <Parameter Name="virtualMachineResourceId" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="startTimeUtc"> Start time in UTC timezone. </param>
@@ -568,17 +574,18 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.SqlVirtualMachine</AssemblyName>
         <AssemblyVersion>1.1.2.0</AssemblyVersion>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshootingStatus</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="rootCause" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="lastTriggerTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="startTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="endTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="troubleshootingScenario" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshootingScenario&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="troubleshootingAdditionalUnhealthyReplicaInfoAvailabilityGroupName" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="rootCause" Type="System.String" />
+        <Parameter Name="lastTriggerTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="startTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="endTimeUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
+        <Parameter Name="troubleshootingScenario" Type="System.Nullable&lt;Azure.ResourceManager.SqlVirtualMachine.Models.SqlVmTroubleshootingScenario&gt;" />
+        <Parameter Name="troubleshootingAdditionalUnhealthyReplicaInfoAvailabilityGroupName" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="rootCause"> Root cause of the issue. </param>

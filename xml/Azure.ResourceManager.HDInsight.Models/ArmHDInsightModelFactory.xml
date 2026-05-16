@@ -14,7 +14,7 @@
   </Base>
   <Interfaces />
   <Docs>
-    <summary> Model factory for models. </summary>
+    <summary> A factory class for creating instances of the models for mocking. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
@@ -39,23 +39,67 @@
       <Docs>
         <param name="scriptActions"> The list of run time script actions. </param>
         <param name="persistOnSuccess"> Gets or sets if the scripts needs to be persisted. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.ExecuteScriptActionContent" />. </summary>
+        <summary> The parameters for the script actions to execute on a running cluster. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.ExecuteScriptActionContent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
     <Member MemberName="HDInsightApplicationData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightApplicationData HDInsightApplicationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties properties = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightApplicationData HDInsightApplicationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.HDInsightApplicationData HDInsightApplicationData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightApplicationData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightApplicationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As HDInsightApplicationProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As HDInsightApplicationData" />
+      <MemberSignature Language="F#" Value="static member HDInsightApplicationData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.HDInsight.HDInsightApplicationData" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightApplicationData (id, name, resourceType, systemData, properties, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.HDInsightApplicationData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="properties"> The properties of the application. </param>
+        <param name="eTag"> The ETag for the application. </param>
+        <param name="tags"> The tags for the application. </param>
+        <summary> The HDInsight cluster application. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.HDInsightApplicationData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightApplicationData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightApplicationData HDInsightApplicationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties properties = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.HDInsightApplicationData HDInsightApplicationData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties properties) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightApplicationData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightApplicationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As HDInsightApplicationProperties = Nothing) As HDInsightApplicationData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightApplicationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As HDInsightApplicationProperties = Nothing) As HDInsightApplicationData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member HDInsightApplicationData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties -&gt; Azure.ResourceManager.HDInsight.HDInsightApplicationData" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightApplicationData (id, name, resourceType, systemData, etag, tags, properties)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightApplicationData HDInsightApplicationData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.ResourceManager.HDInsight.Models.HDInsightApplicationProperties properties);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightApplicationData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), properties As HDInsightApplicationProperties) As HDInsightApplicationData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
         <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.HDInsight.HDInsightApplicationData</ReturnType>
       </ReturnValue>
@@ -76,7 +120,7 @@
         <param name="etag"> The ETag for the application. </param>
         <param name="tags"> The tags for the application. </param>
         <param name="properties"> The properties of the application. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.HDInsightApplicationData" />. </summary>
+        <summary> Initializes a new instance of HDInsightApplicationData. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.HDInsightApplicationData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -113,7 +157,7 @@
         <param name="privateIPAddress"> The private ip address of the endpoint. </param>
         <param name="subDomainSuffix"> The subdomain suffix of the application. </param>
         <param name="disableGatewayAuth"> The value indicates whether to disable GatewayAuth. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightApplicationHttpsEndpoint" />. </summary>
+        <summary> Gets the application HTTP endpoints. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightApplicationHttpsEndpoint" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -192,6 +236,58 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="HDInsightAutoScaleRecurrence">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleRecurrence HDInsightAutoScaleRecurrence (string timeZone = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule&gt; schedule = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleRecurrence HDInsightAutoScaleRecurrence(string timeZone, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule&gt; schedule) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightAutoScaleRecurrence(System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightAutoScaleRecurrence (Optional timeZone As String = Nothing, Optional schedule As IEnumerable(Of HDInsightAutoScaleSchedule) = Nothing) As HDInsightAutoScaleRecurrence" />
+      <MemberSignature Language="F#" Value="static member HDInsightAutoScaleRecurrence : string * seq&lt;Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule&gt; -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleRecurrence" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightAutoScaleRecurrence (timeZone, schedule)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleRecurrence</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="timeZone" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="schedule" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="timeZone"> The time zone for the autoscale schedule times. </param>
+        <param name="schedule"> Array of schedule-based autoscale rules. </param>
+        <summary> Schedule-based autoscale request parameters. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleRecurrence" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightAutoScaleSchedule">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule HDInsightAutoScaleSchedule (System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightDayOfWeek&gt; days = default, Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleTimeAndCapacity timeAndCapacity = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule HDInsightAutoScaleSchedule(class System.Collections.Generic.IEnumerable`1&lt;valuetype Azure.ResourceManager.HDInsight.Models.HDInsightDayOfWeek&gt; days, class Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleTimeAndCapacity timeAndCapacity) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightAutoScaleSchedule(System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.HDInsightDayOfWeek},Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleTimeAndCapacity)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightAutoScaleSchedule (Optional days As IEnumerable(Of HDInsightDayOfWeek) = Nothing, Optional timeAndCapacity As HDInsightAutoScaleTimeAndCapacity = Nothing) As HDInsightAutoScaleSchedule" />
+      <MemberSignature Language="F#" Value="static member HDInsightAutoScaleSchedule : seq&lt;Azure.ResourceManager.HDInsight.Models.HDInsightDayOfWeek&gt; * Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleTimeAndCapacity -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightAutoScaleSchedule (days, timeAndCapacity)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="days" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightDayOfWeek&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="timeAndCapacity" Type="Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleTimeAndCapacity" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="days"> Days of the week for a schedule-based autoscale rule. </param>
+        <param name="timeAndCapacity"> Time and capacity for a schedule-based autoscale rule. </param>
+        <summary> Parameters for a schedule-based autoscale rule, consisting of an array of days + a time and capacity. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleSchedule" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="HDInsightAzureMonitorExtensionStatus">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorExtensionStatus HDInsightAzureMonitorExtensionStatus (bool? isClusterMonitoringEnabled = default, string workspaceId = default, Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorSelectedConfigurations selectedConfigurations = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorExtensionStatus HDInsightAzureMonitorExtensionStatus(valuetype System.Nullable`1&lt;bool&gt; isClusterMonitoringEnabled, string workspaceId, class Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorSelectedConfigurations selectedConfigurations) cil managed" />
@@ -216,8 +312,36 @@
         <param name="isClusterMonitoringEnabled"> The status of the monitor on the HDInsight cluster. </param>
         <param name="workspaceId"> The workspace ID of the monitor on the HDInsight cluster. </param>
         <param name="selectedConfigurations"> The selected configurations. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorExtensionStatus" />. </summary>
+        <summary> The azure monitor status response. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorExtensionStatus" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightAzureMonitorSelectedConfigurations">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorSelectedConfigurations HDInsightAzureMonitorSelectedConfigurations (string configurationVersion = default, System.Collections.Generic.IDictionary&lt;string,string&gt; globalConfigurations = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorTableConfiguration&gt; tableList = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorSelectedConfigurations HDInsightAzureMonitorSelectedConfigurations(string configurationVersion, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; globalConfigurations, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorTableConfiguration&gt; tableList) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightAzureMonitorSelectedConfigurations(System.String,System.Collections.Generic.IDictionary{System.String,System.String},System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorTableConfiguration})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightAzureMonitorSelectedConfigurations (Optional configurationVersion As String = Nothing, Optional globalConfigurations As IDictionary(Of String, String) = Nothing, Optional tableList As IEnumerable(Of HDInsightAzureMonitorTableConfiguration) = Nothing) As HDInsightAzureMonitorSelectedConfigurations" />
+      <MemberSignature Language="F#" Value="static member HDInsightAzureMonitorSelectedConfigurations : string * System.Collections.Generic.IDictionary&lt;string, string&gt; * seq&lt;Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorTableConfiguration&gt; -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorSelectedConfigurations" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightAzureMonitorSelectedConfigurations (configurationVersion, globalConfigurations, tableList)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorSelectedConfigurations</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="configurationVersion" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="globalConfigurations" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tableList" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorTableConfiguration&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="configurationVersion"> The configuration version. </param>
+        <param name="globalConfigurations"> The global configurations of selected configurations. </param>
+        <param name="tableList"> The table list. </param>
+        <summary> The selected configurations for azure monitor. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightAzureMonitorSelectedConfigurations" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -245,7 +369,7 @@
         <param name="meterParameter"> The virtual machine sizes. </param>
         <param name="meter"> The HDInsight meter guid. </param>
         <param name="unit"> The unit of meter, VMHours or CoreHours. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightBillingMeters" />. </summary>
+        <summary> The billing meters. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightBillingMeters" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -274,7 +398,7 @@
         <param name="region"> The region or location. </param>
         <param name="billingMeters"> The billing meter information. </param>
         <param name="diskBillingMeters"> The managed disk billing information. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightBillingResources" />. </summary>
+        <summary> The billing resources. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightBillingResources" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -307,7 +431,7 @@
         <param name="vmSizeFilters"> The virtual machine filtering mode. Effectively this can enabling or disabling the virtual machine sizes in a particular set. </param>
         <param name="vmSizeProperties"> The vm size properties. </param>
         <param name="billingResources"> The billing and managed disk billing resources for a region. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightBillingSpecsListResult" />. </summary>
+        <summary> The response for the operation to get regional billingSpecs for a subscription. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightBillingSpecsListResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -338,7 +462,7 @@
         <param name="regions"> The virtual machine size compatibility features. </param>
         <param name="features"> The capability features. </param>
         <param name="quota"> The quota capability. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightCapabilitiesResult" />. </summary>
+        <summary> The Get Capabilities operation response. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightCapabilitiesResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -375,7 +499,7 @@
         <param name="resourceId"> The resource id of azure active directory domain service. </param>
         <param name="subnetId"> The subnet resource id. </param>
         <param name="tenantId"> The tenant id of azure active directory domain service . </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterAaddsDetail" />. </summary>
+        <summary> The Azure active directory domain service resource details. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterAaddsDetail" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -400,8 +524,130 @@
       </Parameters>
       <Docs>
         <param name="configurations"> The configuration object for the specified configuration for the specified cluster. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterConfigurations" />. </summary>
+        <summary> The configuration object for the specified cluster. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterConfigurations" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterCreateOrUpdateContent">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateContent HDInsightClusterCreateOrUpdateContent (Azure.Core.AzureLocation? location = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default, Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties properties = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateContent HDInsightClusterCreateOrUpdateContent(valuetype System.Nullable`1&lt;valuetype Azure.Core.AzureLocation&gt; location, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class System.Collections.Generic.IEnumerable`1&lt;string&gt; zones, class Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties properties, class Azure.ResourceManager.Models.ManagedServiceIdentity identity) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterCreateOrUpdateContent(System.Nullable{Azure.Core.AzureLocation},System.Collections.Generic.IDictionary{System.String,System.String},System.Collections.Generic.IEnumerable{System.String},Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties,Azure.ResourceManager.Models.ManagedServiceIdentity)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterCreateOrUpdateContent (Optional location As Nullable(Of AzureLocation) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional zones As IEnumerable(Of String) = Nothing, Optional properties As HDInsightClusterCreateOrUpdateProperties = Nothing, Optional identity As ManagedServiceIdentity = Nothing) As HDInsightClusterCreateOrUpdateContent" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterCreateOrUpdateContent : Nullable&lt;Azure.Core.AzureLocation&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * seq&lt;string&gt; * Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties * Azure.ResourceManager.Models.ManagedServiceIdentity -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateContent" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterCreateOrUpdateContent (location, tags, zones, properties, identity)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateContent</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="zones" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="location"> The location of the cluster. </param>
+        <param name="tags"> The resource tags. </param>
+        <param name="zones"> The availability zones. </param>
+        <param name="properties"> The cluster create parameters. </param>
+        <param name="identity"> The identity of the cluster, if configured. </param>
+        <summary> The CreateCluster request parameters. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateContent" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterCreateOrUpdateProperties">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties HDInsightClusterCreateOrUpdateProperties (string clusterVersion = default, Azure.ResourceManager.HDInsight.Models.HDInsightOSType? osType = default, Azure.ResourceManager.HDInsight.Models.HDInsightTier? tier = default, Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition clusterDefinition = default, Azure.ResourceManager.HDInsight.Models.KafkaRestProperties kafkaRestProperties = default, Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile securityProfile = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole&gt; computeRoles = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightStorageAccountInfo&gt; storageAccounts = default, Azure.ResourceManager.HDInsight.Models.HDInsightDiskEncryptionProperties diskEncryptionProperties = default, bool? isEncryptionInTransitEnabled = default, string minSupportedTlsVersion = default, Azure.ResourceManager.HDInsight.Models.HDInsightClusterNetworkProperties networkProperties = default, Azure.ResourceManager.HDInsight.Models.HDInsightComputeIsolationProperties computeIsolationProperties = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightPrivateLinkConfiguration&gt; privateLinkConfigurations = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties HDInsightClusterCreateOrUpdateProperties(string clusterVersion, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.HDInsight.Models.HDInsightOSType&gt; osType, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.HDInsight.Models.HDInsightTier&gt; tier, class Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition clusterDefinition, class Azure.ResourceManager.HDInsight.Models.KafkaRestProperties kafkaRestProperties, class Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile securityProfile, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole&gt; computeRoles, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.HDInsightStorageAccountInfo&gt; storageAccounts, class Azure.ResourceManager.HDInsight.Models.HDInsightDiskEncryptionProperties diskEncryptionProperties, valuetype System.Nullable`1&lt;bool&gt; isEncryptionInTransitEnabled, string minSupportedTlsVersion, class Azure.ResourceManager.HDInsight.Models.HDInsightClusterNetworkProperties networkProperties, class Azure.ResourceManager.HDInsight.Models.HDInsightComputeIsolationProperties computeIsolationProperties, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.HDInsightPrivateLinkConfiguration&gt; privateLinkConfigurations) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterCreateOrUpdateProperties(System.String,System.Nullable{Azure.ResourceManager.HDInsight.Models.HDInsightOSType},System.Nullable{Azure.ResourceManager.HDInsight.Models.HDInsightTier},Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition,Azure.ResourceManager.HDInsight.Models.KafkaRestProperties,Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile,System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole},System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.HDInsightStorageAccountInfo},Azure.ResourceManager.HDInsight.Models.HDInsightDiskEncryptionProperties,System.Nullable{System.Boolean},System.String,Azure.ResourceManager.HDInsight.Models.HDInsightClusterNetworkProperties,Azure.ResourceManager.HDInsight.Models.HDInsightComputeIsolationProperties,System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.HDInsightPrivateLinkConfiguration})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterCreateOrUpdateProperties (Optional clusterVersion As String = Nothing, Optional osType As Nullable(Of HDInsightOSType) = Nothing, Optional tier As Nullable(Of HDInsightTier) = Nothing, Optional clusterDefinition As HDInsightClusterDefinition = Nothing, Optional kafkaRestProperties As KafkaRestProperties = Nothing, Optional securityProfile As HDInsightSecurityProfile = Nothing, Optional computeRoles As IEnumerable(Of HDInsightClusterRole) = Nothing, Optional storageAccounts As IEnumerable(Of HDInsightStorageAccountInfo) = Nothing, Optional diskEncryptionProperties As HDInsightDiskEncryptionProperties = Nothing, Optional isEncryptionInTransitEnabled As Nullable(Of Boolean) = Nothing, Optional minSupportedTlsVersion As String = Nothing, Optional networkProperties As HDInsightClusterNetworkProperties = Nothing, Optional computeIsolationProperties As HDInsightComputeIsolationProperties = Nothing, Optional privateLinkConfigurations As IEnumerable(Of HDInsightPrivateLinkConfiguration) = Nothing) As HDInsightClusterCreateOrUpdateProperties" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterCreateOrUpdateProperties : string * Nullable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightOSType&gt; * Nullable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightTier&gt; * Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition * Azure.ResourceManager.HDInsight.Models.KafkaRestProperties * Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile * seq&lt;Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole&gt; * seq&lt;Azure.ResourceManager.HDInsight.Models.HDInsightStorageAccountInfo&gt; * Azure.ResourceManager.HDInsight.Models.HDInsightDiskEncryptionProperties * Nullable&lt;bool&gt; * string * Azure.ResourceManager.HDInsight.Models.HDInsightClusterNetworkProperties * Azure.ResourceManager.HDInsight.Models.HDInsightComputeIsolationProperties * seq&lt;Azure.ResourceManager.HDInsight.Models.HDInsightPrivateLinkConfiguration&gt; -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterCreateOrUpdateProperties (clusterVersion, osType, tier, clusterDefinition, kafkaRestProperties, securityProfile, computeRoles, storageAccounts, diskEncryptionProperties, isEncryptionInTransitEnabled, minSupportedTlsVersion, networkProperties, computeIsolationProperties, privateLinkConfigurations)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="clusterVersion" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="osType" Type="System.Nullable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightOSType&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tier" Type="System.Nullable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightTier&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="clusterDefinition" Type="Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="kafkaRestProperties" Type="Azure.ResourceManager.HDInsight.Models.KafkaRestProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="securityProfile" Type="Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="computeRoles" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="storageAccounts" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightStorageAccountInfo&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="diskEncryptionProperties" Type="Azure.ResourceManager.HDInsight.Models.HDInsightDiskEncryptionProperties" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="isEncryptionInTransitEnabled" Type="System.Nullable&lt;System.Boolean&gt;" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="minSupportedTlsVersion" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="networkProperties" Type="Azure.ResourceManager.HDInsight.Models.HDInsightClusterNetworkProperties" Index="11" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="computeIsolationProperties" Type="Azure.ResourceManager.HDInsight.Models.HDInsightComputeIsolationProperties" Index="12" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="privateLinkConfigurations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightPrivateLinkConfiguration&gt;" Index="13" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="clusterVersion"> The version of the cluster. </param>
+        <param name="osType"> The type of operating system. </param>
+        <param name="tier"> The cluster tier. </param>
+        <param name="clusterDefinition"> The cluster definition. </param>
+        <param name="kafkaRestProperties"> The cluster kafka rest proxy configuration. </param>
+        <param name="securityProfile"> The security profile. </param>
+        <param name="computeRoles"> The list of roles in the cluster. </param>
+        <param name="storageAccounts"> The list of storage accounts in the cluster. </param>
+        <param name="diskEncryptionProperties"> The disk encryption properties. </param>
+        <param name="isEncryptionInTransitEnabled"> Indicates whether or not inter cluster node communication is encrypted in transit. </param>
+        <param name="minSupportedTlsVersion"> The minimal supported tls version. </param>
+        <param name="networkProperties"> The network properties. </param>
+        <param name="computeIsolationProperties"> The compute isolation properties. </param>
+        <param name="privateLinkConfigurations"> The private link configurations. </param>
+        <summary>To be added.</summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterCreationValidateContent">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreationValidateContent HDInsightClusterCreationValidateContent (Azure.Core.AzureLocation? location = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default, Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties properties = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, string name = default, string clusterCreateRequestValidationParametersType = default, Guid? tenantId = default, bool? fetchAaddsResource = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreationValidateContent HDInsightClusterCreationValidateContent(valuetype System.Nullable`1&lt;valuetype Azure.Core.AzureLocation&gt; location, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class System.Collections.Generic.IEnumerable`1&lt;string&gt; zones, class Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties properties, class Azure.ResourceManager.Models.ManagedServiceIdentity identity, string name, string clusterCreateRequestValidationParametersType, valuetype System.Nullable`1&lt;valuetype System.Guid&gt; tenantId, valuetype System.Nullable`1&lt;bool&gt; fetchAaddsResource) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterCreationValidateContent(System.Nullable{Azure.Core.AzureLocation},System.Collections.Generic.IDictionary{System.String,System.String},System.Collections.Generic.IEnumerable{System.String},Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties,Azure.ResourceManager.Models.ManagedServiceIdentity,System.String,System.String,System.Nullable{System.Guid},System.Nullable{System.Boolean})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterCreationValidateContent (Optional location As Nullable(Of AzureLocation) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional zones As IEnumerable(Of String) = Nothing, Optional properties As HDInsightClusterCreateOrUpdateProperties = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional name As String = Nothing, Optional clusterCreateRequestValidationParametersType As String = Nothing, Optional tenantId As Nullable(Of Guid) = Nothing, Optional fetchAaddsResource As Nullable(Of Boolean) = Nothing) As HDInsightClusterCreationValidateContent" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterCreationValidateContent : Nullable&lt;Azure.Core.AzureLocation&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * seq&lt;string&gt; * Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties * Azure.ResourceManager.Models.ManagedServiceIdentity * string * string * Nullable&lt;Guid&gt; * Nullable&lt;bool&gt; -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreationValidateContent" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterCreationValidateContent (location, tags, zones, properties, identity, name, clusterCreateRequestValidationParametersType, tenantId, fetchAaddsResource)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreationValidateContent</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="zones" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreateOrUpdateProperties" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="clusterCreateRequestValidationParametersType" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tenantId" Type="System.Nullable&lt;System.Guid&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="fetchAaddsResource" Type="System.Nullable&lt;System.Boolean&gt;" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="location"> The location of the cluster. </param>
+        <param name="tags"> The resource tags. </param>
+        <param name="zones"> The availability zones. </param>
+        <param name="properties"> The cluster create parameters. </param>
+        <param name="identity"> The identity of the cluster, if configured. </param>
+        <param name="name"> The cluster name. </param>
+        <param name="clusterCreateRequestValidationParametersType"> The resource type. </param>
+        <param name="tenantId"> The tenant id. </param>
+        <param name="fetchAaddsResource"> This indicates whether fetch Aadds resource or not. </param>
+        <summary> The cluster create request specification. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreationValidateContent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -431,23 +677,73 @@
         <param name="validationWarnings"> The validation warnings. </param>
         <param name="estimatedCreationDuration"> The estimated creation duration. </param>
         <param name="aaddsResourcesDetails"> The Azure active directory domain service resource details. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreationValidateResult" />. </summary>
+        <summary> The response of cluster create request validation. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterCreationValidateResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
     <Member MemberName="HDInsightClusterData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightClusterData HDInsightClusterData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ETag? etag = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default, Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties properties = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightClusterData HDInsightClusterData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.HDInsightClusterData HDInsightClusterData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IEnumerable`1&lt;string&gt; zones, class Azure.ResourceManager.Models.ManagedServiceIdentity identity) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IEnumerable{System.String},Azure.ResourceManager.Models.ManagedServiceIdentity)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional properties As HDInsightClusterProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional zones As IEnumerable(Of String) = Nothing, Optional identity As ManagedServiceIdentity = Nothing) As HDInsightClusterData" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties * Nullable&lt;Azure.ETag&gt; * seq&lt;string&gt; * Azure.ResourceManager.Models.ManagedServiceIdentity -&gt; Azure.ResourceManager.HDInsight.HDInsightClusterData" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterData (id, name, resourceType, systemData, tags, location, properties, eTag, zones, identity)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.HDInsightClusterData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="zones" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="tags"> Resource tags. </param>
+        <param name="location"> The geo-location where the resource lives. </param>
+        <param name="properties"> The properties of the cluster. </param>
+        <param name="eTag"> The ETag for the resource. </param>
+        <param name="zones"> The availability zones. </param>
+        <param name="identity"> The identity of the cluster, if configured. </param>
+        <summary> The HDInsight cluster. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.HDInsightClusterData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightClusterData HDInsightClusterData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ETag? etag = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default, Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties properties = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.HDInsightClusterData HDInsightClusterData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IEnumerable`1&lt;string&gt; zones, class Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties properties, class Azure.ResourceManager.Models.ManagedServiceIdentity identity) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.Nullable{Azure.ETag},System.Collections.Generic.IEnumerable{System.String},Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties,Azure.ResourceManager.Models.ManagedServiceIdentity)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional zones As IEnumerable(Of String) = Nothing, Optional properties As HDInsightClusterProperties = Nothing, Optional identity As ManagedServiceIdentity = Nothing) As HDInsightClusterData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional zones As IEnumerable(Of String) = Nothing, Optional properties As HDInsightClusterProperties = Nothing, Optional identity As ManagedServiceIdentity = Nothing) As HDInsightClusterData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member HDInsightClusterData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Nullable&lt;Azure.ETag&gt; * seq&lt;string&gt; * Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties * Azure.ResourceManager.Models.ManagedServiceIdentity -&gt; Azure.ResourceManager.HDInsight.HDInsightClusterData" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterData (id, name, resourceType, systemData, tags, location, etag, zones, properties, identity)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.HDInsightClusterData HDInsightClusterData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, Azure.ETag? etag, System.Collections.Generic.IEnumerable&lt;string&gt; zones, Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties properties, Azure.ResourceManager.Models.ManagedServiceIdentity identity);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, etag As Nullable(Of ETag), zones As IEnumerable(Of String), properties As HDInsightClusterProperties, identity As ManagedServiceIdentity) As HDInsightClusterData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
         <AssemblyVersion>1.1.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.HDInsight.HDInsightClusterData</ReturnType>
       </ReturnValue>
@@ -474,7 +770,7 @@
         <param name="zones"> The availability zones. </param>
         <param name="properties"> The properties of the cluster. </param>
         <param name="identity"> The identity of the cluster, if configured. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.HDInsightClusterData" />. </summary>
+        <summary> Initializes a new instance of HDInsightClusterData. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.HDInsightClusterData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -503,8 +799,38 @@
         <param name="disksPerNode"> The number of disks per node. </param>
         <param name="storageAccountType"> ReadOnly. The storage account type. Do not set this value. </param>
         <param name="diskSizeInGB"> ReadOnly. The DiskSize in GB. Do not set this value. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterDataDiskGroup" />. </summary>
+        <summary> The data disks groups for the role. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterDataDiskGroup" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterDefinition">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition HDInsightClusterDefinition (string blueprint = default, string kind = default, System.Collections.Generic.IDictionary&lt;string,string&gt; componentVersion = default, BinaryData configurations = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition HDInsightClusterDefinition(string blueprint, string kind, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; componentVersion, class System.BinaryData configurations) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterDefinition(System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.String},System.BinaryData)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterDefinition (Optional blueprint As String = Nothing, Optional kind As String = Nothing, Optional componentVersion As IDictionary(Of String, String) = Nothing, Optional configurations As BinaryData = Nothing) As HDInsightClusterDefinition" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterDefinition : string * string * System.Collections.Generic.IDictionary&lt;string, string&gt; * BinaryData -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterDefinition (blueprint, kind, componentVersion, configurations)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="blueprint" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="kind" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="componentVersion" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="configurations" Type="System.BinaryData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="blueprint"> The link to the blueprint. </param>
+        <param name="kind"> The type of cluster. </param>
+        <param name="componentVersion"> The versions of different services in the cluster. </param>
+        <param name="configurations"> The cluster configurations. </param>
+        <summary> The cluster definition. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterDefinition" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -530,8 +856,38 @@
       <Docs>
         <param name="isClusterMonitoringEnabled"> The status of the monitor on the HDInsight cluster. </param>
         <param name="workspaceId"> The workspace ID of the monitor on the HDInsight cluster. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterExtensionStatus" />. </summary>
+        <summary> The cluster monitoring status response. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterExtensionStatus" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterGatewaySettings">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightClusterGatewaySettings HDInsightClusterGatewaySettings (bool? isCredentialEnabled = default, string userName = default, string password = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt; restAuthEntraUsers = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightClusterGatewaySettings HDInsightClusterGatewaySettings(valuetype System.Nullable`1&lt;bool&gt; isCredentialEnabled, string userName, string password, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt; restAuthEntraUsers) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterGatewaySettings(System.Nullable{System.Boolean},System.String,System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.EntraUserInfo})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterGatewaySettings (Optional isCredentialEnabled As Nullable(Of Boolean) = Nothing, Optional userName As String = Nothing, Optional password As String = Nothing, Optional restAuthEntraUsers As IEnumerable(Of EntraUserInfo) = Nothing) As HDInsightClusterGatewaySettings" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterGatewaySettings : Nullable&lt;bool&gt; * string * string * seq&lt;Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt; -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightClusterGatewaySettings" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterGatewaySettings (isCredentialEnabled, userName, password, restAuthEntraUsers)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightClusterGatewaySettings</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="isCredentialEnabled" Type="System.Nullable&lt;System.Boolean&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="userName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="password" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="restAuthEntraUsers" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="isCredentialEnabled"> Indicates whether or not the gateway settings based authorization is enabled. </param>
+        <param name="userName"> The gateway settings user name. </param>
+        <param name="password"> The gateway settings user password. </param>
+        <param name="restAuthEntraUsers"> List of Entra users for gateway access. </param>
+        <summary> Gateway settings. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterGatewaySettings" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -559,7 +915,7 @@
         <param name="name"> The host name. </param>
         <param name="fqdn"> The Fully Qualified Domain Name of host. </param>
         <param name="effectiveDiskEncryptionKeyUri"> The effective disk encryption key URL used by the host. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterHostInfo" />. </summary>
+        <summary> The cluster host information. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterHostInfo" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -614,16 +970,16 @@
         <param name="clusterDefinition"> The cluster definition. </param>
         <param name="kafkaRestProperties"> The cluster kafka rest proxy configuration. </param>
         <param name="securityProfile"> The security profile. </param>
-        <param name="computeRoles"> The compute profile. </param>
+        <param name="computeRoles"> The list of roles in the cluster. </param>
         <param name="provisioningState"> The provisioning state, which only appears in the response. </param>
         <param name="createdOn"> The date on which the cluster was created. </param>
         <param name="clusterState"> The state of the cluster. </param>
-        <param name="quotaInfoCoresUsed"> The quota information. </param>
+        <param name="quotaInfoCoresUsed"> The cores used by the cluster. </param>
         <param name="errors"> The list of errors. </param>
         <param name="connectivityEndpoints"> The list of connectivity endpoints. </param>
         <param name="diskEncryptionProperties"> The disk encryption properties. </param>
-        <param name="isEncryptionInTransitEnabled"> The encryption-in-transit properties. </param>
-        <param name="storageAccounts"> The storage profile. </param>
+        <param name="isEncryptionInTransitEnabled"> Indicates whether or not inter cluster node communication is encrypted in transit. </param>
+        <param name="storageAccounts"> The list of storage accounts in the cluster. </param>
         <param name="minSupportedTlsVersion"> The minimal supported tls version. </param>
         <param name="excludedServicesConfig"> The excluded services config. </param>
         <param name="networkProperties"> The network properties. </param>
@@ -632,6 +988,80 @@
         <param name="privateEndpointConnections"> The list of private endpoint connections. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterProperties" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterRole">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole HDInsightClusterRole (string name = default, int? minInstanceCount = default, int? targetInstanceCount = default, string vmGroupName = default, Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleConfiguration autoScaleConfiguration = default, string hardwareVmSize = default, Azure.ResourceManager.HDInsight.Models.HDInsightLinuxOSProfile osLinuxProfile = default, Azure.ResourceManager.HDInsight.Models.HDInsightVirtualNetworkProfile virtualNetworkProfile = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightClusterDataDiskGroup&gt; dataDisksGroups = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.ScriptAction&gt; scriptActions = default, bool? encryptDataDisks = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole HDInsightClusterRole(string name, valuetype System.Nullable`1&lt;int32&gt; minInstanceCount, valuetype System.Nullable`1&lt;int32&gt; targetInstanceCount, string vmGroupName, class Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleConfiguration autoScaleConfiguration, string hardwareVmSize, class Azure.ResourceManager.HDInsight.Models.HDInsightLinuxOSProfile osLinuxProfile, class Azure.ResourceManager.HDInsight.Models.HDInsightVirtualNetworkProfile virtualNetworkProfile, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.HDInsightClusterDataDiskGroup&gt; dataDisksGroups, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.ScriptAction&gt; scriptActions, valuetype System.Nullable`1&lt;bool&gt; encryptDataDisks) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterRole(System.String,System.Nullable{System.Int32},System.Nullable{System.Int32},System.String,Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleConfiguration,System.String,Azure.ResourceManager.HDInsight.Models.HDInsightLinuxOSProfile,Azure.ResourceManager.HDInsight.Models.HDInsightVirtualNetworkProfile,System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.HDInsightClusterDataDiskGroup},System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.ScriptAction},System.Nullable{System.Boolean})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterRole (Optional name As String = Nothing, Optional minInstanceCount As Nullable(Of Integer) = Nothing, Optional targetInstanceCount As Nullable(Of Integer) = Nothing, Optional vmGroupName As String = Nothing, Optional autoScaleConfiguration As HDInsightAutoScaleConfiguration = Nothing, Optional hardwareVmSize As String = Nothing, Optional osLinuxProfile As HDInsightLinuxOSProfile = Nothing, Optional virtualNetworkProfile As HDInsightVirtualNetworkProfile = Nothing, Optional dataDisksGroups As IEnumerable(Of HDInsightClusterDataDiskGroup) = Nothing, Optional scriptActions As IEnumerable(Of ScriptAction) = Nothing, Optional encryptDataDisks As Nullable(Of Boolean) = Nothing) As HDInsightClusterRole" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterRole : string * Nullable&lt;int&gt; * Nullable&lt;int&gt; * string * Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleConfiguration * string * Azure.ResourceManager.HDInsight.Models.HDInsightLinuxOSProfile * Azure.ResourceManager.HDInsight.Models.HDInsightVirtualNetworkProfile * seq&lt;Azure.ResourceManager.HDInsight.Models.HDInsightClusterDataDiskGroup&gt; * seq&lt;Azure.ResourceManager.HDInsight.Models.ScriptAction&gt; * Nullable&lt;bool&gt; -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterRole (name, minInstanceCount, targetInstanceCount, vmGroupName, autoScaleConfiguration, hardwareVmSize, osLinuxProfile, virtualNetworkProfile, dataDisksGroups, scriptActions, encryptDataDisks)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="minInstanceCount" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="targetInstanceCount" Type="System.Nullable&lt;System.Int32&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="vmGroupName" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="autoScaleConfiguration" Type="Azure.ResourceManager.HDInsight.Models.HDInsightAutoScaleConfiguration" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="hardwareVmSize" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="osLinuxProfile" Type="Azure.ResourceManager.HDInsight.Models.HDInsightLinuxOSProfile" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="virtualNetworkProfile" Type="Azure.ResourceManager.HDInsight.Models.HDInsightVirtualNetworkProfile" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="dataDisksGroups" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.HDInsightClusterDataDiskGroup&gt;" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="scriptActions" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.ScriptAction&gt;" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="encryptDataDisks" Type="System.Nullable&lt;System.Boolean&gt;" Index="10" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="name"> The name of the role. </param>
+        <param name="minInstanceCount"> The minimum instance count of the cluster. </param>
+        <param name="targetInstanceCount"> The instance count of the cluster. </param>
+        <param name="vmGroupName"> The name of the virtual machine group. </param>
+        <param name="autoScaleConfiguration"> The autoscale configurations. </param>
+        <param name="hardwareVmSize"> The size of the VM. </param>
+        <param name="osLinuxProfile"> The Linux OS profile. </param>
+        <param name="virtualNetworkProfile"> The virtual network profile. </param>
+        <param name="dataDisksGroups"> The data disks groups for the role. </param>
+        <param name="scriptActions"> The list of script actions on the role. </param>
+        <param name="encryptDataDisks"> Indicates whether encrypt the data disks. </param>
+        <summary>To be added.</summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterRole" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightClusterUpdateGatewaySettingsContent">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightClusterUpdateGatewaySettingsContent HDInsightClusterUpdateGatewaySettingsContent (bool? isCredentialEnabled = default, string userName = default, string password = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt; restAuthEntraUsers = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightClusterUpdateGatewaySettingsContent HDInsightClusterUpdateGatewaySettingsContent(valuetype System.Nullable`1&lt;bool&gt; isCredentialEnabled, string userName, string password, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt; restAuthEntraUsers) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterUpdateGatewaySettingsContent(System.Nullable{System.Boolean},System.String,System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.HDInsight.Models.EntraUserInfo})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightClusterUpdateGatewaySettingsContent (Optional isCredentialEnabled As Nullable(Of Boolean) = Nothing, Optional userName As String = Nothing, Optional password As String = Nothing, Optional restAuthEntraUsers As IEnumerable(Of EntraUserInfo) = Nothing) As HDInsightClusterUpdateGatewaySettingsContent" />
+      <MemberSignature Language="F#" Value="static member HDInsightClusterUpdateGatewaySettingsContent : Nullable&lt;bool&gt; * string * string * seq&lt;Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt; -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightClusterUpdateGatewaySettingsContent" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightClusterUpdateGatewaySettingsContent (isCredentialEnabled, userName, password, restAuthEntraUsers)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightClusterUpdateGatewaySettingsContent</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="isCredentialEnabled" Type="System.Nullable&lt;System.Boolean&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="userName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="password" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="restAuthEntraUsers" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.HDInsight.Models.EntraUserInfo&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="isCredentialEnabled"> Indicates whether or not the gateway settings based authorization is enabled. </param>
+        <param name="userName"> The gateway settings user name. </param>
+        <param name="password"> The gateway settings user password. </param>
+        <param name="restAuthEntraUsers"> List of Entra users for gateway access. </param>
+        <summary> The update gateway settings request parameters. Note either basic or entra user should be provided at a time. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterUpdateGatewaySettingsContent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -661,7 +1091,7 @@
         <param name="message"> The error message. </param>
         <param name="errorResource"> The error resource. </param>
         <param name="messageArguments"> The message arguments. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterValidationErrorInfo" />. </summary>
+        <summary> The validation error information. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightClusterValidationErrorInfo" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -690,7 +1120,7 @@
         <param name="diskRpMeter"> The managed disk meter guid. </param>
         <param name="sku"> The managed disk billing sku, P30 or S30. </param>
         <param name="tier"> The managed disk billing tier, Standard or Premium. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightDiskBillingMeters" />. </summary>
+        <summary> The disk billing meters. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightDiskBillingMeters" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -728,7 +1158,7 @@
         <param name="isPrimary"> Indicates whether this IP configuration is primary for the corresponding NIC. </param>
         <param name="privateIPAddress"> The IP address. </param>
         <param name="privateIPAllocationMethod"> The method that private IP address is allocated. </param>
-        <param name="subnetId"> The subnet resource id. </param>
+        <param name="subnetId"> The azure resource id. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightIPConfiguration" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightIPConfiguration" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
@@ -756,7 +1186,7 @@
       <Docs>
         <param name="value"> The name of the used resource. </param>
         <param name="localizedValue"> The localized name of the used resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightLocalizedName" />. </summary>
+        <summary> The details about the localizable name of a type of usage. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightLocalizedName" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -785,7 +1215,7 @@
         <param name="isNameAvailable"> This indicates whether the name is available. </param>
         <param name="reason"> The reason of the result. </param>
         <param name="message"> The related message. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightNameAvailabilityResult" />. </summary>
+        <summary> The response spec of checking name availability. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightNameAvailabilityResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -824,7 +1254,7 @@
         <param name="connectionState"> The private link service connection state. </param>
         <param name="linkIdentifier"> The link identifier. </param>
         <param name="provisioningState"> The provisioning state, which only appears in the response. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.HDInsightPrivateEndpointConnectionData" />. </summary>
+        <summary> Initializes a new instance of HDInsightPrivateEndpointConnectionData. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.HDInsightPrivateEndpointConnectionData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -889,15 +1319,55 @@
         <Parameter Name="requiredZoneNames" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="groupId"> The private link resource group id. </param>
         <param name="requiredMembers"> The private link resource required member names. </param>
-        <param name="requiredZoneNames"> The private link resource Private link DNS zone name. </param>
+        <param name="requiredZoneNames"> The private link resource private link DNS zone name. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.HDInsightPrivateLinkResourceData" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.HDInsightPrivateLinkResourceData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="HDInsightSecurityProfile">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile HDInsightSecurityProfile (Azure.ResourceManager.HDInsight.Models.AuthenticationDirectoryType? directoryType = default, string domain = default, string organizationalUnitDN = default, System.Collections.Generic.IEnumerable&lt;Uri&gt; ldapUris = default, string domainUsername = default, string domainUserPassword = default, System.Collections.Generic.IEnumerable&lt;string&gt; clusterUsersGroupDNs = default, Azure.Core.ResourceIdentifier aaddsResourceId = default, Azure.Core.ResourceIdentifier msiResourceId = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile HDInsightSecurityProfile(valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.HDInsight.Models.AuthenticationDirectoryType&gt; directoryType, string domain, string organizationalUnitDN, class System.Collections.Generic.IEnumerable`1&lt;class System.Uri&gt; ldapUris, string domainUsername, string domainUserPassword, class System.Collections.Generic.IEnumerable`1&lt;string&gt; clusterUsersGroupDNs, class Azure.Core.ResourceIdentifier aaddsResourceId, class Azure.Core.ResourceIdentifier msiResourceId) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightSecurityProfile(System.Nullable{Azure.ResourceManager.HDInsight.Models.AuthenticationDirectoryType},System.String,System.String,System.Collections.Generic.IEnumerable{System.Uri},System.String,System.String,System.Collections.Generic.IEnumerable{System.String},Azure.Core.ResourceIdentifier,Azure.Core.ResourceIdentifier)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HDInsightSecurityProfile (Optional directoryType As Nullable(Of AuthenticationDirectoryType) = Nothing, Optional domain As String = Nothing, Optional organizationalUnitDN As String = Nothing, Optional ldapUris As IEnumerable(Of Uri) = Nothing, Optional domainUsername As String = Nothing, Optional domainUserPassword As String = Nothing, Optional clusterUsersGroupDNs As IEnumerable(Of String) = Nothing, Optional aaddsResourceId As ResourceIdentifier = Nothing, Optional msiResourceId As ResourceIdentifier = Nothing) As HDInsightSecurityProfile" />
+      <MemberSignature Language="F#" Value="static member HDInsightSecurityProfile : Nullable&lt;Azure.ResourceManager.HDInsight.Models.AuthenticationDirectoryType&gt; * string * string * seq&lt;Uri&gt; * string * string * seq&lt;string&gt; * Azure.Core.ResourceIdentifier * Azure.Core.ResourceIdentifier -&gt; Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.HDInsightSecurityProfile (directoryType, domain, organizationalUnitDN, ldapUris, domainUsername, domainUserPassword, clusterUsersGroupDNs, aaddsResourceId, msiResourceId)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="directoryType" Type="System.Nullable&lt;Azure.ResourceManager.HDInsight.Models.AuthenticationDirectoryType&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="domain" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="organizationalUnitDN" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="ldapUris" Type="System.Collections.Generic.IEnumerable&lt;System.Uri&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="domainUsername" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="domainUserPassword" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="clusterUsersGroupDNs" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="aaddsResourceId" Type="Azure.Core.ResourceIdentifier" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="msiResourceId" Type="Azure.Core.ResourceIdentifier" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="directoryType"> The directory type. </param>
+        <param name="domain"> The organization's active directory domain. </param>
+        <param name="organizationalUnitDN"> The organizational unit within the Active Directory to place the cluster and service accounts. </param>
+        <param name="ldapUris"> The LDAPS protocol URLs to communicate with the Active Directory. </param>
+        <param name="domainUsername"> The domain user account that will have admin privileges on the cluster. </param>
+        <param name="domainUserPassword"> The domain admin password. </param>
+        <param name="clusterUsersGroupDNs"> Optional. The Distinguished Names for cluster user groups. </param>
+        <param name="aaddsResourceId"> The resource ID of the user's Azure Active Directory Domain Service. </param>
+        <param name="msiResourceId"> User assigned identity that has permissions to read and create cluster-related artifacts in the user's AADDS. </param>
+        <summary> The security profile which contains Ssh public key for the HDInsight cluster. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightSecurityProfile" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -927,7 +1397,7 @@
         <param name="currentValue"> The current usage. </param>
         <param name="limit"> The maximum allowed usage. </param>
         <param name="name"> The details about the localizable name of the used resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightUsage" />. </summary>
+        <summary> The details about the usage of a particular limited resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightUsage" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -952,7 +1422,7 @@
       </Parameters>
       <Docs>
         <param name="available"> The list of version capabilities. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVersionsCapability" />. </summary>
+        <summary> The version capability. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVersionsCapability" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -983,7 +1453,7 @@
         <param name="displayName"> The display name. </param>
         <param name="isDefault"> Whether or not the version is the default version. </param>
         <param name="componentVersions"> The component version property. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVersionSpec" />. </summary>
+        <summary> The version properties. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVersionSpec" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1024,7 +1494,7 @@
         <param name="vmSizes"> The list of virtual machine sizes to include or exclude. </param>
         <param name="espApplied"> Whether apply for ESP cluster. 'true' means only for ESP, 'false' means only for non-ESP, null or empty string or others mean for both. </param>
         <param name="isComputeIsolationSupported"> Whether support compute isolation. 'true' means only for ComputeIsolationEnabled, 'false' means only for regular cluster. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVmSizeCompatibilityFilterV2" />. </summary>
+        <summary> This class represent a single filter object that defines a multidimensional set. The dimensions of this set are Regions, ClusterFlavors, NodeTypes and ClusterVersions. The constraint should be defined based on the following: FilterMode (Exclude vs Include), VMSizes (the vm sizes in affect of exclusion/inclusion) and the ordering of the Filters. Later filters override previous settings if conflicted. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVmSizeCompatibilityFilterV2" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1067,8 +1537,34 @@
         <param name="isSupportedByWebWorkerRoles"> The indicates this vm size is supported by web worker roles or not. </param>
         <param name="virtualMachineResourceDiskSizeInMB"> The virtual machine resource disk size whose unit is MB of the vm size. </param>
         <param name="webWorkerResourceDiskSizeInMB"> The web worker resource disk size whose unit is MB of the vm size. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVmSizeProperty" />. </summary>
+        <summary> The vm size property. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.HDInsightVmSizeProperty" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="KafkaRestProperties">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.HDInsight.Models.KafkaRestProperties KafkaRestProperties (Azure.ResourceManager.HDInsight.Models.ClientGroupInfo clientGroupInfo = default, System.Collections.Generic.IDictionary&lt;string,string&gt; configurationOverride = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.HDInsight.Models.KafkaRestProperties KafkaRestProperties(class Azure.ResourceManager.HDInsight.Models.ClientGroupInfo clientGroupInfo, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; configurationOverride) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.KafkaRestProperties(Azure.ResourceManager.HDInsight.Models.ClientGroupInfo,System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function KafkaRestProperties (Optional clientGroupInfo As ClientGroupInfo = Nothing, Optional configurationOverride As IDictionary(Of String, String) = Nothing) As KafkaRestProperties" />
+      <MemberSignature Language="F#" Value="static member KafkaRestProperties : Azure.ResourceManager.HDInsight.Models.ClientGroupInfo * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.HDInsight.Models.KafkaRestProperties" Usage="Azure.ResourceManager.HDInsight.Models.ArmHDInsightModelFactory.KafkaRestProperties (clientGroupInfo, configurationOverride)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.HDInsight</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.HDInsight.Models.KafkaRestProperties</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="clientGroupInfo" Type="Azure.ResourceManager.HDInsight.Models.ClientGroupInfo" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="configurationOverride" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="clientGroupInfo"> The information of AAD security group. </param>
+        <param name="configurationOverride"> The configurations that need to be overriden. </param>
+        <summary> The kafka rest proxy configuration which contains AAD security group information. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.KafkaRestProperties" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -1096,7 +1592,7 @@
         <param name="coresUsed"> The number of cores used in the subscription. </param>
         <param name="maxCoresAllowed"> The number of cores that the subscription allowed. </param>
         <param name="regionalQuotas"> The list of region quota capabilities. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.QuotaCapability" />. </summary>
+        <summary> The regional quota capability. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.QuotaCapability" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1125,7 +1621,7 @@
         <param name="region"> The region name. </param>
         <param name="coresUsed"> The number of cores used in the region. </param>
         <param name="coresAvailable"> The number of cores available in the region. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.RegionalQuotaCapability" />. </summary>
+        <summary> The regional quota capacity. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.RegionalQuotaCapability" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1150,7 +1646,7 @@
       </Parameters>
       <Docs>
         <param name="available"> The list of region capabilities. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.RegionsCapability" />. </summary>
+        <summary> The regions capability. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.RegionsCapability" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1183,7 +1679,7 @@
         <param name="parameters"> The parameters for the script. </param>
         <param name="roles"> The list of roles where script will be executed. </param>
         <param name="applicationName"> The application name of the script action, if any. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.RuntimeScriptAction" />. </summary>
+        <summary> Describes a script action on a running cluster. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.RuntimeScriptAction" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1230,7 +1726,7 @@
         <param name="operation"> The reason why the script action was executed. </param>
         <param name="executionSummary"> The summary of script action execution result. </param>
         <param name="debugInformation"> The script action execution debug information. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.RuntimeScriptActionDetail" />. </summary>
+        <summary> The execution details of a script action. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.RuntimeScriptActionDetail" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1257,7 +1753,7 @@
       <Docs>
         <param name="status"> The status of script action execution. </param>
         <param name="instanceCount"> The instance count for a given script action execution status. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.HDInsight.Models.ScriptActionExecutionSummary" />. </summary>
+        <summary> The execution summary of a script action. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.HDInsight.Models.ScriptActionExecutionSummary" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>

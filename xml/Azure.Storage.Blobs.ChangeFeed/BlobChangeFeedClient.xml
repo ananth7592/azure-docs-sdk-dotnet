@@ -36,7 +36,7 @@
       <Parameters />
       <Docs>
         <summary>
-            Constructor.
+            Constructor for mocking.
             </summary>
         <remarks>To be added.</remarks>
       </Docs>
@@ -342,10 +342,12 @@
         <Parameter Name="end" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
       </Parameters>
       <Docs>
-        <param name="start" />
-        <param name="end" />
+        <param name="start">Inclusive start time of the change feed window.</param>
+        <param name="end">Inclusive end time of the change feed window.</param>
         <summary>
-            GetChanges.
+            Returns change feed events within the specified time range. Both
+            <paramref name="start" /> and <paramref name="end" /> are inclusive — events whose
+            <c>EventTime</c> equals either boundary are returned.
             </summary>
         <returns>
           <see cref="T:Azure.Storage.Blobs.ChangeFeed.BlobChangeFeedPageable" />.</returns>
@@ -422,10 +424,12 @@
         <Parameter Name="end" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
       </Parameters>
       <Docs>
-        <param name="start" />
-        <param name="end" />
+        <param name="start">Inclusive start time of the change feed window.</param>
+        <param name="end">Inclusive end time of the change feed window.</param>
         <summary>
-            GetChangesAsync.
+            Returns change feed events within the specified time range. Both
+            <paramref name="start" /> and <paramref name="end" /> are inclusive — events whose
+            <c>EventTime</c> equals either boundary are returned.
             </summary>
         <returns>
           <see cref="T:Azure.Storage.Blobs.ChangeFeed.BlobChangeFeedAsyncPageable" />.</returns>

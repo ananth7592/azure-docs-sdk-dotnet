@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -27,14 +28,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="engineName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="engineVersion" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="applicationConfigs" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaApplicationConfigs&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="engineName" Type="System.String" />
+        <Parameter Name="engineVersion" Type="System.String" />
+        <Parameter Name="applicationConfigs" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaApplicationConfigs&gt;" />
       </Parameters>
       <Docs>
         <param name="engineName"> EngineName of the application config. </param>
@@ -55,6 +57,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.CheckDependenciesResult</ReturnType>
@@ -83,6 +86,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.ComputeUnitsMetadata</ReturnType>
@@ -109,6 +113,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaApplicationTypeMetadata</ReturnType>
@@ -135,6 +140,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.InformaticaOrganizationData</ReturnType>
@@ -171,13 +177,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaOrganizationPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="properties" Type="Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaOrganizationPropertiesUpdate" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaOrganizationPropertiesUpdate" />
       </Parameters>
       <Docs>
         <param name="tags"> Resource tags. </param>
@@ -197,6 +204,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaOrganizationProperties</ReturnType>
@@ -231,6 +239,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaRegionsMetadata</ReturnType>
@@ -257,6 +266,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaRuntimeResourceFetchMetadata</ReturnType>
@@ -303,6 +313,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaServerlessFetchConfigProperties</ReturnType>
@@ -353,6 +364,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.InformaticaServerlessRuntimeData</ReturnType>
@@ -385,6 +397,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaServerlessRuntimeProperties</ReturnType>
@@ -433,6 +446,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaServerlessRuntimeResourceList</ReturnType>
@@ -457,6 +471,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessConfigProperties</ReturnType>
@@ -489,6 +504,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessMetadataResponse</ReturnType>
@@ -517,13 +533,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimeConfigProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="cdiConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cdieConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="cdiConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" />
+        <Parameter Name="cdieConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" />
       </Parameters>
       <Docs>
         <param name="cdiConfigProps"> The List of Informatica Serverless Runtime CDI Config Properties. </param>
@@ -543,13 +560,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimeConfigPropertiesUpdate</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="cdiConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="cdieConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="cdiConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" />
+        <Parameter Name="cdieConfigProps" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.CdiConfigProperties&gt;" />
       </Parameters>
       <Docs>
         <param name="cdiConfigProps"> The List of Informatica Serverless Runtime CDI Config Properties. </param>
@@ -569,6 +587,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimeDependency</ReturnType>
@@ -603,23 +622,24 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.InformaticaDataManagement</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimePropertiesUpdate</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="platform" Type="System.Nullable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaPlatformType&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="applicationType" Type="System.Nullable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaApplicationType&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="computeUnits" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="executionTimeout" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="serverlessAccountLocation" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="networkInterfaceConfiguration" Type="Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaNetworkInterfaceConfigurationUpdate" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="advancedCustomProperties" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.AdvancedCustomProperties&gt;" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="supplementaryFileLocation" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="serverlessRuntimeConfig" Type="Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimeConfigPropertiesUpdate" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="serverlessRuntimeTags" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimeTag&gt;" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="userContextToken" Type="System.String" Index="11" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="description" Type="System.String" />
+        <Parameter Name="platform" Type="System.Nullable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaPlatformType&gt;" />
+        <Parameter Name="applicationType" Type="System.Nullable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaApplicationType&gt;" />
+        <Parameter Name="computeUnits" Type="System.String" />
+        <Parameter Name="executionTimeout" Type="System.String" />
+        <Parameter Name="serverlessAccountLocation" Type="System.String" />
+        <Parameter Name="networkInterfaceConfiguration" Type="Azure.ResourceManager.InformaticaDataManagement.Models.InformaticaNetworkInterfaceConfigurationUpdate" />
+        <Parameter Name="advancedCustomProperties" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.AdvancedCustomProperties&gt;" />
+        <Parameter Name="supplementaryFileLocation" Type="System.String" />
+        <Parameter Name="serverlessRuntimeConfig" Type="Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimeConfigPropertiesUpdate" />
+        <Parameter Name="serverlessRuntimeTags" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.InformaticaDataManagement.Models.ServerlessRuntimeTag&gt;" />
+        <Parameter Name="userContextToken" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="description"> description of the serverless runtime. </param>

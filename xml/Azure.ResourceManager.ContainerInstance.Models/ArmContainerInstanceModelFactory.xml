@@ -9,16 +9,43 @@
     <AssemblyVersion>1.2.0.0</AssemblyVersion>
     <AssemblyVersion>1.2.1.0</AssemblyVersion>
     <AssemblyVersion>1.3.0.0</AssemblyVersion>
+    <AssemblyVersion>1.4.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
   </Base>
   <Interfaces />
   <Docs>
-    <summary> Model factory for models. </summary>
+    <summary> A factory class for creating instances of the models for mocking. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
+    <Member MemberName="ApplicationGateway">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ApplicationGateway ApplicationGateway (string resource = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ApplicationGatewayBackendAddressPool&gt; backendAddressPools = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ApplicationGateway ApplicationGateway(string resource, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ApplicationGatewayBackendAddressPool&gt; backendAddressPools) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ApplicationGateway(System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ApplicationGatewayBackendAddressPool})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ApplicationGateway (Optional resource As String = Nothing, Optional backendAddressPools As IEnumerable(Of ApplicationGatewayBackendAddressPool) = Nothing) As ApplicationGateway" />
+      <MemberSignature Language="F#" Value="static member ApplicationGateway : string * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ApplicationGatewayBackendAddressPool&gt; -&gt; Azure.ResourceManager.ContainerInstance.Models.ApplicationGateway" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ApplicationGateway (resource, backendAddressPools)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ApplicationGateway</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="resource" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="backendAddressPools" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ApplicationGatewayBackendAddressPool&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="resource"> The Application Gateway ARM resource Id. </param>
+        <param name="backendAddressPools"> List of Application Gateway Backend Address Pools. </param>
+        <summary> Application Gateway the CG profile will use to interact with CGs in a backend pool. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ApplicationGateway" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="CachedImages">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.CachedImages CachedImages (string osType = default, string image = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.CachedImages CachedImages(string osType, string image) cil managed" />
@@ -29,6 +56,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.CachedImages</ReturnType>
@@ -40,7 +68,7 @@
       <Docs>
         <param name="osType"> The OS type of the cached image. </param>
         <param name="image"> The cached image name. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.CachedImages" />. </summary>
+        <summary> The cached image and OS type. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.CachedImages" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
@@ -57,6 +85,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerAttachResult</ReturnType>
@@ -68,7 +97,7 @@
       <Docs>
         <param name="webSocketUri"> The uri for the output stream from the attach. </param>
         <param name="password"> The password to the output stream from the attach. Send as an Authorization header value when connecting to the websocketUri. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerAttachResult" />. </summary>
+        <summary> The information for the output stream from container attach. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerAttachResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -83,6 +112,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerCapabilities</ReturnType>
@@ -102,7 +132,7 @@
         <param name="ipAddressType"> The ip address type that this capability describes. </param>
         <param name="gpu"> The GPU sku that this capability describes. </param>
         <param name="capabilities"> The supported capabilities. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerCapabilities" />. </summary>
+        <summary> The regional capabilities. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerCapabilities" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -117,6 +147,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerEvent</ReturnType>
@@ -136,7 +167,7 @@
         <param name="name"> The event name. </param>
         <param name="message"> The event message. </param>
         <param name="eventType"> The event type. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerEvent" />. </summary>
+        <summary> A container group or container instance event. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerEvent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -151,6 +182,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerExecResult</ReturnType>
@@ -162,7 +194,7 @@
       <Docs>
         <param name="webSocketUri"> The uri for the exec websocket. </param>
         <param name="password"> The password to start the exec command. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerExecResult" />. </summary>
+        <summary> The information for the container exec command. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerExecResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -177,6 +209,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -227,12 +260,11 @@
         <param name="containers"> The containers within the container group. </param>
         <param name="imageRegistryCredentials"> The image registry credentials by which the container group is created from. </param>
         <param name="restartPolicy">
-             Restart policy for all containers within the container group.
-             - `Always` Always restart
-             - `OnFailure` Restart on failure
-             - `Never` Never restart
-            
-             </param>
+            Restart policy for all containers within the container group.
+                         - `Always` Always restart
+                         - `OnFailure` Restart on failure
+                         - `Never` Never restart
+            </param>
         <param name="ipAddress"> The IP address type of the container group. </param>
         <param name="osType"> The operating system type required by the containers in the container group. </param>
         <param name="volumes"> The list of volumes that can be mounted by containers in this container group. </param>
@@ -252,16 +284,109 @@
       </Docs>
     </Member>
     <Member MemberName="ContainerGroupData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.ContainerGroupData ContainerGroupData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProvisioningState? containerGroupProvisioningState = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; secretReferences = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; containers = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; imageRegistryCredentials = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy? restartPolicy = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress ipAddress = default, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType? containerGroupOSType = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; volumes = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView instanceView = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics diagnosticsLogAnalytics = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration dnsConfig = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku? sku = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties encryptionProperties = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; initContainers = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; extensions = default, string confidentialComputeCcePolicy = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority? priority = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels identityAcls = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition containerGroupProfile = default, Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition standbyPoolProfile = default, bool? isCreatedFromStandbyPool = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.ContainerGroupData ContainerGroupData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.Core.AzureLocation location = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, string provisioningState = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; secretReferences = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; containers = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; imageRegistryCredentials = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy? restartPolicy = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress ipAddress = default, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType? containerGroupOSType = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; volumes = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView instanceView = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration dnsConfig = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku? sku = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties encryptionProperties = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; initContainers = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; extensions = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority? priority = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels identityAcls = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition containerGroupProfile = default, Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition standbyPoolProfile = default, bool? isCreatedFromStandbyPool = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics diagnosticsLogAnalytics = default, string confidentialComputeCcePolicy = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.ContainerGroupData ContainerGroupData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype Azure.Core.AzureLocation location, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class System.Collections.Generic.IEnumerable`1&lt;string&gt; zones, class Azure.ResourceManager.Models.ManagedServiceIdentity identity, string provisioningState, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; secretReferences, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; containers, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; imageRegistryCredentials, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy&gt; restartPolicy, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress ipAddress, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType&gt; containerGroupOSType, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; volumes, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView instanceView, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration dnsConfig, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku&gt; sku, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties encryptionProperties, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; initContainers, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; extensions, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority&gt; priority, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels identityAcls, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition containerGroupProfile, class Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition standbyPoolProfile, valuetype System.Nullable`1&lt;bool&gt; isCreatedFromStandbyPool, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics diagnosticsLogAnalytics, string confidentialComputeCcePolicy) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.Core.AzureLocation,System.Collections.Generic.IDictionary{System.String,System.String},System.Collections.Generic.IEnumerable{System.String},Azure.ResourceManager.Models.ManagedServiceIdentity,System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential},System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerVolume},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec},System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels,Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition,Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition,System.Nullable{System.Boolean},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional location As AzureLocation = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional zones As IEnumerable(Of String) = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional provisioningState As String = Nothing, Optional secretReferences As IEnumerable(Of ContainerGroupSecretReference) = Nothing, Optional containers As IEnumerable(Of ContainerInstanceContainer) = Nothing, Optional imageRegistryCredentials As IEnumerable(Of ContainerGroupImageRegistryCredential) = Nothing, Optional restartPolicy As Nullable(Of ContainerGroupRestartPolicy) = Nothing, Optional ipAddress As ContainerGroupIPAddress = Nothing, Optional containerGroupOSType As Nullable(Of ContainerInstanceOperatingSystemType) = Nothing, Optional volumes As IEnumerable(Of ContainerVolume) = Nothing, Optional instanceView As ContainerGroupInstanceView = Nothing, Optional subnetIds As IEnumerable(Of ContainerGroupSubnetId) = Nothing, Optional dnsConfig As ContainerGroupDnsConfiguration = Nothing, Optional sku As Nullable(Of ContainerGroupSku) = Nothing, Optional encryptionProperties As ContainerGroupEncryptionProperties = Nothing, Optional initContainers As IEnumerable(Of InitContainerDefinitionContent) = Nothing, Optional extensions As IEnumerable(Of DeploymentExtensionSpec) = Nothing, Optional priority As Nullable(Of ContainerGroupPriority) = Nothing, Optional identityAcls As ContainerGroupIdentityAccessControlLevels = Nothing, Optional containerGroupProfile As ContainerGroupProfileReferenceDefinition = Nothing, Optional standbyPoolProfile As StandbyPoolProfileDefinition = Nothing, Optional isCreatedFromStandbyPool As Nullable(Of Boolean) = Nothing, Optional diagnosticsLogAnalytics As ContainerGroupLogAnalytics = Nothing, Optional confidentialComputeCcePolicy As String = Nothing) As ContainerGroupData" />
+      <MemberSignature Language="F#" Value="static member ContainerGroupData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.Core.AzureLocation * System.Collections.Generic.IDictionary&lt;string, string&gt; * seq&lt;string&gt; * Azure.ResourceManager.Models.ManagedServiceIdentity * string * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties * seq&lt;Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition * Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition * Nullable&lt;bool&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics * string -&gt; Azure.ResourceManager.ContainerInstance.ContainerGroupData" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupData (id, name, resourceType, systemData, location, tags, zones, identity, provisioningState, secretReferences, containers, imageRegistryCredentials, restartPolicy, ipAddress, containerGroupOSType, volumes, instanceView, subnetIds, dnsConfig, sku, encryptionProperties, initContainers, extensions, priority, identityAcls, containerGroupProfile, standbyPoolProfile, isCreatedFromStandbyPool, diagnosticsLogAnalytics, confidentialComputeCcePolicy)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.ContainerGroupData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="zones" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="provisioningState" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="secretReferences" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt;" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="containers" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt;" Index="10" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="imageRegistryCredentials" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt;" Index="11" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="restartPolicy" Type="System.Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy&gt;" Index="12" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="ipAddress" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress" Index="13" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="containerGroupOSType" Type="System.Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType&gt;" Index="14" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="volumes" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt;" Index="15" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="instanceView" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView" Index="16" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="subnetIds" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt;" Index="17" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="dnsConfig" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration" Index="18" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="sku" Type="System.Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku&gt;" Index="19" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="encryptionProperties" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties" Index="20" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="initContainers" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt;" Index="21" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="extensions" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt;" Index="22" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="priority" Type="System.Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority&gt;" Index="23" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identityAcls" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels" Index="24" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="containerGroupProfile" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition" Index="25" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="standbyPoolProfile" Type="Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition" Index="26" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="isCreatedFromStandbyPool" Type="System.Nullable&lt;System.Boolean&gt;" Index="27" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="diagnosticsLogAnalytics" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics" Index="28" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="confidentialComputeCcePolicy" Type="System.String" Index="29" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="location"> The geo-location where the resource lives. </param>
+        <param name="tags"> The resource tags. </param>
+        <param name="zones"> The availability zones. </param>
+        <param name="identity"> The identity of the container group, if configured. </param>
+        <param name="provisioningState"> The provisioning state of the container group. This only appears in the response. </param>
+        <param name="secretReferences"> The secret references that will be referenced within the container group. </param>
+        <param name="containers"> The containers within the container group. </param>
+        <param name="imageRegistryCredentials"> The image registry credentials by which the container group is created from. </param>
+        <param name="restartPolicy">
+            Restart policy for all containers within the container group.
+            <list type="bullet"><item><description>`Always` Always restart</description></item><item><description>`OnFailure` Restart on failure</description></item><item><description>`Never` Never restart</description></item></list></param>
+        <param name="ipAddress"> The IP address type of the container group. </param>
+        <param name="containerGroupOSType"> The operating system type required by the containers in the container group. </param>
+        <param name="volumes"> The list of volumes that can be mounted by containers in this container group. </param>
+        <param name="instanceView"> The instance view of the container group. Only valid in response. </param>
+        <param name="subnetIds"> The subnet resource IDs for a container group. </param>
+        <param name="dnsConfig"> The DNS config information for a container group. </param>
+        <param name="sku"> The SKU for a container group. </param>
+        <param name="encryptionProperties"> The encryption properties for a container group. </param>
+        <param name="initContainers"> The init containers for a container group. </param>
+        <param name="extensions"> extensions used by virtual kubelet. </param>
+        <param name="priority"> The priority of the container group. </param>
+        <param name="identityAcls"> The access control levels of the identities. </param>
+        <param name="containerGroupProfile"> The reference container group profile properties. </param>
+        <param name="standbyPoolProfile"> The reference standby pool profile properties. </param>
+        <param name="isCreatedFromStandbyPool"> The flag to determine whether the container group is created from standby pool. </param>
+        <param name="diagnosticsLogAnalytics"> Container group log analytics information. </param>
+        <param name="confidentialComputeCcePolicy"> The base64 encoded confidential compute enforcement policy. </param>
+        <summary>To be added.</summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.ContainerGroupData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ContainerGroupData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.ContainerGroupData ContainerGroupData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProvisioningState? containerGroupProvisioningState = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; secretReferences = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; containers = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; imageRegistryCredentials = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy? restartPolicy = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress ipAddress = default, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType? containerGroupOSType = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; volumes = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView instanceView = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics diagnosticsLogAnalytics = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration dnsConfig = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku? sku = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties encryptionProperties = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; initContainers = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; extensions = default, string confidentialComputeCcePolicy = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority? priority = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels identityAcls = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition containerGroupProfile = default, Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition standbyPoolProfile = default, bool? isCreatedFromStandbyPool = default, System.Collections.Generic.IEnumerable&lt;string&gt; zones = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.ContainerGroupData ContainerGroupData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.Models.ManagedServiceIdentity identity, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProvisioningState&gt; containerGroupProvisioningState, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; secretReferences, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; containers, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; imageRegistryCredentials, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy&gt; restartPolicy, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress ipAddress, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType&gt; containerGroupOSType, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; volumes, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView instanceView, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics diagnosticsLogAnalytics, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration dnsConfig, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku&gt; sku, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties encryptionProperties, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; initContainers, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; extensions, string confidentialComputeCcePolicy, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority&gt; priority, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels identityAcls, class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition containerGroupProfile, class Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition standbyPoolProfile, valuetype System.Nullable`1&lt;bool&gt; isCreatedFromStandbyPool, class System.Collections.Generic.IEnumerable`1&lt;string&gt; zones) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.ResourceManager.Models.ManagedServiceIdentity,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProvisioningState},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential},System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerVolume},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView,Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec},System.String,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority},Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels,Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition,Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition,System.Nullable{System.Boolean},System.Collections.Generic.IEnumerable{System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional containerGroupProvisioningState As Nullable(Of ContainerGroupProvisioningState) = Nothing, Optional secretReferences As IEnumerable(Of ContainerGroupSecretReference) = Nothing, Optional containers As IEnumerable(Of ContainerInstanceContainer) = Nothing, Optional imageRegistryCredentials As IEnumerable(Of ContainerGroupImageRegistryCredential) = Nothing, Optional restartPolicy As Nullable(Of ContainerGroupRestartPolicy) = Nothing, Optional ipAddress As ContainerGroupIPAddress = Nothing, Optional containerGroupOSType As Nullable(Of ContainerInstanceOperatingSystemType) = Nothing, Optional volumes As IEnumerable(Of ContainerVolume) = Nothing, Optional instanceView As ContainerGroupInstanceView = Nothing, Optional diagnosticsLogAnalytics As ContainerGroupLogAnalytics = Nothing, Optional subnetIds As IEnumerable(Of ContainerGroupSubnetId) = Nothing, Optional dnsConfig As ContainerGroupDnsConfiguration = Nothing, Optional sku As Nullable(Of ContainerGroupSku) = Nothing, Optional encryptionProperties As ContainerGroupEncryptionProperties = Nothing, Optional initContainers As IEnumerable(Of InitContainerDefinitionContent) = Nothing, Optional extensions As IEnumerable(Of DeploymentExtensionSpec) = Nothing, Optional confidentialComputeCcePolicy As String = Nothing, Optional priority As Nullable(Of ContainerGroupPriority) = Nothing, Optional identityAcls As ContainerGroupIdentityAccessControlLevels = Nothing, Optional containerGroupProfile As ContainerGroupProfileReferenceDefinition = Nothing, Optional standbyPoolProfile As StandbyPoolProfileDefinition = Nothing, Optional isCreatedFromStandbyPool As Nullable(Of Boolean) = Nothing, Optional zones As IEnumerable(Of String) = Nothing) As ContainerGroupData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional containerGroupProvisioningState As Nullable(Of ContainerGroupProvisioningState) = Nothing, Optional secretReferences As IEnumerable(Of ContainerGroupSecretReference) = Nothing, Optional containers As IEnumerable(Of ContainerInstanceContainer) = Nothing, Optional imageRegistryCredentials As IEnumerable(Of ContainerGroupImageRegistryCredential) = Nothing, Optional restartPolicy As Nullable(Of ContainerGroupRestartPolicy) = Nothing, Optional ipAddress As ContainerGroupIPAddress = Nothing, Optional containerGroupOSType As Nullable(Of ContainerInstanceOperatingSystemType) = Nothing, Optional volumes As IEnumerable(Of ContainerVolume) = Nothing, Optional instanceView As ContainerGroupInstanceView = Nothing, Optional diagnosticsLogAnalytics As ContainerGroupLogAnalytics = Nothing, Optional subnetIds As IEnumerable(Of ContainerGroupSubnetId) = Nothing, Optional dnsConfig As ContainerGroupDnsConfiguration = Nothing, Optional sku As Nullable(Of ContainerGroupSku) = Nothing, Optional encryptionProperties As ContainerGroupEncryptionProperties = Nothing, Optional initContainers As IEnumerable(Of InitContainerDefinitionContent) = Nothing, Optional extensions As IEnumerable(Of DeploymentExtensionSpec) = Nothing, Optional confidentialComputeCcePolicy As String = Nothing, Optional priority As Nullable(Of ContainerGroupPriority) = Nothing, Optional identityAcls As ContainerGroupIdentityAccessControlLevels = Nothing, Optional containerGroupProfile As ContainerGroupProfileReferenceDefinition = Nothing, Optional standbyPoolProfile As StandbyPoolProfileDefinition = Nothing, Optional isCreatedFromStandbyPool As Nullable(Of Boolean) = Nothing, Optional zones As IEnumerable(Of String) = Nothing) As ContainerGroupData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member ContainerGroupData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.Models.ManagedServiceIdentity * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProvisioningState&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties * seq&lt;Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; * string * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels * Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition * Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition * Nullable&lt;bool&gt; * seq&lt;string&gt; -&gt; Azure.ResourceManager.ContainerInstance.ContainerGroupData" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupData (id, name, resourceType, systemData, tags, location, identity, containerGroupProvisioningState, secretReferences, containers, imageRegistryCredentials, restartPolicy, ipAddress, containerGroupOSType, volumes, instanceView, diagnosticsLogAnalytics, subnetIds, dnsConfig, sku, encryptionProperties, initContainers, extensions, confidentialComputeCcePolicy, priority, identityAcls, containerGroupProfile, standbyPoolProfile, isCreatedFromStandbyPool, zones)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.ContainerGroupData ContainerGroupData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, Azure.ResourceManager.Models.ManagedServiceIdentity identity, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProvisioningState? containerGroupProvisioningState, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSecretReference&gt; secretReferences, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer&gt; containers, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupImageRegistryCredential&gt; imageRegistryCredentials, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupRestartPolicy? restartPolicy, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress ipAddress, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceOperatingSystemType? containerGroupOSType, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolume&gt; volumes, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView instanceView, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics diagnosticsLogAnalytics, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration dnsConfig, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSku? sku, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupEncryptionProperties encryptionProperties, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent&gt; initContainers, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.DeploymentExtensionSpec&gt; extensions, string confidentialComputeCcePolicy, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPriority? priority, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels identityAcls, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfileReferenceDefinition containerGroupProfile, Azure.ResourceManager.ContainerInstance.Models.StandbyPoolProfileDefinition standbyPoolProfile, bool? isCreatedFromStandbyPool, System.Collections.Generic.IEnumerable&lt;string&gt; zones);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, identity As ManagedServiceIdentity, containerGroupProvisioningState As Nullable(Of ContainerGroupProvisioningState), secretReferences As IEnumerable(Of ContainerGroupSecretReference), containers As IEnumerable(Of ContainerInstanceContainer), imageRegistryCredentials As IEnumerable(Of ContainerGroupImageRegistryCredential), restartPolicy As Nullable(Of ContainerGroupRestartPolicy), ipAddress As ContainerGroupIPAddress, containerGroupOSType As Nullable(Of ContainerInstanceOperatingSystemType), volumes As IEnumerable(Of ContainerVolume), instanceView As ContainerGroupInstanceView, diagnosticsLogAnalytics As ContainerGroupLogAnalytics, subnetIds As IEnumerable(Of ContainerGroupSubnetId), dnsConfig As ContainerGroupDnsConfiguration, sku As Nullable(Of ContainerGroupSku), encryptionProperties As ContainerGroupEncryptionProperties, initContainers As IEnumerable(Of InitContainerDefinitionContent), extensions As IEnumerable(Of DeploymentExtensionSpec), confidentialComputeCcePolicy As String, priority As Nullable(Of ContainerGroupPriority), identityAcls As ContainerGroupIdentityAccessControlLevels, containerGroupProfile As ContainerGroupProfileReferenceDefinition, standbyPoolProfile As StandbyPoolProfileDefinition, isCreatedFromStandbyPool As Nullable(Of Boolean), zones As IEnumerable(Of String)) As ContainerGroupData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.ContainerGroupData</ReturnType>
       </ReturnValue>
@@ -310,12 +435,11 @@
         <param name="containers"> The containers within the container group. </param>
         <param name="imageRegistryCredentials"> The image registry credentials by which the container group is created from. </param>
         <param name="restartPolicy">
-             Restart policy for all containers within the container group.
-             - `Always` Always restart
-             - `OnFailure` Restart on failure
-             - `Never` Never restart
-            
-             </param>
+            Restart policy for all containers within the container group.
+                         - `Always` Always restart
+                         - `OnFailure` Restart on failure
+                         - `Never` Never restart
+            </param>
         <param name="ipAddress"> The IP address type of the container group. </param>
         <param name="containerGroupOSType"> The operating system type required by the containers in the container group. </param>
         <param name="volumes"> The list of volumes that can be mounted by containers in this container group. </param>
@@ -339,6 +463,60 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="ContainerGroupDnsConfiguration">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration ContainerGroupDnsConfiguration (System.Collections.Generic.IEnumerable&lt;string&gt; nameServers = default, string searchDomains = default, string options = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration ContainerGroupDnsConfiguration(class System.Collections.Generic.IEnumerable`1&lt;string&gt; nameServers, string searchDomains, string options) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupDnsConfiguration(System.Collections.Generic.IEnumerable{System.String},System.String,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupDnsConfiguration (Optional nameServers As IEnumerable(Of String) = Nothing, Optional searchDomains As String = Nothing, Optional options As String = Nothing) As ContainerGroupDnsConfiguration" />
+      <MemberSignature Language="F#" Value="static member ContainerGroupDnsConfiguration : seq&lt;string&gt; * string * string -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupDnsConfiguration (nameServers, searchDomains, options)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="nameServers" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="searchDomains" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="options" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="nameServers"> The DNS servers for the container group. </param>
+        <param name="searchDomains"> The DNS search domains for hostname lookup in the container group. </param>
+        <param name="options"> The DNS options for the container group. </param>
+        <summary> DNS configuration for the container group. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupDnsConfiguration" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ContainerGroupIdentityAccessControlLevels">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels ContainerGroupIdentityAccessControlLevels (Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessLevel? defaultAccess = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControl&gt; acls = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels ContainerGroupIdentityAccessControlLevels(valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessLevel&gt; defaultAccess, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControl&gt; acls) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupIdentityAccessControlLevels(System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessLevel},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControl})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupIdentityAccessControlLevels (Optional defaultAccess As Nullable(Of ContainerGroupIdentityAccessLevel) = Nothing, Optional acls As IEnumerable(Of ContainerGroupIdentityAccessControl) = Nothing) As ContainerGroupIdentityAccessControlLevels" />
+      <MemberSignature Language="F#" Value="static member ContainerGroupIdentityAccessControlLevels : Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessLevel&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControl&gt; -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupIdentityAccessControlLevels (defaultAccess, acls)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="defaultAccess" Type="System.Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessLevel&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="acls" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControl&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="defaultAccess"> The default access level. </param>
+        <param name="acls"> The access control levels for each identity. </param>
+        <summary> The access control levels of the identities. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIdentityAccessControlLevels" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="ContainerGroupInstanceView">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView ContainerGroupInstanceView (System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEvent&gt; events = default, string state = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView ContainerGroupInstanceView(class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerEvent&gt; events, string state) cil managed" />
@@ -349,6 +527,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView</ReturnType>
@@ -360,7 +539,7 @@
       <Docs>
         <param name="events"> The events of this container group. </param>
         <param name="state"> The state of the container group. Only valid in response. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView" />. </summary>
+        <summary> The instance view of the container group. Only valid in response. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupInstanceView" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -375,6 +554,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress</ReturnType>
@@ -394,8 +574,40 @@
         <param name="dnsNameLabel"> The Dns name label for the IP. </param>
         <param name="autoGeneratedDomainNameLabelScope"> The value representing the security enum. The 'Unsecure' value is the default value if not selected and means the object's domain name label is not secured against subdomain takeover. The 'TenantReuse' value is the default value if selected and means the object's domain name label can be reused within the same tenant. The 'SubscriptionReuse' value means the object's domain name label can be reused within the same subscription. The 'ResourceGroupReuse' value means the object's domain name label can be reused within the same resource group. The 'NoReuse' value means the object's domain name label cannot be reused within the same resource group, subscription, or tenant. </param>
         <param name="fqdn"> The FQDN for the IP. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress" />. </summary>
+        <summary> IP address for the container group. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupIPAddress" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ContainerGroupLogAnalytics">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics ContainerGroupLogAnalytics (string workspaceId = default, string workspaceKey = default, Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalyticsLogType? logType = default, System.Collections.Generic.IDictionary&lt;string,string&gt; metadata = default, Azure.Core.ResourceIdentifier workspaceResourceId = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics ContainerGroupLogAnalytics(string workspaceId, string workspaceKey, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalyticsLogType&gt; logType, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; metadata, class Azure.Core.ResourceIdentifier workspaceResourceId) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupLogAnalytics(System.String,System.String,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalyticsLogType},System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.ResourceIdentifier)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupLogAnalytics (Optional workspaceId As String = Nothing, Optional workspaceKey As String = Nothing, Optional logType As Nullable(Of ContainerGroupLogAnalyticsLogType) = Nothing, Optional metadata As IDictionary(Of String, String) = Nothing, Optional workspaceResourceId As ResourceIdentifier = Nothing) As ContainerGroupLogAnalytics" />
+      <MemberSignature Language="F#" Value="static member ContainerGroupLogAnalytics : string * string * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalyticsLogType&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.ResourceIdentifier -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupLogAnalytics (workspaceId, workspaceKey, logType, metadata, workspaceResourceId)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="workspaceId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="workspaceKey" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="logType" Type="System.Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalyticsLogType&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="metadata" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="workspaceResourceId" Type="Azure.Core.ResourceIdentifier" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="workspaceId"> The workspace id for log analytics. </param>
+        <param name="workspaceKey"> The workspace key for log analytics. </param>
+        <param name="logType"> The log type to be used. </param>
+        <param name="metadata"> Metadata for log analytics. </param>
+        <param name="workspaceResourceId"> The workspace resource id for log analytics. </param>
+        <summary> Container group log analytics information. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupLogAnalytics" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -409,6 +621,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerGroupPatch</ReturnType>
@@ -445,6 +658,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.ContainerGroupProfileData</ReturnType>
@@ -491,12 +705,11 @@
         <param name="extensions"> extensions used by virtual kubelet. </param>
         <param name="imageRegistryCredentials"> The image registry credentials by which the container group is created from. </param>
         <param name="restartPolicy">
-             Restart policy for all containers within the container group.
-             - `Always` Always restart
-             - `OnFailure` Restart on failure
-             - `Never` Never restart
-            
-             </param>
+            Restart policy for all containers within the container group.
+                         - `Always` Always restart
+                         - `OnFailure` Restart on failure
+                         - `Never` Never restart
+            </param>
         <param name="shutdownGracePeriod"> Shutdown grace period for containers in a container group. </param>
         <param name="ipAddress"> The IP address type of the container group. </param>
         <param name="timeToLive"> Post completion time to live for containers of a CG. </param>
@@ -515,6 +728,60 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="ContainerGroupProfilePatch">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfilePatch ContainerGroupProfilePatch (System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfilePatch ContainerGroupProfilePatch(class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupProfilePatch(System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerGroupProfilePatch (Optional tags As IDictionary(Of String, String) = Nothing) As ContainerGroupProfilePatch" />
+      <MemberSignature Language="F#" Value="static member ContainerGroupProfilePatch : System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfilePatch" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerGroupProfilePatch tags" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfilePatch</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="tags"> Resource tags. </param>
+        <summary> Properties of container group profile that need to be patched. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerGroupProfilePatch" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ContainerHttpGet">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGet ContainerHttpGet (string path = default, int port = 0, Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGetScheme? scheme = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerHttpHeader&gt; httpHeaders = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGet ContainerHttpGet(string path, int32 port, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGetScheme&gt; scheme, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerHttpHeader&gt; httpHeaders) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerHttpGet(System.String,System.Int32,System.Nullable{Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGetScheme},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerHttpHeader})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerHttpGet (Optional path As String = Nothing, Optional port As Integer = 0, Optional scheme As Nullable(Of ContainerHttpGetScheme) = Nothing, Optional httpHeaders As IEnumerable(Of ContainerHttpHeader) = Nothing) As ContainerHttpGet" />
+      <MemberSignature Language="F#" Value="static member ContainerHttpGet : string * int * Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGetScheme&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerHttpHeader&gt; -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGet" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerHttpGet (path, port, scheme, httpHeaders)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGet</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="path" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="port" Type="System.Int32" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="scheme" Type="System.Nullable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGetScheme&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="httpHeaders" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerHttpHeader&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="path"> The path to probe. </param>
+        <param name="port"> The port number to probe. </param>
+        <param name="scheme"> The scheme. </param>
+        <param name="httpHeaders"> The HTTP headers. </param>
+        <summary> The container Http Get settings, for liveness or readiness probe. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerHttpGet" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="ContainerInstanceContainer">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer ContainerInstanceContainer (string name, string image, System.Collections.Generic.IEnumerable&lt;string&gt; command, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerPort&gt; ports, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView instanceView, Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements resources, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe livenessProbe, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe readinessProbe, Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer ContainerInstanceContainer(string name, string image, class System.Collections.Generic.IEnumerable`1&lt;string&gt; command, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerPort&gt; ports, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables, class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView instanceView, class Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements resources, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts, class Azure.ResourceManager.ContainerInstance.Models.ContainerProbe livenessProbe, class Azure.ResourceManager.ContainerInstance.Models.ContainerProbe readinessProbe, class Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext) cil managed" />
@@ -525,6 +792,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -566,16 +834,25 @@
       </Docs>
     </Member>
     <Member MemberName="ContainerInstanceContainer">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer ContainerInstanceContainer (string name = default, string image = default, System.Collections.Generic.IEnumerable&lt;string&gt; command = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerPort&gt; ports = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables = default, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView instanceView = default, Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements resources = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts = default, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe livenessProbe = default, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe readinessProbe = default, Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext = default, System.Collections.Generic.IDictionary&lt;string,string&gt; configMapKeyValuePairs = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer ContainerInstanceContainer (string name = default, string image = default, System.Collections.Generic.IEnumerable&lt;string&gt; command = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerPort&gt; ports = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables = default, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView instanceView = default, Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements resources = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts = default, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe livenessProbe = default, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe readinessProbe = default, Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext = default, System.Collections.Generic.IDictionary&lt;string,string&gt; configMapKeyValuePairs = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer ContainerInstanceContainer(string name, string image, class System.Collections.Generic.IEnumerable`1&lt;string&gt; command, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerPort&gt; ports, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables, class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView instanceView, class Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements resources, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts, class Azure.ResourceManager.ContainerInstance.Models.ContainerProbe livenessProbe, class Azure.ResourceManager.ContainerInstance.Models.ContainerProbe readinessProbe, class Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; configMapKeyValuePairs) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerInstanceContainer(System.String,System.String,System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerPort},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable},Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView,Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount},Azure.ResourceManager.ContainerInstance.Models.ContainerProbe,Azure.ResourceManager.ContainerInstance.Models.ContainerProbe,Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition,System.Collections.Generic.IDictionary{System.String,System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerInstanceContainer (Optional name As String = Nothing, Optional image As String = Nothing, Optional command As IEnumerable(Of String) = Nothing, Optional ports As IEnumerable(Of ContainerPort) = Nothing, Optional environmentVariables As IEnumerable(Of ContainerEnvironmentVariable) = Nothing, Optional instanceView As ContainerInstanceView = Nothing, Optional resources As ContainerResourceRequirements = Nothing, Optional volumeMounts As IEnumerable(Of ContainerVolumeMount) = Nothing, Optional livenessProbe As ContainerProbe = Nothing, Optional readinessProbe As ContainerProbe = Nothing, Optional securityContext As ContainerSecurityContextDefinition = Nothing, Optional configMapKeyValuePairs As IDictionary(Of String, String) = Nothing) As ContainerInstanceContainer" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerInstanceContainer (Optional name As String = Nothing, Optional image As String = Nothing, Optional command As IEnumerable(Of String) = Nothing, Optional ports As IEnumerable(Of ContainerPort) = Nothing, Optional environmentVariables As IEnumerable(Of ContainerEnvironmentVariable) = Nothing, Optional instanceView As ContainerInstanceView = Nothing, Optional resources As ContainerResourceRequirements = Nothing, Optional volumeMounts As IEnumerable(Of ContainerVolumeMount) = Nothing, Optional livenessProbe As ContainerProbe = Nothing, Optional readinessProbe As ContainerProbe = Nothing, Optional securityContext As ContainerSecurityContextDefinition = Nothing, Optional configMapKeyValuePairs As IDictionary(Of String, String) = Nothing) As ContainerInstanceContainer" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member ContainerInstanceContainer : string * string * seq&lt;string&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerPort&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView * Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerProbe * Azure.ResourceManager.ContainerInstance.Models.ContainerProbe * Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerInstanceContainer (name, image, command, ports, environmentVariables, instanceView, resources, volumeMounts, livenessProbe, readinessProbe, securityContext, configMapKeyValuePairs)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer ContainerInstanceContainer (string name, string image, System.Collections.Generic.IEnumerable&lt;string&gt; command, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerPort&gt; ports, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView instanceView, Azure.ResourceManager.ContainerInstance.Models.ContainerResourceRequirements resources, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe livenessProbe, Azure.ResourceManager.ContainerInstance.Models.ContainerProbe readinessProbe, Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext, System.Collections.Generic.IDictionary&lt;string,string&gt; configMapKeyValuePairs);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerInstanceContainer (name As String, image As String, command As IEnumerable(Of String), ports As IEnumerable(Of ContainerPort), environmentVariables As IEnumerable(Of ContainerEnvironmentVariable), instanceView As ContainerInstanceView, resources As ContainerResourceRequirements, volumeMounts As IEnumerable(Of ContainerVolumeMount), livenessProbe As ContainerProbe, readinessProbe As ContainerProbe, securityContext As ContainerSecurityContextDefinition, configMapKeyValuePairs As IDictionary(Of String, String)) As ContainerInstanceContainer" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceContainer</ReturnType>
       </ReturnValue>
@@ -621,6 +898,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceUsage</ReturnType>
@@ -638,7 +916,7 @@
         <param name="currentValue"> The current usage of the resource. </param>
         <param name="limit"> The maximum permitted usage of the resource. </param>
         <param name="name"> The name object of the resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceUsage" />. </summary>
+        <summary> A single usage result. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceUsage" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -653,6 +931,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceUsageName</ReturnType>
@@ -664,7 +943,7 @@
       <Docs>
         <param name="value"> The name of the resource. </param>
         <param name="localizedValue"> The localized name of the resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceUsageName" />. </summary>
+        <summary> The name object of the resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceUsageName" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -679,6 +958,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView</ReturnType>
@@ -694,7 +974,7 @@
         <param name="currentState"> Current container instance state. </param>
         <param name="previousState"> Previous container instance state. </param>
         <param name="events"> The events of the container instance. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView" />. </summary>
+        <summary> The instance view of the container instance. Only valid in response. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceView" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -709,6 +989,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerLogs</ReturnType>
@@ -718,8 +999,34 @@
       </Parameters>
       <Docs>
         <param name="content"> The content of the log. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerLogs" />. </summary>
+        <summary> The logs. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerLogs" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ContainerSecurityContextCapabilitiesDefinition">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextCapabilitiesDefinition ContainerSecurityContextCapabilitiesDefinition (System.Collections.Generic.IEnumerable&lt;string&gt; add = default, System.Collections.Generic.IEnumerable&lt;string&gt; drop = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextCapabilitiesDefinition ContainerSecurityContextCapabilitiesDefinition(class System.Collections.Generic.IEnumerable`1&lt;string&gt; add, class System.Collections.Generic.IEnumerable`1&lt;string&gt; drop) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerSecurityContextCapabilitiesDefinition(System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerSecurityContextCapabilitiesDefinition (Optional add As IEnumerable(Of String) = Nothing, Optional drop As IEnumerable(Of String) = Nothing) As ContainerSecurityContextCapabilitiesDefinition" />
+      <MemberSignature Language="F#" Value="static member ContainerSecurityContextCapabilitiesDefinition : seq&lt;string&gt; * seq&lt;string&gt; -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextCapabilitiesDefinition" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerSecurityContextCapabilitiesDefinition (add, drop)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextCapabilitiesDefinition</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="add" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="drop" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="add"> The capabilities to add to the container. </param>
+        <param name="drop"> The capabilities to drop from the container. </param>
+        <summary> The capabilities to add or drop from a container. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextCapabilitiesDefinition" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -733,6 +1040,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerState</ReturnType>
@@ -750,7 +1058,7 @@
         <param name="exitCode"> The container instance exit codes correspond to those from the `docker run` command. </param>
         <param name="finishOn"> The date-time when the container instance state finished. </param>
         <param name="detailStatus"> The human-readable status of the container instance state. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerState" />. </summary>
+        <summary> The container instance state. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerState" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -765,6 +1073,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerSupportedCapabilities</ReturnType>
@@ -778,22 +1087,65 @@
         <param name="maxMemoryInGB"> The maximum allowed memory request in GB. </param>
         <param name="maxCpu"> The maximum allowed CPU request in cores. </param>
         <param name="maxGpuCount"> The maximum allowed GPU count. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerSupportedCapabilities" />. </summary>
+        <summary> The supported capabilities. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerSupportedCapabilities" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="ContainerVolume">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.ContainerVolume ContainerVolume (string name = default, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceAzureFileVolume azureFile = default, BinaryData emptyDir = default, System.Collections.Generic.IDictionary&lt;string,string&gt; secret = default, System.Collections.Generic.IDictionary&lt;string,string&gt; secretReference = default, Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceGitRepoVolume gitRepo = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.ContainerVolume ContainerVolume(string name, class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceAzureFileVolume azureFile, class System.BinaryData emptyDir, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; secret, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; secretReference, class Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceGitRepoVolume gitRepo) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerVolume(System.String,Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceAzureFileVolume,System.BinaryData,System.Collections.Generic.IDictionary{System.String,System.String},System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceGitRepoVolume)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ContainerVolume (Optional name As String = Nothing, Optional azureFile As ContainerInstanceAzureFileVolume = Nothing, Optional emptyDir As BinaryData = Nothing, Optional secret As IDictionary(Of String, String) = Nothing, Optional secretReference As IDictionary(Of String, String) = Nothing, Optional gitRepo As ContainerInstanceGitRepoVolume = Nothing) As ContainerVolume" />
+      <MemberSignature Language="F#" Value="static member ContainerVolume : string * Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceAzureFileVolume * BinaryData * System.Collections.Generic.IDictionary&lt;string, string&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceGitRepoVolume -&gt; Azure.ResourceManager.ContainerInstance.Models.ContainerVolume" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.ContainerVolume (name, azureFile, emptyDir, secret, secretReference, gitRepo)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.ContainerVolume</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="azureFile" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceAzureFileVolume" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="emptyDir" Type="System.BinaryData" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="secret" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="secretReference" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="gitRepo" Type="Azure.ResourceManager.ContainerInstance.Models.ContainerInstanceGitRepoVolume" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="name"> The name of the volume. </param>
+        <param name="azureFile"> The Azure File volume. </param>
+        <param name="emptyDir"> The empty directory volume. </param>
+        <param name="secret"> The secret volume. </param>
+        <param name="secretReference"> The secret reference volume. </param>
+        <param name="gitRepo"> The git repo volume. </param>
+        <summary> The properties of the volume. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.ContainerVolume" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="InitContainerDefinitionContent">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent InitContainerDefinitionContent (string name = default, string image = default, System.Collections.Generic.IEnumerable&lt;string&gt; command = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables = default, Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView instanceView = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts = default, Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent InitContainerDefinitionContent (string name = default, string image = default, System.Collections.Generic.IEnumerable&lt;string&gt; command = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables = default, Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView instanceView = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts = default, Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent InitContainerDefinitionContent(string name, string image, class System.Collections.Generic.IEnumerable`1&lt;string&gt; command, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables, class Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView instanceView, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts, class Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.InitContainerDefinitionContent(System.String,System.String,System.Collections.Generic.IEnumerable{System.String},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable},Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView,System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount},Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function InitContainerDefinitionContent (Optional name As String = Nothing, Optional image As String = Nothing, Optional command As IEnumerable(Of String) = Nothing, Optional environmentVariables As IEnumerable(Of ContainerEnvironmentVariable) = Nothing, Optional instanceView As InitContainerPropertiesDefinitionInstanceView = Nothing, Optional volumeMounts As IEnumerable(Of ContainerVolumeMount) = Nothing, Optional securityContext As ContainerSecurityContextDefinition = Nothing) As InitContainerDefinitionContent" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function InitContainerDefinitionContent (Optional name As String = Nothing, Optional image As String = Nothing, Optional command As IEnumerable(Of String) = Nothing, Optional environmentVariables As IEnumerable(Of ContainerEnvironmentVariable) = Nothing, Optional instanceView As InitContainerPropertiesDefinitionInstanceView = Nothing, Optional volumeMounts As IEnumerable(Of ContainerVolumeMount) = Nothing, Optional securityContext As ContainerSecurityContextDefinition = Nothing) As InitContainerDefinitionContent" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member InitContainerDefinitionContent : string * string * seq&lt;string&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; * Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView * seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; * Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition -&gt; Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.InitContainerDefinitionContent (name, image, command, environmentVariables, instanceView, volumeMounts, securityContext)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent InitContainerDefinitionContent (string name, string image, System.Collections.Generic.IEnumerable&lt;string&gt; command, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerEnvironmentVariable&gt; environmentVariables, Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView instanceView, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerVolumeMount&gt; volumeMounts, Azure.ResourceManager.ContainerInstance.Models.ContainerSecurityContextDefinition securityContext);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function InitContainerDefinitionContent (name As String, image As String, command As IEnumerable(Of String), environmentVariables As IEnumerable(Of ContainerEnvironmentVariable), instanceView As InitContainerPropertiesDefinitionInstanceView, volumeMounts As IEnumerable(Of ContainerVolumeMount), securityContext As ContainerSecurityContextDefinition) As InitContainerDefinitionContent" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.InitContainerDefinitionContent</ReturnType>
       </ReturnValue>
@@ -829,6 +1181,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView</ReturnType>
@@ -844,8 +1197,36 @@
         <param name="currentState"> The current state of the init container. </param>
         <param name="previousState"> The previous state of the init container. </param>
         <param name="events"> The events of the init container. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView" />. </summary>
+        <summary> The instance view of the init container. Only valid in response. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.InitContainerPropertiesDefinitionInstanceView" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="NGroupContainerGroupProperties">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupProperties NGroupContainerGroupProperties (System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyVolume&gt; volumes = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyContainer&gt; containers = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupProperties NGroupContainerGroupProperties(class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; subnetIds, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyVolume&gt; volumes, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyContainer&gt; containers) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.NGroupContainerGroupProperties(System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyVolume},System.Collections.Generic.IEnumerable{Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyContainer})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function NGroupContainerGroupProperties (Optional subnetIds As IEnumerable(Of ContainerGroupSubnetId) = Nothing, Optional volumes As IEnumerable(Of NGroupContainerGroupPropertyVolume) = Nothing, Optional containers As IEnumerable(Of NGroupContainerGroupPropertyContainer) = Nothing) As NGroupContainerGroupProperties" />
+      <MemberSignature Language="F#" Value="static member NGroupContainerGroupProperties : seq&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyVolume&gt; * seq&lt;Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyContainer&gt; -&gt; Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupProperties" Usage="Azure.ResourceManager.ContainerInstance.Models.ArmContainerInstanceModelFactory.NGroupContainerGroupProperties (subnetIds, volumes, containers)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupProperties</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="subnetIds" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.ContainerGroupSubnetId&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="volumes" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyVolume&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="containers" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupPropertyContainer&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="subnetIds"> Contains information about Virtual Network Subnet ARM Resource. </param>
+        <param name="volumes"> Contains information about the volumes that can be mounted by Containers in the Container Groups. </param>
+        <param name="containers"> Contains information about Container which can be set while creating or updating the NGroups. </param>
+        <summary> Container Group properties which can be set while creating or updating the NGroups. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.ContainerInstance.Models.NGroupContainerGroupProperties" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -859,6 +1240,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.NGroupData</ReturnType>
@@ -907,6 +1289,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ContainerInstance</AssemblyName>
         <AssemblyVersion>1.3.0.0</AssemblyVersion>
+        <AssemblyVersion>1.4.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ContainerInstance.Models.NGroupPatch</ReturnType>

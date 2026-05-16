@@ -10,6 +10,7 @@
     <AssemblyVersion>1.2.1.0</AssemblyVersion>
     <AssemblyVersion>1.2.2.0</AssemblyVersion>
     <AssemblyVersion>1.2.3.0</AssemblyVersion>
+    <AssemblyVersion>1.3.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -29,8 +30,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.CdnPeeringPrefix</ReturnType>
@@ -70,8 +71,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.ConnectionMonitorTestData</ReturnType>
@@ -116,13 +117,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.DirectPeeringLocationProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="peeringFacilities" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.DirectPeeringFacility&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="bandwidthOffers" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.PeeringBandwidthOffer&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="peeringFacilities" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.DirectPeeringFacility&gt;" />
+        <Parameter Name="bandwidthOffers" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.PeeringBandwidthOffer&gt;" />
       </Parameters>
       <Docs>
         <param name="peeringFacilities"> The list of direct peering facilities at the peering location. </param>
@@ -141,8 +143,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.DirectPeeringProperties</ReturnType>
@@ -173,13 +175,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.ExchangePeeringProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="connections" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.PeeringExchangeConnection&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="peerAsnId" Type="Azure.Core.ResourceIdentifier" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="connections" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.PeeringExchangeConnection&gt;" />
+        <Parameter Name="peerAsnId" Type="Azure.Core.ResourceIdentifier" />
       </Parameters>
       <Docs>
         <param name="connections"> The set of connections that constitute an exchange peering. </param>
@@ -198,8 +201,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.LookingGlassOutput</ReturnType>
@@ -225,8 +228,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.PeerAsnData</ReturnType>
@@ -266,8 +269,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringBgpSession</ReturnType>
@@ -312,15 +315,16 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringConnectivityProbe</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="endpoint" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="azureRegion" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="protocol" Type="System.Nullable&lt;Azure.ResourceManager.Peering.Models.PeeringProtocol&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="prefixesToAccesslist" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="endpoint" Type="System.String" />
+        <Parameter Name="azureRegion" Type="System.String" />
+        <Parameter Name="protocol" Type="System.Nullable&lt;Azure.ResourceManager.Peering.Models.PeeringProtocol&gt;" />
+        <Parameter Name="prefixesToAccesslist" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="endpoint"> The endpoint IP address where traffic will be sent to from Azure for the connectivity probe. </param>
@@ -341,21 +345,19 @@
       </Docs>
     </Member>
     <Member MemberName="PeeringData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Peering.PeeringData PeeringData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, Azure.ResourceManager.Peering.Models.PeeringSku sku, Azure.ResourceManager.Peering.Models.PeeringKind kind, Azure.ResourceManager.Peering.Models.DirectPeeringProperties direct, Azure.ResourceManager.Peering.Models.ExchangePeeringProperties exchange, string peeringLocation, Azure.ResourceManager.Peering.Models.PeeringProvisioningState? provisioningState);" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Peering.PeeringData PeeringData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, Azure.ResourceManager.Peering.Models.PeeringSku sku, Azure.ResourceManager.Peering.Models.PeeringKind kind, Azure.ResourceManager.Peering.Models.DirectPeeringProperties direct, Azure.ResourceManager.Peering.Models.ExchangePeeringProperties exchange, string peeringLocation, Azure.ResourceManager.Peering.Models.PeeringProvisioningState? provisioningState);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Peering.PeeringData PeeringData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.Peering.Models.PeeringSku sku, valuetype Azure.ResourceManager.Peering.Models.PeeringKind kind, class Azure.ResourceManager.Peering.Models.DirectPeeringProperties direct, class Azure.ResourceManager.Peering.Models.ExchangePeeringProperties exchange, string peeringLocation, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.Peering.Models.PeeringProvisioningState&gt; provisioningState) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.Peering.Models.ArmPeeringModelFactory.PeeringData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.ResourceManager.Peering.Models.PeeringSku,Azure.ResourceManager.Peering.Models.PeeringKind,Azure.ResourceManager.Peering.Models.DirectPeeringProperties,Azure.ResourceManager.Peering.Models.ExchangePeeringProperties,System.String,System.Nullable{Azure.ResourceManager.Peering.Models.PeeringProvisioningState})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function PeeringData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, sku As PeeringSku, kind As PeeringKind, direct As DirectPeeringProperties, exchange As ExchangePeeringProperties, peeringLocation As String, provisioningState As Nullable(Of PeeringProvisioningState)) As PeeringData" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function PeeringData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, sku As PeeringSku, kind As PeeringKind, direct As DirectPeeringProperties, exchange As ExchangePeeringProperties, peeringLocation As String, provisioningState As Nullable(Of PeeringProvisioningState)) As PeeringData" />
       <MemberSignature Language="F#" Value="static member PeeringData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.Peering.Models.PeeringSku * Azure.ResourceManager.Peering.Models.PeeringKind * Azure.ResourceManager.Peering.Models.DirectPeeringProperties * Azure.ResourceManager.Peering.Models.ExchangePeeringProperties * string * Nullable&lt;Azure.ResourceManager.Peering.Models.PeeringProvisioningState&gt; -&gt; Azure.ResourceManager.Peering.PeeringData" Usage="Azure.ResourceManager.Peering.Models.ArmPeeringModelFactory.PeeringData (id, name, resourceType, systemData, tags, location, sku, kind, direct, exchange, peeringLocation, provisioningState)" />
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Peering.PeeringData PeeringData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Peering.Models.PeeringSku sku = default, Azure.ResourceManager.Peering.Models.PeeringKind kind = default, Azure.ResourceManager.Peering.Models.DirectPeeringProperties direct = default, Azure.ResourceManager.Peering.Models.ExchangePeeringProperties exchange = default, string peeringLocation = default, Azure.ResourceManager.Peering.Models.PeeringProvisioningState? provisioningState = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function PeeringData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional sku As PeeringSku = Nothing, Optional kind As PeeringKind = Nothing, Optional direct As DirectPeeringProperties = Nothing, Optional exchange As ExchangePeeringProperties = Nothing, Optional peeringLocation As String = Nothing, Optional provisioningState As Nullable(Of PeeringProvisioningState) = Nothing) As PeeringData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
-        <Attribute FrameworkAlternate="azure-dotnet">
+        <Attribute>
           <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
           <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
         </Attribute>
@@ -405,24 +407,25 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.PeeringData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="direct" Type="Azure.ResourceManager.Peering.Models.DirectPeeringProperties" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="exchange" Type="Azure.ResourceManager.Peering.Models.ExchangePeeringProperties" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="connectivityProbes" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.PeeringConnectivityProbe&gt;" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="peeringLocation" Type="System.String" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.Peering.Models.PeeringProvisioningState&gt;" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sku" Type="Azure.ResourceManager.Peering.Models.PeeringSku" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="kind" Type="Azure.ResourceManager.Peering.Models.PeeringKind" Index="12" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="direct" Type="Azure.ResourceManager.Peering.Models.DirectPeeringProperties" />
+        <Parameter Name="exchange" Type="Azure.ResourceManager.Peering.Models.ExchangePeeringProperties" />
+        <Parameter Name="connectivityProbes" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Peering.Models.PeeringConnectivityProbe&gt;" />
+        <Parameter Name="peeringLocation" Type="System.String" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.Peering.Models.PeeringProvisioningState&gt;" />
+        <Parameter Name="sku" Type="Azure.ResourceManager.Peering.Models.PeeringSku" />
+        <Parameter Name="kind" Type="Azure.ResourceManager.Peering.Models.PeeringKind" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -452,8 +455,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringDirectConnection</ReturnType>
@@ -495,8 +498,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringExchangeConnection</ReturnType>
@@ -528,8 +531,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringLocation</ReturnType>
@@ -571,8 +574,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringLogAnalyticsWorkspaceProperties</ReturnType>
@@ -600,8 +603,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringReceivedRoute</ReturnType>
@@ -637,8 +640,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.PeeringRegisteredAsnData</ReturnType>
@@ -674,8 +677,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.PeeringRegisteredPrefixData</ReturnType>
@@ -716,12 +719,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringResourceTagsPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> Gets or sets the tags, a dictionary of descriptors arm object. </param>
@@ -739,8 +743,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringServiceCountry</ReturnType>
@@ -770,8 +774,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.PeeringServiceData</ReturnType>
@@ -819,8 +823,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringServiceLocation</ReturnType>
@@ -856,8 +860,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.PeeringServicePrefixData</ReturnType>
@@ -901,8 +905,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringServicePrefixEvent</ReturnType>
@@ -934,8 +938,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringServiceProvider</ReturnType>
@@ -969,8 +973,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.PeeringSku</ReturnType>
@@ -1000,8 +1004,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Peering</AssemblyName>
-        <AssemblyVersion>1.2.0.0</AssemblyVersion>
         <AssemblyVersion>1.2.3.0</AssemblyVersion>
+        <AssemblyVersion>1.3.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.Peering.Models.RoutingPreferenceUnbilledPrefix</ReturnType>

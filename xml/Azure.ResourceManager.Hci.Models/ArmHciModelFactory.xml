@@ -3608,15 +3608,11 @@
       </Docs>
     </Member>
     <Member MemberName="HciEdgeDeviceStorageAdapterIPInfo">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo HciEdgeDeviceStorageAdapterIPInfo (string physicalNode = default, string ipv4Address = default, string subnetMask = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo HciEdgeDeviceStorageAdapterIPInfo(string physicalNode, string ipv4Address, string subnetMask) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo HciEdgeDeviceStorageAdapterIPInfo (string physicalNode = default, string ipv4Address = default, string subnetMask = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo HciEdgeDeviceStorageAdapterIPInfo(string physicalNode, string ipv4Address, string subnetMask) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.Hci.Models.ArmHciModelFactory.HciEdgeDeviceStorageAdapterIPInfo(System.String,System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function HciEdgeDeviceStorageAdapterIPInfo (Optional physicalNode As String = Nothing, Optional ipv4Address As String = Nothing, Optional subnetMask As String = Nothing) As HciEdgeDeviceStorageAdapterIPInfo" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="static member HciEdgeDeviceStorageAdapterIPInfo : string * string * string -&gt; Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo" Usage="Azure.ResourceManager.Hci.Models.ArmHciModelFactory.HciEdgeDeviceStorageAdapterIPInfo (physicalNode, ipv4Address, subnetMask)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo HciEdgeDeviceStorageAdapterIPInfo (string physicalNode = default, string iPv4Address = default, string subnetMask = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo HciEdgeDeviceStorageAdapterIPInfo(string physicalNode, string iPv4Address, string subnetMask) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function HciEdgeDeviceStorageAdapterIPInfo (Optional physicalNode As String = Nothing, Optional iPv4Address As String = Nothing, Optional subnetMask As String = Nothing) As HciEdgeDeviceStorageAdapterIPInfo" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="static member HciEdgeDeviceStorageAdapterIPInfo : string * string * string -&gt; Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo" Usage="Azure.ResourceManager.Hci.Models.ArmHciModelFactory.HciEdgeDeviceStorageAdapterIPInfo (physicalNode, iPv4Address, subnetMask)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HciEdgeDeviceStorageAdapterIPInfo (Optional physicalNode As String = Nothing, Optional ipv4Address As String = Nothing, Optional subnetMask As String = Nothing) As HciEdgeDeviceStorageAdapterIPInfo" />
+      <MemberSignature Language="F#" Value="static member HciEdgeDeviceStorageAdapterIPInfo : string * string * string -&gt; Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo" Usage="Azure.ResourceManager.Hci.Models.ArmHciModelFactory.HciEdgeDeviceStorageAdapterIPInfo (physicalNode, ipv4Address, subnetMask)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Hci</AssemblyName>
@@ -3627,15 +3623,13 @@
         <ReturnType>Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="physicalNode" Type="System.String" Index="0" />
-        <Parameter Name="ipv4Address" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="iPv4Address" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="subnetMask" Type="System.String" Index="2" />
+        <Parameter Name="physicalNode" Type="System.String" />
+        <Parameter Name="ipv4Address" Type="System.String" />
+        <Parameter Name="subnetMask" Type="System.String" />
       </Parameters>
       <Docs>
-        <param name="ipv4Address"> The IPv4 address assigned to each storage adapter physical node on your Azure Stack HCI cluster. </param>
         <param name="physicalNode"> storage adapter physical node name. </param>
-        <param name="iPv4Address"> The IPv4 address assigned to each storage adapter physical node on your Azure Stack HCI cluster. </param>
+        <param name="ipv4Address"> The IPv4 address assigned to each storage adapter physical node on your Azure Stack HCI cluster. </param>
         <param name="subnetMask"> The SubnetMask address assigned to each storage adapter physical node on your Azure Stack HCI cluster. </param>
         <summary> The StorageAdapter physical nodes of a cluster. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.Hci.Models.HciEdgeDeviceStorageAdapterIPInfo" /> instance for mocking. </returns>

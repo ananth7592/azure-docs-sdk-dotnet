@@ -163,15 +163,11 @@
       </Docs>
     </Member>
     <Member MemberName="ProblemClassificationData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Support.ProblemClassificationData ProblemClassificationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string displayName = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; secondaryConsentEnabled = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Support.ProblemClassificationData ProblemClassificationData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string displayName, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; secondaryConsentEnabled) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Support.ProblemClassificationData ProblemClassificationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string displayName = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; secondaryConsentEnabled = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Support.ProblemClassificationData ProblemClassificationData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string displayName, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; secondaryConsentEnabled) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.Support.Models.ArmSupportModelFactory.ProblemClassificationData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.Support.Models.SecondaryConsentEnabled})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function ProblemClassificationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional displayName As String = Nothing, Optional secondaryConsentEnabled As IEnumerable(Of SecondaryConsentEnabled) = Nothing) As ProblemClassificationData" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="static member ProblemClassificationData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * seq&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; -&gt; Azure.ResourceManager.Support.ProblemClassificationData" Usage="Azure.ResourceManager.Support.Models.ArmSupportModelFactory.ProblemClassificationData (id, name, resourceType, systemData, displayName, secondaryConsentEnabled)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Support.ProblemClassificationData ProblemClassificationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string displayName = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; secondaryConsentEnabledInfo = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Support.ProblemClassificationData ProblemClassificationData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string displayName, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; secondaryConsentEnabledInfo) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function ProblemClassificationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional displayName As String = Nothing, Optional secondaryConsentEnabledInfo As IEnumerable(Of SecondaryConsentEnabled) = Nothing) As ProblemClassificationData" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="static member ProblemClassificationData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * seq&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; -&gt; Azure.ResourceManager.Support.ProblemClassificationData" Usage="Azure.ResourceManager.Support.Models.ArmSupportModelFactory.ProblemClassificationData (id, name, resourceType, systemData, displayName, secondaryConsentEnabledInfo)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ProblemClassificationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional displayName As String = Nothing, Optional secondaryConsentEnabled As IEnumerable(Of SecondaryConsentEnabled) = Nothing) As ProblemClassificationData" />
+      <MemberSignature Language="F#" Value="static member ProblemClassificationData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * seq&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt; -&gt; Azure.ResourceManager.Support.ProblemClassificationData" Usage="Azure.ResourceManager.Support.Models.ArmSupportModelFactory.ProblemClassificationData (id, name, resourceType, systemData, displayName, secondaryConsentEnabled)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Support</AssemblyName>
@@ -182,22 +178,20 @@
         <ReturnType>Azure.ResourceManager.Support.ProblemClassificationData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" />
-        <Parameter Name="name" Type="System.String" Index="1" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" />
-        <Parameter Name="displayName" Type="System.String" Index="4" />
-        <Parameter Name="secondaryConsentEnabled" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt;" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="secondaryConsentEnabledInfo" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="displayName" Type="System.String" />
+        <Parameter Name="secondaryConsentEnabled" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Support.Models.SecondaryConsentEnabled&gt;" />
       </Parameters>
       <Docs>
-        <param name="secondaryConsentEnabled"> This property indicates whether secondary consent is present for problem classification. </param>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
         <param name="name"> The name of the resource. </param>
         <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
         <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="displayName"> Localized name of problem classification. </param>
-        <param name="secondaryConsentEnabledInfo"> This property indicates whether secondary consent is present for problem classification. </param>
+        <param name="secondaryConsentEnabled"> This property indicates whether secondary consent is present for problem classification. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.Support.ProblemClassificationData" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.Support.ProblemClassificationData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
@@ -351,15 +345,11 @@
       </Docs>
     </Member>
     <Member MemberName="SupportAzureServiceData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Support.SupportAzureServiceData SupportAzureServiceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string displayName = default, System.Collections.Generic.IEnumerable&lt;string&gt; resourceTypes = default);" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Support.SupportAzureServiceData SupportAzureServiceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string displayName, class System.Collections.Generic.IEnumerable`1&lt;string&gt; resourceTypes) cil managed" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Support.SupportAzureServiceData SupportAzureServiceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string displayName = default, System.Collections.Generic.IEnumerable&lt;string&gt; resourceTypes = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Support.SupportAzureServiceData SupportAzureServiceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string displayName, class System.Collections.Generic.IEnumerable`1&lt;string&gt; resourceTypes) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.Support.Models.ArmSupportModelFactory.SupportAzureServiceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.String,System.Collections.Generic.IEnumerable{System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SupportAzureServiceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional displayName As String = Nothing, Optional resourceTypes As IEnumerable(Of String) = Nothing) As SupportAzureServiceData" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="F#" Value="static member SupportAzureServiceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * seq&lt;string&gt; -&gt; Azure.ResourceManager.Support.SupportAzureServiceData" Usage="Azure.ResourceManager.Support.Models.ArmSupportModelFactory.SupportAzureServiceData (id, name, resourceType, systemData, displayName, resourceTypes)" FrameworkAlternate="azure-dotnet" />
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Support.SupportAzureServiceData SupportAzureServiceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string displayName = default, System.Collections.Generic.IEnumerable&lt;string&gt; armResourceTypes = default);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Support.SupportAzureServiceData SupportAzureServiceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string displayName, class System.Collections.Generic.IEnumerable`1&lt;string&gt; armResourceTypes) cil managed" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SupportAzureServiceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional displayName As String = Nothing, Optional armResourceTypes As IEnumerable(Of String) = Nothing) As SupportAzureServiceData" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="F#" Value="static member SupportAzureServiceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * seq&lt;string&gt; -&gt; Azure.ResourceManager.Support.SupportAzureServiceData" Usage="Azure.ResourceManager.Support.Models.ArmSupportModelFactory.SupportAzureServiceData (id, name, resourceType, systemData, displayName, armResourceTypes)" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function SupportAzureServiceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional displayName As String = Nothing, Optional resourceTypes As IEnumerable(Of String) = Nothing) As SupportAzureServiceData" />
+      <MemberSignature Language="F#" Value="static member SupportAzureServiceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * seq&lt;string&gt; -&gt; Azure.ResourceManager.Support.SupportAzureServiceData" Usage="Azure.ResourceManager.Support.Models.ArmSupportModelFactory.SupportAzureServiceData (id, name, resourceType, systemData, displayName, resourceTypes)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Support</AssemblyName>
@@ -370,22 +360,20 @@
         <ReturnType>Azure.ResourceManager.Support.SupportAzureServiceData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" />
-        <Parameter Name="name" Type="System.String" Index="1" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" />
-        <Parameter Name="displayName" Type="System.String" Index="4" />
-        <Parameter Name="resourceTypes" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="armResourceTypes" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="displayName" Type="System.String" />
+        <Parameter Name="resourceTypes" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
-        <param name="resourceTypes"> ARM Resource types. </param>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
         <param name="name"> The name of the resource. </param>
         <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
         <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="displayName"> Localized name of the Azure service. </param>
-        <param name="armResourceTypes"> ARM Resource types. </param>
+        <param name="resourceTypes"> ARM Resource types. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.Support.SupportAzureServiceData" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.Support.SupportAzureServiceData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>

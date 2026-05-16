@@ -8,6 +8,7 @@
     <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <AssemblyVersion>1.0.1.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -27,8 +28,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.StorageTaskData</ReturnType>
@@ -67,13 +68,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskIfCondition</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="condition" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="operations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskOperationInfo&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="condition" Type="System.String" />
+        <Parameter Name="operations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskOperationInfo&gt;" />
       </Parameters>
       <Docs>
         <param name="condition"> Condition predicate to evaluate each object. See https://aka.ms/storagetaskconditions for valid properties and operators. </param>
@@ -93,15 +95,16 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskOperationInfo</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="name" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskOperationName" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="parameters" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="onSuccess" Type="System.Nullable&lt;Azure.ResourceManager.StorageActions.Models.OnSuccessAction&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="onFailure" Type="System.Nullable&lt;Azure.ResourceManager.StorageActions.Models.OnFailureAction&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="name" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskOperationName" />
+        <Parameter Name="parameters" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="onSuccess" Type="System.Nullable&lt;Azure.ResourceManager.StorageActions.Models.OnSuccessAction&gt;" />
+        <Parameter Name="onFailure" Type="System.Nullable&lt;Azure.ResourceManager.StorageActions.Models.OnFailureAction&gt;" />
       </Parameters>
       <Docs>
         <param name="name"> The operation to be performed on the object. </param>
@@ -123,14 +126,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="properties" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskUpdateProperties" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskUpdateProperties" />
       </Parameters>
       <Docs>
         <param name="identity"> The identity of the resource. </param>
@@ -151,14 +155,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewActionProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="container" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewContainerProperties" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="blobs" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewBlobProperties&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="action" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewActionCondition" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="container" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewContainerProperties" />
+        <Parameter Name="blobs" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewBlobProperties&gt;" />
+        <Parameter Name="action" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewActionCondition" />
       </Parameters>
       <Docs>
         <param name="container"> Properties of a sample container to test for a match with the preview action. </param>
@@ -178,8 +183,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewBlobProperties</ReturnType>
@@ -212,13 +217,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewContainerProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="metadata" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewKeyValueProperties&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="metadata" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskPreviewKeyValueProperties&gt;" />
       </Parameters>
       <Docs>
         <param name="name"> Name of test container. </param>
@@ -237,8 +243,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskProperties</ReturnType>
@@ -272,8 +278,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskReportInstance</ReturnType>
@@ -305,8 +311,8 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskReportProperties</ReturnType>
@@ -357,17 +363,18 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.StorageActions</AssemblyName>
         <AssemblyVersion>1.0.1.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.StorageActions.Models.StorageTaskUpdateProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="taskVersion" Type="System.Nullable&lt;System.Int64&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="enabled" Type="System.Nullable&lt;System.Boolean&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="description" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="action" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskAction" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskProvisioningState&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="creationTimeInUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="5" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="taskVersion" Type="System.Nullable&lt;System.Int64&gt;" />
+        <Parameter Name="enabled" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="description" Type="System.String" />
+        <Parameter Name="action" Type="Azure.ResourceManager.StorageActions.Models.StorageTaskAction" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.StorageActions.Models.StorageTaskProvisioningState&gt;" />
+        <Parameter Name="creationTimeInUtc" Type="System.Nullable&lt;System.DateTimeOffset&gt;" />
       </Parameters>
       <Docs>
         <param name="taskVersion"> Storage task version. </param>

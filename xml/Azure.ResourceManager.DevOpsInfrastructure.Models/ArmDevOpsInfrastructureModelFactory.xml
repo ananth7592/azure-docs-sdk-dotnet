@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -27,13 +28,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.CheckNameAvailability</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="type" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsInfrastructureResourceType" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="type" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsInfrastructureResourceType" />
       </Parameters>
       <Docs>
         <param name="name"> The name of the resource. </param>
@@ -53,14 +55,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAzureOrganizationProfile</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="organizations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsOrganization&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="permissionProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAzurePermissionProfile" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="alias" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="organizations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsOrganization&gt;" />
+        <Parameter Name="permissionProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAzurePermissionProfile" />
+        <Parameter Name="alias" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="organizations"> The list of Azure DevOps organizations the pool should be present in. </param>
@@ -81,14 +84,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAzurePermissionProfile</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="kind" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAzurePermissionType" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="users" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="groups" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="kind" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAzurePermissionType" />
+        <Parameter Name="users" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="groups" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="kind"> Determines who has admin permissions to the Azure DevOps pool. </param>
@@ -109,15 +113,16 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsCheckNameAvailabilityResult</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="available" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAvailabilityStatus" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="message" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="reason" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.CheckNameAvailabilityReason" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="available" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsAvailabilityStatus" />
+        <Parameter Name="message" Type="System.String" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="reason" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.CheckNameAvailabilityReason" />
       </Parameters>
       <Docs>
         <param name="available"> Availability status of the name. </param>
@@ -139,12 +144,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsDeleteResourcesDetails</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="resourceIds" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="resourceIds" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="resourceIds"> List of resource IDs to delete. </param>
@@ -163,13 +169,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsGitHubOrganization</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="uri" Type="System.Uri" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="repositories" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="uri" Type="System.Uri" />
+        <Parameter Name="repositories" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="uri"> The GitHub organization URL in which the pool should be created. </param>
@@ -189,12 +196,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsGitHubOrganizationProfile</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="organizations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsGitHubOrganization&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="organizations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsGitHubOrganization&gt;" />
       </Parameters>
       <Docs>
         <param name="organizations"> The list of GitHub organizations/repositories the pool should be present in. </param>
@@ -213,6 +221,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsImageVersion</ReturnType>
@@ -245,14 +254,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsNetworkProfile</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="subnetId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="staticIPAddressCount" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="ipAddresses" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="subnetId" Type="System.String" />
+        <Parameter Name="staticIPAddressCount" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="ipAddresses" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="subnetId"> The subnet id on which to put all machines created in the pool. </param>
@@ -273,16 +283,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsOrganization</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="uri" Type="System.Uri" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="projects" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="parallelism" Type="System.Nullable&lt;System.Int32&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="openAccess" Type="System.Nullable&lt;System.Boolean&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="alias" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="uri" Type="System.Uri" />
+        <Parameter Name="projects" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="parallelism" Type="System.Nullable&lt;System.Int32&gt;" />
+        <Parameter Name="openAccess" Type="System.Nullable&lt;System.Boolean&gt;" />
+        <Parameter Name="alias" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="uri"> The Azure DevOps organization URL in which the pool should be created. </param>
@@ -305,6 +316,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.DevOpsPoolData</ReturnType>
@@ -343,14 +355,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsPoolPatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="properties" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.PoolUpdateProperties" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.PoolUpdateProperties" />
       </Parameters>
       <Docs>
         <param name="identity"> The managed service identities assigned to this resource. </param>
@@ -371,17 +384,18 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsPoolVmImage</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="resourceId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="wellKnownImageName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="aliases" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="buffer" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="ephemeralType" Type="System.Nullable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsEphemeralType&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="isEphemeral" Type="System.Nullable&lt;System.Boolean&gt;" Index="5" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="resourceId" Type="System.String" />
+        <Parameter Name="wellKnownImageName" Type="System.String" />
+        <Parameter Name="aliases" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="buffer" Type="System.String" />
+        <Parameter Name="ephemeralType" Type="System.Nullable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsEphemeralType&gt;" />
+        <Parameter Name="isEphemeral" Type="System.Nullable&lt;System.Boolean&gt;" />
       </Parameters>
       <Docs>
         <param name="resourceId"> The resource id of the image. </param>
@@ -405,6 +419,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsResourceDetails</ReturnType>
@@ -437,6 +452,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsResourceDetailsProperties</ReturnType>
@@ -465,6 +481,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsResourceQuota</ReturnType>
@@ -497,6 +514,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsResourceQuotaName</ReturnType>
@@ -523,6 +541,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsResourceSku</ReturnType>
@@ -555,6 +574,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsResourceSkuProperties</ReturnType>
@@ -593,13 +613,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsStorageProfile</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="osDiskStorageAccountType" Type="System.Nullable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.OSDiskStorageAccountType&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="dataDisks" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsDataDisk&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="osDiskStorageAccountType" Type="System.Nullable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.OSDiskStorageAccountType&gt;" />
+        <Parameter Name="dataDisks" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsDataDisk&gt;" />
       </Parameters>
       <Docs>
         <param name="osDiskStorageAccountType"> The Azure SKU name of the machines in the pool. </param>
@@ -619,16 +640,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsVmssFabricProfile</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="skuName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="images" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsPoolVmImage&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="osProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsOSProfile" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="storageProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsStorageProfile" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="networkProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsNetworkProfile" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="skuName" Type="System.String" />
+        <Parameter Name="images" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsPoolVmImage&gt;" />
+        <Parameter Name="osProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsOSProfile" />
+        <Parameter Name="storageProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsStorageProfile" />
+        <Parameter Name="networkProfile" Type="Azure.ResourceManager.DevOpsInfrastructure.Models.DevOpsNetworkProfile" />
       </Parameters>
       <Docs>
         <param name="skuName"> The Azure SKU name of the machines in the pool. </param>
@@ -651,6 +673,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.ResourceSkuCapabilities</ReturnType>
@@ -677,6 +700,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.ResourceSkuLocationInfo</ReturnType>
@@ -705,6 +729,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.ResourceSkuRestrictionInfo</ReturnType>
@@ -731,6 +756,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.ResourceSkuRestrictions</ReturnType>
@@ -761,6 +787,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.ResourceSkuZoneDetails</ReturnType>
@@ -787,15 +814,16 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.DevOpsInfrastructure</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.DevOpsInfrastructure.Models.SecretsManagementSettings</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="certificateStoreLocation" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="certificateStoreName" Type="System.Nullable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.CertificateStoreNameOption&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="observedCertificates" Type="System.Collections.Generic.IEnumerable&lt;System.Uri&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="keyExportable" Type="System.Boolean" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="certificateStoreLocation" Type="System.String" />
+        <Parameter Name="certificateStoreName" Type="System.Nullable&lt;Azure.ResourceManager.DevOpsInfrastructure.Models.CertificateStoreNameOption&gt;" />
+        <Parameter Name="observedCertificates" Type="System.Collections.Generic.IEnumerable&lt;System.Uri&gt;" />
+        <Parameter Name="keyExportable" Type="System.Boolean" />
       </Parameters>
       <Docs>
         <param name="certificateStoreLocation"> Where to store certificates on the machine. </param>

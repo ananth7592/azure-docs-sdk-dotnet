@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -27,13 +28,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerFullResourceNames</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="virtualMachines" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.VirtualMachineResourceNames&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="availabilitySetName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="virtualMachines" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.VirtualMachineResourceNames&gt;" />
+        <Parameter Name="availabilitySetName" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="virtualMachines"> The list of virtual machine naming details. </param>
@@ -53,6 +55,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails</ReturnType>
@@ -81,14 +84,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerFullResourceNames</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="virtualMachines" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.VirtualMachineResourceNames&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="availabilitySetName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="loadBalancer" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.LoadBalancerResourceNames" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="virtualMachines" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.VirtualMachineResourceNames&gt;" />
+        <Parameter Name="availabilitySetName" Type="System.String" />
+        <Parameter Name="loadBalancer" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.LoadBalancerResourceNames" />
       </Parameters>
       <Docs>
         <param name="virtualMachines"> The list of names for all ASCS virtual machines to be deployed. The number of entries in this list should be equal to the number VMs to be created for ASCS layer. At maximum, there can be two virtual machines at this layer: ASCS and ERS. </param>
@@ -109,6 +113,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails</ReturnType>
@@ -137,14 +142,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseServerFullResourceNames</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="virtualMachines" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.VirtualMachineResourceNames&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="availabilitySetName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="loadBalancer" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.LoadBalancerResourceNames" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="virtualMachines" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.VirtualMachineResourceNames&gt;" />
+        <Parameter Name="availabilitySetName" Type="System.String" />
+        <Parameter Name="loadBalancer" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.LoadBalancerResourceNames" />
       </Parameters>
       <Docs>
         <param name="virtualMachines"> The list of virtual machine naming details. </param>
@@ -165,6 +171,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails</ReturnType>
@@ -193,6 +200,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DiscoveryConfiguration</ReturnType>
@@ -221,6 +229,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties</ReturnType>
@@ -257,6 +266,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties</ReturnType>
@@ -287,6 +297,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties</ReturnType>
@@ -313,15 +324,16 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.LoadBalancerResourceNames</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="loadBalancerName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="frontendIPConfigurationNames" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="backendPoolNames" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="healthProbeNames" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="3" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="loadBalancerName" Type="System.String" />
+        <Parameter Name="frontendIPConfigurationNames" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="backendPoolNames" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
+        <Parameter Name="healthProbeNames" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="loadBalancerName"> The full resource name for load balancer. If this value is not provided, load balancer will be name as {ASCS/DB}-loadBalancer. </param>
@@ -343,6 +355,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties</ReturnType>
@@ -369,112 +382,6 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="OperationStatusResult">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult OperationStatusResult (Azure.Core.ResourceIdentifier id = default, string name = default, string status = default, double? percentComplete = default, DateTimeOffset? startOn = default, DateTimeOffset? endOn = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult&gt; operations = default, Azure.ResponseError error = default, Azure.Core.ResourceIdentifier resourceId = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult OperationStatusResult(class Azure.Core.ResourceIdentifier id, string name, string status, valuetype System.Nullable`1&lt;float64&gt; percentComplete, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; startOn, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; endOn, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult&gt; operations, class Azure.ResponseError error, class Azure.Core.ResourceIdentifier resourceId) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.OperationStatusResult(Azure.Core.ResourceIdentifier,System.String,System.String,System.Nullable{System.Double},System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.Collections.Generic.IEnumerable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult},Azure.ResponseError,Azure.Core.ResourceIdentifier)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function OperationStatusResult (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional status As String = Nothing, Optional percentComplete As Nullable(Of Double) = Nothing, Optional startOn As Nullable(Of DateTimeOffset) = Nothing, Optional endOn As Nullable(Of DateTimeOffset) = Nothing, Optional operations As IEnumerable(Of OperationStatusResult) = Nothing, Optional error As ResponseError = Nothing, Optional resourceId As ResourceIdentifier = Nothing) As OperationStatusResult" />
-      <MemberSignature Language="F#" Value="static member OperationStatusResult : Azure.Core.ResourceIdentifier * string * string * Nullable&lt;double&gt; * Nullable&lt;DateTimeOffset&gt; * Nullable&lt;DateTimeOffset&gt; * seq&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult&gt; * Azure.ResponseError * Azure.Core.ResourceIdentifier -&gt; Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult" Usage="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.OperationStatusResult (id, name, status, percentComplete, startOn, endOn, operations, error, resourceId)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="status" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="percentComplete" Type="System.Nullable&lt;System.Double&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="startOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="endOn" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="operations" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="error" Type="Azure.ResponseError" Index="7" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="resourceId" Type="Azure.Core.ResourceIdentifier" Index="8" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="id"> Fully qualified ID for the async operation. </param>
-        <param name="name"> Name of the async operation. </param>
-        <param name="status"> Operation status. </param>
-        <param name="percentComplete"> Percent of the operation that is complete. </param>
-        <param name="startOn"> The start time of the operation. </param>
-        <param name="endOn"> The end time of the operation. </param>
-        <param name="operations"> The operations list. </param>
-        <param name="error"> If present, details of the operation error. </param>
-        <param name="resourceId"> Fully qualified ID of the resource against which the original async operation was started. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult" />. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.OperationStatusResult" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="SapApplicationServerInstanceData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData SapApplicationServerInstanceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, string instanceNo = default, Azure.Core.ResourceIdentifier subnetId = default, string hostname = default, string kernelVersion = default, string kernelPatch = default, System.Net.IPAddress ipAddress = default, long? gatewayPort = default, long? icmHttpPort = default, long? icmHttpsPort = default, string dispatcherStatus = default, Azure.Core.ResourceIdentifier loadBalancerDetailsId = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt; vmDetails = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus? status = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState? health = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState? provisioningState = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData SapApplicationServerInstanceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, string instanceNo, class Azure.Core.ResourceIdentifier subnetId, string hostname, string kernelVersion, string kernelPatch, class System.Net.IPAddress ipAddress, valuetype System.Nullable`1&lt;int64&gt; gatewayPort, valuetype System.Nullable`1&lt;int64&gt; icmHttpPort, valuetype System.Nullable`1&lt;int64&gt; icmHttpsPort, string dispatcherStatus, class Azure.Core.ResourceIdentifier loadBalancerDetailsId, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt; vmDetails, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; status, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; health, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; provisioningState, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapApplicationServerInstanceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.String,Azure.Core.ResourceIdentifier,System.String,System.String,System.String,System.Net.IPAddress,System.Nullable{System.Int64},System.Nullable{System.Int64},System.Nullable{System.Int64},System.String,Azure.Core.ResourceIdentifier,System.Collections.Generic.IEnumerable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState},Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SapApplicationServerInstanceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional instanceNo As String = Nothing, Optional subnetId As ResourceIdentifier = Nothing, Optional hostname As String = Nothing, Optional kernelVersion As String = Nothing, Optional kernelPatch As String = Nothing, Optional ipAddress As IPAddress = Nothing, Optional gatewayPort As Nullable(Of Long) = Nothing, Optional icmHttpPort As Nullable(Of Long) = Nothing, Optional icmHttpsPort As Nullable(Of Long) = Nothing, Optional dispatcherStatus As String = Nothing, Optional loadBalancerDetailsId As ResourceIdentifier = Nothing, Optional vmDetails As IEnumerable(Of ApplicationServerVmDetails) = Nothing, Optional status As Nullable(Of SapVirtualInstanceStatus) = Nothing, Optional health As Nullable(Of SapHealthState) = Nothing, Optional provisioningState As Nullable(Of SapVirtualInstanceProvisioningState) = Nothing, Optional errorsProperties As SapVirtualInstanceErrorDetail = Nothing) As SapApplicationServerInstanceData" />
-      <MemberSignature Language="F#" Value="static member SapApplicationServerInstanceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * string * Azure.Core.ResourceIdentifier * string * string * string * System.Net.IPAddress * Nullable&lt;int64&gt; * Nullable&lt;int64&gt; * Nullable&lt;int64&gt; * string * Azure.Core.ResourceIdentifier * seq&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail -&gt; Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData" Usage="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapApplicationServerInstanceData (id, name, resourceType, systemData, tags, location, instanceNo, subnetId, hostname, kernelVersion, kernelPatch, ipAddress, gatewayPort, icmHttpPort, icmHttpsPort, dispatcherStatus, loadBalancerDetailsId, vmDetails, status, health, provisioningState, errorsProperties)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="instanceNo" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" Index="7" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="hostname" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="kernelVersion" Type="System.String" Index="9" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="kernelPatch" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="ipAddress" Type="System.Net.IPAddress" Index="11" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="gatewayPort" Type="System.Nullable&lt;System.Int64&gt;" Index="12" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="icmHttpPort" Type="System.Nullable&lt;System.Int64&gt;" Index="13" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="icmHttpsPort" Type="System.Nullable&lt;System.Int64&gt;" Index="14" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="dispatcherStatus" Type="System.String" Index="15" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" Index="16" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt;" Index="17" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="18" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" Index="19" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="20" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="21" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
-        <param name="tags"> The tags. </param>
-        <param name="location"> The location. </param>
-        <param name="instanceNo"> Application server Instance Number. </param>
-        <param name="subnetId"> Application server Subnet. </param>
-        <param name="hostname"> Application server instance SAP hostname. </param>
-        <param name="kernelVersion"> Application server instance SAP Kernel Version. </param>
-        <param name="kernelPatch"> Application server instance SAP Kernel Patch level. </param>
-        <param name="ipAddress"> Application server instance SAP IP Address. </param>
-        <param name="gatewayPort"> Application server instance gateway Port. </param>
-        <param name="icmHttpPort"> Application server instance ICM HTTP Port. </param>
-        <param name="icmHttpsPort"> Application server instance ICM HTTPS Port. </param>
-        <param name="dispatcherStatus"> Application server instance dispatcher status. </param>
-        <param name="loadBalancerDetailsId"> The Load Balancer details such as LoadBalancer ID attached to Application Server Virtual Machines. </param>
-        <param name="vmDetails"> The list of virtual machines. </param>
-        <param name="status"> Defines the SAP Instance status. </param>
-        <param name="health"> Defines the health of SAP Instances. </param>
-        <param name="provisioningState"> Defines the provisioning states. </param>
-        <param name="errorsProperties"> Defines the Application Instance errors. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData" />. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
     <Member MemberName="SapApplicationServerInstanceData">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData SapApplicationServerInstanceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, string instanceNo = default, Azure.Core.ResourceIdentifier subnetId = default, string hostname = default, string kernelVersion = default, string kernelPatch = default, System.Net.IPAddress ipAddress = default, long? gatewayPort = default, long? icmHttpPort = default, long? icmHttpsPort = default, string dispatcherStatus = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt; vmDetails = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus? status = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState? health = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState? provisioningState = default, Azure.Core.ResourceIdentifier loadBalancerDetailsId = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData SapApplicationServerInstanceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, string instanceNo, class Azure.Core.ResourceIdentifier subnetId, string hostname, string kernelVersion, string kernelPatch, class System.Net.IPAddress ipAddress, valuetype System.Nullable`1&lt;int64&gt; gatewayPort, valuetype System.Nullable`1&lt;int64&gt; icmHttpPort, valuetype System.Nullable`1&lt;int64&gt; icmHttpsPort, string dispatcherStatus, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt; vmDetails, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; status, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; health, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; provisioningState, class Azure.Core.ResourceIdentifier loadBalancerDetailsId, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties) cil managed" />
@@ -485,33 +392,34 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapApplicationServerInstanceData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="instanceNo" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="hostname" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="kernelVersion" Type="System.String" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="kernelPatch" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="ipAddress" Type="System.Net.IPAddress" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="gatewayPort" Type="System.Nullable&lt;System.Int64&gt;" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="icmHttpPort" Type="System.Nullable&lt;System.Int64&gt;" Index="13" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="icmHttpsPort" Type="System.Nullable&lt;System.Int64&gt;" Index="14" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="dispatcherStatus" Type="System.String" Index="15" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt;" Index="16" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="17" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" Index="18" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="19" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" Index="20" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="21" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="instanceNo" Type="System.String" />
+        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="hostname" Type="System.String" />
+        <Parameter Name="kernelVersion" Type="System.String" />
+        <Parameter Name="kernelPatch" Type="System.String" />
+        <Parameter Name="ipAddress" Type="System.Net.IPAddress" />
+        <Parameter Name="gatewayPort" Type="System.Nullable&lt;System.Int64&gt;" />
+        <Parameter Name="icmHttpPort" Type="System.Nullable&lt;System.Int64&gt;" />
+        <Parameter Name="icmHttpsPort" Type="System.Nullable&lt;System.Int64&gt;" />
+        <Parameter Name="dispatcherStatus" Type="System.String" />
+        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ApplicationServerVmDetails&gt;" />
+        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" />
+        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" />
+        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -551,12 +459,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapApplicationServerInstancePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> Gets or sets the Resource tags. </param>
@@ -575,14 +484,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapAvailabilityZoneDetailsContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="appLocation" Type="Azure.Core.AzureLocation" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sapProduct" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="databaseType" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDatabaseType" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="appLocation" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="sapProduct" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType" />
+        <Parameter Name="databaseType" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDatabaseType" />
       </Parameters>
       <Docs>
         <param name="appLocation"> The geo-location where the SAP resources will be created. </param>
@@ -603,6 +513,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapAvailabilityZoneDetailsResult</ReturnType>
@@ -627,6 +538,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapAvailabilityZonePair</ReturnType>
@@ -644,68 +556,6 @@
       </Docs>
     </Member>
     <Member MemberName="SapCentralServerInstanceData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData SapCentralServerInstanceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, string instanceNo = default, Azure.Core.ResourceIdentifier subnetId = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties messageServerProperties = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties enqueueServerProperties = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties gatewayServerProperties = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties enqueueReplicationServerProperties = default, string kernelVersion = default, string kernelPatch = default, Azure.Core.ResourceIdentifier loadBalancerDetailsId = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt; vmDetails = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus? status = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState? health = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState? provisioningState = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData SapCentralServerInstanceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, string instanceNo, class Azure.Core.ResourceIdentifier subnetId, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties messageServerProperties, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties enqueueServerProperties, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties gatewayServerProperties, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties enqueueReplicationServerProperties, string kernelVersion, string kernelPatch, class Azure.Core.ResourceIdentifier loadBalancerDetailsId, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt; vmDetails, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; status, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; health, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; provisioningState, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapCentralServerInstanceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.String,Azure.Core.ResourceIdentifier,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties,System.String,System.String,Azure.Core.ResourceIdentifier,System.Collections.Generic.IEnumerable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState},Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SapCentralServerInstanceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional instanceNo As String = Nothing, Optional subnetId As ResourceIdentifier = Nothing, Optional messageServerProperties As MessageServerProperties = Nothing, Optional enqueueServerProperties As EnqueueServerProperties = Nothing, Optional gatewayServerProperties As GatewayServerProperties = Nothing, Optional enqueueReplicationServerProperties As EnqueueReplicationServerProperties = Nothing, Optional kernelVersion As String = Nothing, Optional kernelPatch As String = Nothing, Optional loadBalancerDetailsId As ResourceIdentifier = Nothing, Optional vmDetails As IEnumerable(Of CentralServerVmDetails) = Nothing, Optional status As Nullable(Of SapVirtualInstanceStatus) = Nothing, Optional health As Nullable(Of SapHealthState) = Nothing, Optional provisioningState As Nullable(Of SapVirtualInstanceProvisioningState) = Nothing, Optional errorsProperties As SapVirtualInstanceErrorDetail = Nothing) As SapCentralServerInstanceData" />
-      <MemberSignature Language="F#" Value="static member SapCentralServerInstanceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * string * Azure.Core.ResourceIdentifier * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties * string * string * Azure.Core.ResourceIdentifier * seq&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail -&gt; Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData" Usage="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapCentralServerInstanceData (id, name, resourceType, systemData, tags, location, instanceNo, subnetId, messageServerProperties, enqueueServerProperties, gatewayServerProperties, enqueueReplicationServerProperties, kernelVersion, kernelPatch, loadBalancerDetailsId, vmDetails, status, health, provisioningState, errorsProperties)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="instanceNo" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" Index="7" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="messageServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties" Index="8" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="enqueueServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties" Index="9" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="gatewayServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties" Index="10" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="enqueueReplicationServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties" Index="11" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="kernelVersion" Type="System.String" Index="12" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="kernelPatch" Type="System.String" Index="13" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" Index="14" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt;" Index="15" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="16" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" Index="17" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="18" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="19" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
-        <param name="tags"> The tags. </param>
-        <param name="location"> The location. </param>
-        <param name="instanceNo"> The central services instance number. </param>
-        <param name="subnetId"> The central services instance subnet. </param>
-        <param name="messageServerProperties"> Defines the SAP message server properties. </param>
-        <param name="enqueueServerProperties"> Defines the SAP Enqueue Server properties. </param>
-        <param name="gatewayServerProperties"> Defines the SAP Gateway Server properties. </param>
-        <param name="enqueueReplicationServerProperties"> Defines the SAP Enqueue Replication Server (ERS) properties. </param>
-        <param name="kernelVersion"> The central services instance Kernel Version. </param>
-        <param name="kernelPatch"> The central services instance Kernel Patch level. </param>
-        <param name="loadBalancerDetailsId"> The Load Balancer details such as LoadBalancer ID attached to ASCS Virtual Machines. </param>
-        <param name="vmDetails"> The list of virtual machines corresponding to the Central Services instance. </param>
-        <param name="status"> Defines the SAP Instance status. </param>
-        <param name="health"> Defines the health of SAP Instances. </param>
-        <param name="provisioningState"> Defines the provisioning states. </param>
-        <param name="errorsProperties"> Defines the errors related to SAP Central Services Instance resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData" />. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="SapCentralServerInstanceData">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData SapCentralServerInstanceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, string instanceNo = default, Azure.Core.ResourceIdentifier subnetId = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties messageServerProperties = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties enqueueServerProperties = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties gatewayServerProperties = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties enqueueReplicationServerProperties = default, string kernelVersion = default, string kernelPatch = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt; vmDetails = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus? status = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState? health = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState? provisioningState = default, Azure.Core.ResourceIdentifier loadBalancerDetailsId = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData SapCentralServerInstanceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, string instanceNo, class Azure.Core.ResourceIdentifier subnetId, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties messageServerProperties, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties enqueueServerProperties, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties gatewayServerProperties, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties enqueueReplicationServerProperties, string kernelVersion, string kernelPatch, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt; vmDetails, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; status, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; health, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; provisioningState, class Azure.Core.ResourceIdentifier loadBalancerDetailsId, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapCentralServerInstanceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.String,Azure.Core.ResourceIdentifier,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties,System.String,System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState},Azure.Core.ResourceIdentifier,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail)" />
@@ -715,31 +565,32 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapCentralServerInstanceData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="instanceNo" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="messageServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="enqueueServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="gatewayServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="enqueueReplicationServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="kernelVersion" Type="System.String" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="kernelPatch" Type="System.String" Index="13" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt;" Index="14" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="15" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" Index="16" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="17" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" Index="18" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="19" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="instanceNo" Type="System.String" />
+        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="messageServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.MessageServerProperties" />
+        <Parameter Name="enqueueServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueServerProperties" />
+        <Parameter Name="gatewayServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.GatewayServerProperties" />
+        <Parameter Name="enqueueReplicationServerProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.EnqueueReplicationServerProperties" />
+        <Parameter Name="kernelVersion" Type="System.String" />
+        <Parameter Name="kernelPatch" Type="System.String" />
+        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.CentralServerVmDetails&gt;" />
+        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" />
+        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" />
+        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -777,69 +628,18 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapCentralServerInstancePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> Gets or sets the Resource tags. </param>
         <summary> Defines the request body for updating SAP Central Instance. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapCentralServerInstancePatch" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="SapDatabaseInstanceData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.SapDatabaseInstanceData SapDatabaseInstanceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.Core.ResourceIdentifier subnetId = default, string databaseSid = default, string databaseType = default, System.Net.IPAddress ipAddress = default, Azure.Core.ResourceIdentifier loadBalancerDetailsId = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails&gt; vmDetails = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus? status = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState? provisioningState = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.SapDatabaseInstanceData SapDatabaseInstanceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.Core.ResourceIdentifier subnetId, string databaseSid, string databaseType, class System.Net.IPAddress ipAddress, class Azure.Core.ResourceIdentifier loadBalancerDetailsId, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails&gt; vmDetails, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; status, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; provisioningState, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapDatabaseInstanceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.Core.ResourceIdentifier,System.String,System.String,System.Net.IPAddress,Azure.Core.ResourceIdentifier,System.Collections.Generic.IEnumerable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState},Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SapDatabaseInstanceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional subnetId As ResourceIdentifier = Nothing, Optional databaseSid As String = Nothing, Optional databaseType As String = Nothing, Optional ipAddress As IPAddress = Nothing, Optional loadBalancerDetailsId As ResourceIdentifier = Nothing, Optional vmDetails As IEnumerable(Of DatabaseVmDetails) = Nothing, Optional status As Nullable(Of SapVirtualInstanceStatus) = Nothing, Optional provisioningState As Nullable(Of SapVirtualInstanceProvisioningState) = Nothing, Optional errorsProperties As SapVirtualInstanceErrorDetail = Nothing) As SapDatabaseInstanceData" />
-      <MemberSignature Language="F#" Value="static member SapDatabaseInstanceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.Core.ResourceIdentifier * string * string * System.Net.IPAddress * Azure.Core.ResourceIdentifier * seq&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail -&gt; Azure.ResourceManager.WorkloadsSapVirtualInstance.SapDatabaseInstanceData" Usage="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapDatabaseInstanceData (id, name, resourceType, systemData, tags, location, subnetId, databaseSid, databaseType, ipAddress, loadBalancerDetailsId, vmDetails, status, provisioningState, errorsProperties)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapDatabaseInstanceData</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="databaseSid" Type="System.String" Index="7" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="databaseType" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="ipAddress" Type="System.Net.IPAddress" Index="9" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" Index="10" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails&gt;" Index="11" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="12" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="13" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="14" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
-        <param name="tags"> The tags. </param>
-        <param name="location"> The location. </param>
-        <param name="subnetId"> Database subnet. </param>
-        <param name="databaseSid"> Database SID name. </param>
-        <param name="databaseType"> Database type, that is if the DB is HANA, DB2, Oracle, SAP ASE, Max DB or MS SQL Server. </param>
-        <param name="ipAddress"> Database IP Address. </param>
-        <param name="loadBalancerDetailsId"> The Load Balancer details such as LoadBalancer ID attached to Database Virtual Machines. </param>
-        <param name="vmDetails"> The list of virtual machines corresponding to the Database resource. </param>
-        <param name="status"> Defines the SAP Instance status. </param>
-        <param name="provisioningState"> Defines the provisioning states. </param>
-        <param name="errorsProperties"> Defines the errors related to Database resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapDatabaseInstanceData" />. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapDatabaseInstanceData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -853,26 +653,27 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapDatabaseInstanceData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="databaseSid" Type="System.String" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="databaseType" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="ipAddress" Type="System.Net.IPAddress" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails&gt;" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" Index="13" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="14" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="subnetId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="databaseSid" Type="System.String" />
+        <Parameter Name="databaseType" Type="System.String" />
+        <Parameter Name="ipAddress" Type="System.Net.IPAddress" />
+        <Parameter Name="vmDetails" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DatabaseVmDetails&gt;" />
+        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" />
+        <Parameter Name="loadBalancerDetailsId" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -905,12 +706,13 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDatabaseInstancePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> Gets or sets the Resource tags. </param>
@@ -929,6 +731,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration</ReturnType>
@@ -955,17 +758,18 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsContent</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="appLocation" Type="Azure.Core.AzureLocation" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="environment" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sapProduct" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="databaseType" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDatabaseType" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="deploymentType" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDeploymentType" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="dbVmSku" Type="System.String" Index="5" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="appLocation" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="environment" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType" />
+        <Parameter Name="sapProduct" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType" />
+        <Parameter Name="databaseType" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDatabaseType" />
+        <Parameter Name="deploymentType" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDeploymentType" />
+        <Parameter Name="dbVmSku" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="appLocation"> The geo-location where the SAP resources will be created. </param>
@@ -989,40 +793,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="volumeConfigurations" Type="System.Collections.Generic.IDictionary&lt;System.String,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="volumeConfigurations" Type="System.Collections.Generic.IDictionary&lt;System.String,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration&gt;" />
       </Parameters>
       <Docs>
         <param name="volumeConfigurations"> The disk configuration for the db volume. For HANA, Required volumes are: ['hana/data', 'hana/log', hana/shared', 'usr/sap', 'os'], Optional volume : ['backup']. </param>
         <summary> The list of disk configuration for vmSku which are part of SAP deployment. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="SapDiskConfigurationsResult">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult SapDiskConfigurationsResult (System.Collections.Generic.IReadOnlyDictionary&lt;string,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration&gt; volumeConfigurations = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult SapDiskConfigurationsResult(class System.Collections.Generic.IReadOnlyDictionary`2&lt;string, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration&gt; volumeConfigurations) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapDiskConfigurationsResult(System.Collections.Generic.IReadOnlyDictionary{System.String,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SapDiskConfigurationsResult (Optional volumeConfigurations As IReadOnlyDictionary(Of String, SapDiskConfiguration) = Nothing) As SapDiskConfigurationsResult" />
-      <MemberSignature Language="F#" Value="static member SapDiskConfigurationsResult : System.Collections.Generic.IReadOnlyDictionary&lt;string, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration&gt; -&gt; Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult" Usage="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapDiskConfigurationsResult volumeConfigurations" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="volumeConfigurations" Type="System.Collections.Generic.IReadOnlyDictionary&lt;System.String,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfiguration&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="volumeConfigurations"> The disk configuration for the db volume. For HANA, Required volumes are: ['hana/data', 'hana/log', hana/shared', 'usr/sap', 'os'], Optional volume : ['backup']. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult" />. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapDiskConfigurationsResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -1037,6 +818,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapSizingRecommendationContent</ReturnType>
@@ -1077,6 +859,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapSupportedResourceSkusResult</ReturnType>
@@ -1101,6 +884,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapSupportedSku</ReturnType>
@@ -1129,6 +913,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapSupportedSkusContent</ReturnType>
@@ -1163,28 +948,29 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapVirtualInstanceData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="environment" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType&gt;" Index="6" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="sapProduct" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType&gt;" Index="7" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="managedResourcesNetworkAccessType" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType&gt;" Index="8" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="configuration" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration" Index="9" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="10" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" Index="11" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceState&gt;" Index="12" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="13" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="managedResourceGroupName" Type="System.String" Index="14" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="15" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="identity" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity" Index="16" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" />
+        <Parameter Name="environment" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType&gt;" />
+        <Parameter Name="sapProduct" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType&gt;" />
+        <Parameter Name="managedResourcesNetworkAccessType" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType&gt;" />
+        <Parameter Name="configuration" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration" />
+        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" />
+        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" />
+        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceState&gt;" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" />
+        <Parameter Name="managedResourceGroupName" Type="System.String" />
+        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -1209,66 +995,6 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="SapVirtualInstanceData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.SapVirtualInstanceData SapVirtualInstanceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType? environment = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType? sapProduct = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType? managedResourcesNetworkAccessType = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration configuration = default, string managedResourceGroupName = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus? status = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState? health = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceState? state = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState? provisioningState = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties = default, Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity identity = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.SapVirtualInstanceData SapVirtualInstanceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType&gt; environment, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType&gt; sapProduct, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType&gt; managedResourcesNetworkAccessType, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration configuration, string managedResourceGroupName, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; status, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; health, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceState&gt; state, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; provisioningState, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail errorsProperties, class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity identity) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapVirtualInstanceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType},Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration,System.String,System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceState},System.Nullable{Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState},Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail,Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SapVirtualInstanceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional environment As Nullable(Of SapEnvironmentType) = Nothing, Optional sapProduct As Nullable(Of SapProductType) = Nothing, Optional managedResourcesNetworkAccessType As Nullable(Of ManagedResourcesNetworkAccessType) = Nothing, Optional configuration As SapConfiguration = Nothing, Optional managedResourceGroupName As String = Nothing, Optional status As Nullable(Of SapVirtualInstanceStatus) = Nothing, Optional health As Nullable(Of SapHealthState) = Nothing, Optional state As Nullable(Of SapVirtualInstanceState) = Nothing, Optional provisioningState As Nullable(Of SapVirtualInstanceProvisioningState) = Nothing, Optional errorsProperties As SapVirtualInstanceErrorDetail = Nothing, Optional identity As SapVirtualInstanceIdentity = Nothing) As SapVirtualInstanceData" />
-      <MemberSignature Language="F#" Value="static member SapVirtualInstanceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType&gt; * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration * string * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceState&gt; * Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt; * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail * Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity -&gt; Azure.ResourceManager.WorkloadsSapVirtualInstance.SapVirtualInstanceData" Usage="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ArmWorkloadsSapVirtualInstanceModelFactory.SapVirtualInstanceData (id, name, resourceType, systemData, tags, location, environment, sapProduct, managedResourcesNetworkAccessType, configuration, managedResourceGroupName, status, health, state, provisioningState, errorsProperties, identity)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
-        <AssemblyVersion>1.0.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.SapVirtualInstanceData</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="environment" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapEnvironmentType&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="sapProduct" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapProductType&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="managedResourcesNetworkAccessType" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType&gt;" Index="8" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="configuration" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration" Index="9" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="managedResourceGroupName" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="status" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceStatus&gt;" Index="11" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="health" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapHealthState&gt;" Index="12" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceState&gt;" Index="13" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceProvisioningState&gt;" Index="14" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="errorsProperties" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail" Index="15" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="identity" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity" Index="16" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
-        <param name="tags"> The tags. </param>
-        <param name="location"> The location. </param>
-        <param name="environment"> Defines the environment type - Production/Non Production. </param>
-        <param name="sapProduct"> Defines the SAP Product type. </param>
-        <param name="managedResourcesNetworkAccessType"> Specifies the network access configuration for the resources that will be deployed in the Managed Resource Group. The options to choose from are Public and Private. If 'Private' is chosen, the Storage Account service tag should be enabled on the subnets in which the SAP VMs exist. This is required for establishing connectivity between VM extensions and the managed resource group storage account. This setting is currently applicable only to Storage Account. Learn more here https://go.microsoft.com/fwlink/?linkid=2247228. </param>
-        <param name="configuration">
-            Defines if the SAP system is being created using Azure Center for SAP solutions (ACSS) or if an existing SAP system is being registered with ACSS
-            Please note <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapConfiguration" /> is the base class. According to the scenario, a derived class of the base class might need to be assigned here, or this property needs to be casted to one of the possible derived classes.
-            The available derived classes include <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DeploymentConfiguration" />, <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DeploymentWithOSConfiguration" /> and <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.DiscoveryConfiguration" />.
-            </param>
-        <param name="managedResourceGroupName"> Managed resource group configuration. </param>
-        <param name="status"> Defines the SAP Instance status. </param>
-        <param name="health"> Defines the health of SAP Instances. </param>
-        <param name="state"> Defines the Virtual Instance for SAP state. </param>
-        <param name="provisioningState"> Defines the provisioning states. </param>
-        <param name="errorsProperties"> Indicates any errors on the Virtual Instance for SAP solutions resource. </param>
-        <param name="identity"> The managed service identities assigned to this resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapVirtualInstanceData" />. </summary>
-        <returns> A new <see cref="T:Azure.ResourceManager.WorkloadsSapVirtualInstance.SapVirtualInstanceData" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
     <Member MemberName="SapVirtualInstanceErrorDetail">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail SapVirtualInstanceErrorDetail (string code = default, string message = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail&gt; details = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail SapVirtualInstanceErrorDetail(string code, string message, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail&gt; details) cil managed" />
@@ -1279,6 +1005,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceErrorDetail</ReturnType>
@@ -1307,13 +1034,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="type" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentityType" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="userAssignedIdentities" Type="System.Collections.Generic.IDictionary&lt;System.String,Azure.ResourceManager.Models.UserAssignedIdentity&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="type" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentityType" />
+        <Parameter Name="userAssignedIdentities" Type="System.Collections.Generic.IDictionary&lt;System.String,Azure.ResourceManager.Models.UserAssignedIdentity&gt;" />
       </Parameters>
       <Docs>
         <param name="type"> The type of managed identity assigned to this resource. </param>
@@ -1333,14 +1061,15 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstancePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="identity" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="updateSapVirtualInstanceManagedResourcesNetworkAccessType" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SapVirtualInstanceIdentity" />
+        <Parameter Name="updateSapVirtualInstanceManagedResourcesNetworkAccessType" Type="System.Nullable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ManagedResourcesNetworkAccessType&gt;" />
       </Parameters>
       <Docs>
         <param name="tags"> Gets or sets the Resource tags. </param>
@@ -1361,6 +1090,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SingleServerRecommendationResult</ReturnType>
@@ -1385,6 +1115,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.SupportedConfigurationsDiskDetails</ReturnType>
@@ -1421,6 +1152,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.ThreeTierRecommendationResult</ReturnType>
@@ -1455,16 +1187,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WorkloadsSapVirtualInstance</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.VirtualMachineResourceNames</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="vmName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="hostName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="networkInterfaces" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.NetworkInterfaceResourceNames&gt;" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="osDiskName" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="dataDiskNames" Type="System.Collections.Generic.IDictionary&lt;System.String,System.Collections.Generic.IList&lt;System.String&gt;&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="vmName" Type="System.String" />
+        <Parameter Name="hostName" Type="System.String" />
+        <Parameter Name="networkInterfaces" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.WorkloadsSapVirtualInstance.Models.NetworkInterfaceResourceNames&gt;" />
+        <Parameter Name="osDiskName" Type="System.String" />
+        <Parameter Name="dataDiskNames" Type="System.Collections.Generic.IDictionary&lt;System.String,System.Collections.Generic.IList&lt;System.String&gt;&gt;" />
       </Parameters>
       <Docs>
         <param name="vmName"> The full name for virtual machine. The length of this field can be upto 64 characters. If name is not provided, service uses a default name based on the deployment type. For SingleServer, default name is {SID}vm. In case of HA-AvZone systems, default name will be {SID}{app/ascs/db}z{a/b}vm with an incrementor at the end in case of more than 1 vm per layer. For distributed and HA-AvSet systems, default name will be {SID}{app/ascs/db}vm with an incrementor at the end in case of more than 1 vm per layer. </param>

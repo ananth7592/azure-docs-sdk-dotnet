@@ -31,7 +31,7 @@
     <Assembly Name="Azure.Compute.Batch" Version="1.0.0.0" />
     <Assembly Name="Azure.Containers.ContainerRegistry" Version="1.3.0.0" />
     <Assembly Name="Azure.Core.Amqp" Version="1.3.1.0" />
-    <Assembly Name="Azure.Core" Version="1.55.0.0" />
+    <Assembly Name="Azure.Core" Version="1.56.0.0" />
     <Assembly Name="Azure.Core.Expressions.DataFactory" Version="1.0.0.0" />
     <Assembly Name="Azure.Data.AppConfiguration" Version="1.9.0.0" />
     <Assembly Name="Azure.Data.SchemaRegistry" Version="1.4.0.0" />
@@ -356,8 +356,8 @@
     <Assembly Name="Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO" Version="1.0.0.0" />
     <Assembly Name="Microsoft.Azure.WebPubSub.AspNetCore" Version="1.5.0.0" />
     <Assembly Name="Microsoft.Azure.WebPubSub.Common" Version="1.5.0.0" />
-    <Assembly Name="Microsoft.CognitiveServices.Speech.csharp" Version="1.48.1.28" />
-    <Assembly Name="Microsoft.CognitiveServices.Speech.Remoteconversation" Version="1.48.1.0" />
+    <Assembly Name="Microsoft.CognitiveServices.Speech.csharp" Version="1.50.0.28" />
+    <Assembly Name="Microsoft.CognitiveServices.Speech.Remoteconversation" Version="1.50.0.0" />
     <Assembly Name="Microsoft.Extensions.Azure" Version="1.14.0.0" />
     <Assembly Name="Microsoft.Extensions.Configuration.AzureAppConfiguration" Version="8.5.0.0" />
     <Assembly Name="Microsoft.FeatureManagement.AspNetCore" Version="4.3.0.0" />
@@ -384,7 +384,7 @@
     <Assembly Name="Microsoft.ServiceFabric.Services.Remoting" Version="6.0.0.0" />
     <Assembly Name="Microsoft.ServiceFabric.Services.Wcf" Version="6.0.0.0" />
     <Assembly Name="StartupServicesModel" Version="11.0.0.0" />
-    <Assembly Name="System.ClientModel" Version="1.11.0.0" />
+    <Assembly Name="System.ClientModel" Version="1.12.0.0" />
     <Assembly Name="System.Fabric" Version="11.0.0.0" />
     <Assembly Name="System.Fabric.Management.ServiceModel" Version="11.0.0.0" />
     <Assembly Name="system.fabric.strings" Version="11.0.0.0" />
@@ -28982,6 +28982,7 @@
       <Member Id="P:Azure.Identity.AuthorizationCodeCredentialOptions.AdditionallyAllowedTenants" />
       <Member Id="P:Azure.Identity.AuthorizationCodeCredentialOptions.DisableInstanceDiscovery" />
       <Member Id="P:Azure.Identity.AuthorizationCodeCredentialOptions.RedirectUri" />
+      <Member Id="P:Azure.Identity.AuthorizationCodeCredentialOptions.TokenRequestCallback" />
     </Type>
     <Type Name="Azure.Identity.AzureAuthorityHosts" Id="T:Azure.Identity.AzureAuthorityHosts">
       <Member Id="P:Azure.Identity.AzureAuthorityHosts.AzureChina" />
@@ -29062,6 +29063,7 @@
       <Member Id="P:Azure.Identity.ClientAssertionCredentialOptions.AdditionallyAllowedTenants" />
       <Member Id="P:Azure.Identity.ClientAssertionCredentialOptions.DisableInstanceDiscovery" />
       <Member Id="P:Azure.Identity.ClientAssertionCredentialOptions.TokenCachePersistenceOptions" />
+      <Member Id="P:Azure.Identity.ClientAssertionCredentialOptions.TokenRequestCallback" />
     </Type>
     <Type Name="Azure.Identity.ClientCertificateCredential" Id="T:Azure.Identity.ClientCertificateCredential">
       <Member Id="M:Azure.Identity.ClientCertificateCredential.#ctor" />
@@ -29080,6 +29082,7 @@
       <Member Id="P:Azure.Identity.ClientCertificateCredentialOptions.DisableInstanceDiscovery" />
       <Member Id="P:Azure.Identity.ClientCertificateCredentialOptions.SendCertificateChain" />
       <Member Id="P:Azure.Identity.ClientCertificateCredentialOptions.TokenCachePersistenceOptions" />
+      <Member Id="P:Azure.Identity.ClientCertificateCredentialOptions.TokenRequestCallback" />
     </Type>
     <Type Name="Azure.Identity.ClientSecretCredential" Id="T:Azure.Identity.ClientSecretCredential">
       <Member Id="M:Azure.Identity.ClientSecretCredential.#ctor" />
@@ -29094,6 +29097,7 @@
       <Member Id="P:Azure.Identity.ClientSecretCredentialOptions.AdditionallyAllowedTenants" />
       <Member Id="P:Azure.Identity.ClientSecretCredentialOptions.DisableInstanceDiscovery" />
       <Member Id="P:Azure.Identity.ClientSecretCredentialOptions.TokenCachePersistenceOptions" />
+      <Member Id="P:Azure.Identity.ClientSecretCredentialOptions.TokenRequestCallback" />
     </Type>
     <Type Name="Azure.Identity.ConfigurationExtensions" Id="T:Azure.Identity.ConfigurationExtensions">
       <Member Id="M:Azure.Identity.ConfigurationExtensions.AddAzureClient``2(Microsoft.Extensions.Hosting.IHostApplicationBuilder,System.String)" />
@@ -29167,6 +29171,7 @@
       <Member Id="P:Azure.Identity.DeviceCodeCredentialOptions.DisableInstanceDiscovery" />
       <Member Id="P:Azure.Identity.DeviceCodeCredentialOptions.TenantId" />
       <Member Id="P:Azure.Identity.DeviceCodeCredentialOptions.TokenCachePersistenceOptions" />
+      <Member Id="P:Azure.Identity.DeviceCodeCredentialOptions.TokenRequestCallback" />
     </Type>
     <Type Name="Azure.Identity.DeviceCodeInfo" Id="T:Azure.Identity.DeviceCodeInfo">
       <Member Id="P:Azure.Identity.DeviceCodeInfo.ClientId" />
@@ -29217,6 +29222,7 @@
       <Member Id="P:Azure.Identity.InteractiveBrowserCredentialOptions.RedirectUri" />
       <Member Id="P:Azure.Identity.InteractiveBrowserCredentialOptions.TenantId" />
       <Member Id="P:Azure.Identity.InteractiveBrowserCredentialOptions.TokenCachePersistenceOptions" />
+      <Member Id="P:Azure.Identity.InteractiveBrowserCredentialOptions.TokenRequestCallback" />
     </Type>
     <Type Name="Azure.Identity.ManagedIdentityCredential" Id="T:Azure.Identity.ManagedIdentityCredential">
       <Member Id="M:Azure.Identity.ManagedIdentityCredential.#ctor" />
@@ -29254,6 +29260,7 @@
       <Member Id="P:Azure.Identity.OnBehalfOfCredentialOptions.DisableInstanceDiscovery" />
       <Member Id="P:Azure.Identity.OnBehalfOfCredentialOptions.SendCertificateChain" />
       <Member Id="P:Azure.Identity.OnBehalfOfCredentialOptions.TokenCachePersistenceOptions" />
+      <Member Id="P:Azure.Identity.OnBehalfOfCredentialOptions.TokenRequestCallback" />
     </Type>
     <Type Name="Azure.Identity.SharedTokenCacheCredential" Id="T:Azure.Identity.SharedTokenCacheCredential">
       <Member Id="M:Azure.Identity.SharedTokenCacheCredential.#ctor" />
@@ -29300,6 +29307,9 @@
       <Member Id="P:Azure.Identity.TokenCredentialOptions.AuthorityHost" />
       <Member Id="P:Azure.Identity.TokenCredentialOptions.Diagnostics" />
       <Member Id="P:Azure.Identity.TokenCredentialOptions.IsUnsafeSupportLoggingEnabled" />
+    </Type>
+    <Type Name="Azure.Identity.TokenRequestCallbackContext" Id="T:Azure.Identity.TokenRequestCallbackContext">
+      <Member Id="P:Azure.Identity.TokenRequestCallbackContext.BodyParameters" />
     </Type>
     <Type Name="Azure.Identity.UnsafeTokenCacheOptions" Id="T:Azure.Identity.UnsafeTokenCacheOptions">
       <Member Id="M:Azure.Identity.UnsafeTokenCacheOptions.#ctor" />
@@ -451074,12 +451084,15 @@
       <Member Id="F:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingConstants.AUDIO_INPUT_PROCESSING_ENABLE_V2" />
       <Member Id="F:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingConstants.AUDIO_INPUT_PROCESSING_ENABLE_VOICE_ACTIVITY_DETECTION" />
       <Member Id="F:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingConstants.AUDIO_INPUT_PROCESSING_NONE" />
+      <Member Id="F:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingConstants.AUDIO_INPUT_PROCESSING_PNS_ENABLE" />
     </Type>
     <Type Name="Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions" Id="T:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions">
       <Member Id="M:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.Create(System.Int32)" />
       <Member Id="M:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.Create(System.Int32,Microsoft.CognitiveServices.Speech.Audio.MicrophoneArrayGeometry,Microsoft.CognitiveServices.Speech.Audio.SpeakerReferenceChannel)" />
       <Member Id="M:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.Create(System.Int32,Microsoft.CognitiveServices.Speech.Audio.PresetMicrophoneArrayGeometry,Microsoft.CognitiveServices.Speech.Audio.SpeakerReferenceChannel)" />
+      <Member Id="M:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.Create(System.Int32,Microsoft.CognitiveServices.Speech.Audio.SpeakerReferenceChannel,System.Single[])" />
       <Member Id="M:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.Dispose" />
+      <Member Id="M:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.GetSpeakerSignature" />
       <Member Id="P:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.AudioProcessingFlags" />
       <Member Id="P:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.BeamformingEndAngle" />
       <Member Id="P:Microsoft.CognitiveServices.Speech.Audio.AudioProcessingOptions.BeamformingStartAngle" />
@@ -451477,6 +451490,7 @@
       <Member Id="F:Microsoft.CognitiveServices.Speech.PropertyId.SpeechServiceResponse_RecognitionBackend" />
       <Member Id="F:Microsoft.CognitiveServices.Speech.PropertyId.SpeechServiceResponse_RecognitionLatencyMs" />
       <Member Id="F:Microsoft.CognitiveServices.Speech.PropertyId.SpeechServiceResponse_RequestDetailedResultTrueFalse" />
+      <Member Id="F:Microsoft.CognitiveServices.Speech.PropertyId.SpeechServiceResponse_RequestId" />
       <Member Id="F:Microsoft.CognitiveServices.Speech.PropertyId.SpeechServiceResponse_RequestProfanityFilterTrueFalse" />
       <Member Id="F:Microsoft.CognitiveServices.Speech.PropertyId.SpeechServiceResponse_RequestPunctuationBoundary" />
       <Member Id="F:Microsoft.CognitiveServices.Speech.PropertyId.SpeechServiceResponse_RequestSentenceBoundary" />
@@ -459743,6 +459757,7 @@
       <Member Id="M:System.ClientModel.Primitives.CredentialSettings.#ctor(Microsoft.Extensions.Configuration.IConfigurationSection)" />
       <Member Id="P:System.ClientModel.Primitives.CredentialSettings.AdditionalProperties" />
       <Member Id="P:System.ClientModel.Primitives.CredentialSettings.CredentialSource" />
+      <Member Id="P:System.ClientModel.Primitives.CredentialSettings.Item(System.String)" />
       <Member Id="P:System.ClientModel.Primitives.CredentialSettings.Key" />
     </Type>
     <Type Name="System.ClientModel.Primitives.GetTokenOptions" Id="T:System.ClientModel.Primitives.GetTokenOptions">

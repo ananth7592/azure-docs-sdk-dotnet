@@ -1532,11 +1532,11 @@
       </Docs>
     </Member>
     <Member MemberName="HciVmNetworkingRouteTable">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRouteTable HciVmNetworkingRouteTable (string etag = default, string name = default, string type = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute&gt; routes = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRouteTable HciVmNetworkingRouteTable(string etag, string name, string type, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute&gt; routes) cil managed" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRouteTable HciVmNetworkingRouteTable (string eTag = default, string name = default, string type = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute&gt; routes = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRouteTable HciVmNetworkingRouteTable(string eTag, string name, string type, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute&gt; routes) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.Hci.Vm.Models.ArmHciVmModelFactory.HciVmNetworkingRouteTable(System.String,System.String,System.String,System.Collections.Generic.IEnumerable{Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function HciVmNetworkingRouteTable (Optional etag As String = Nothing, Optional name As String = Nothing, Optional type As String = Nothing, Optional routes As IEnumerable(Of HciVmNetworkingRoute) = Nothing) As HciVmNetworkingRouteTable" />
-      <MemberSignature Language="F#" Value="static member HciVmNetworkingRouteTable : string * string * string * seq&lt;Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute&gt; -&gt; Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRouteTable" Usage="Azure.ResourceManager.Hci.Vm.Models.ArmHciVmModelFactory.HciVmNetworkingRouteTable (etag, name, type, routes)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HciVmNetworkingRouteTable (Optional eTag As String = Nothing, Optional name As String = Nothing, Optional type As String = Nothing, Optional routes As IEnumerable(Of HciVmNetworkingRoute) = Nothing) As HciVmNetworkingRouteTable" />
+      <MemberSignature Language="F#" Value="static member HciVmNetworkingRouteTable : string * string * string * seq&lt;Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute&gt; -&gt; Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRouteTable" Usage="Azure.ResourceManager.Hci.Vm.Models.ArmHciVmModelFactory.HciVmNetworkingRouteTable (eTag, name, type, routes)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Hci.Vm</AssemblyName>
@@ -1546,13 +1546,13 @@
         <ReturnType>Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRouteTable</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="etag" Type="System.String" />
+        <Parameter Name="eTag" Type="System.String" />
         <Parameter Name="name" Type="System.String" />
         <Parameter Name="type" Type="System.String" />
         <Parameter Name="routes" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkingRoute&gt;" />
       </Parameters>
       <Docs>
-        <param name="etag"> A unique read-only string that changes whenever the resource is updated. </param>
+        <param name="eTag"> A unique read-only string that changes whenever the resource is updated. </param>
         <param name="name"> Resource name. </param>
         <param name="type"> Resource type. </param>
         <param name="routes"> Collection of routes contained within a route table. </param>
@@ -1718,11 +1718,11 @@
       </Docs>
     </Member>
     <Member MemberName="HciVmNetworkSecurityGroupData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData HciVmNetworkSecurityGroupData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties properties = default, Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation extendedLocation = default, string etag = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData HciVmNetworkSecurityGroupData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties properties, class Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation extendedLocation, string etag) cil managed" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData HciVmNetworkSecurityGroupData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties properties = default, Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation extendedLocation = default, string eTag = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData HciVmNetworkSecurityGroupData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties properties, class Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation extendedLocation, string eTag) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.Hci.Vm.Models.ArmHciVmModelFactory.HciVmNetworkSecurityGroupData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties,Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function HciVmNetworkSecurityGroupData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional properties As HciVmNetworkSecurityGroupProperties = Nothing, Optional extendedLocation As HciVmExtendedLocation = Nothing, Optional etag As String = Nothing) As HciVmNetworkSecurityGroupData" />
-      <MemberSignature Language="F#" Value="static member HciVmNetworkSecurityGroupData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties * Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation * string -&gt; Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData" Usage="Azure.ResourceManager.Hci.Vm.Models.ArmHciVmModelFactory.HciVmNetworkSecurityGroupData (id, name, resourceType, systemData, tags, location, properties, extendedLocation, etag)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function HciVmNetworkSecurityGroupData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional properties As HciVmNetworkSecurityGroupProperties = Nothing, Optional extendedLocation As HciVmExtendedLocation = Nothing, Optional eTag As String = Nothing) As HciVmNetworkSecurityGroupData" />
+      <MemberSignature Language="F#" Value="static member HciVmNetworkSecurityGroupData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties * Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation * string -&gt; Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData" Usage="Azure.ResourceManager.Hci.Vm.Models.ArmHciVmModelFactory.HciVmNetworkSecurityGroupData (id, name, resourceType, systemData, tags, location, properties, extendedLocation, eTag)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.Hci.Vm</AssemblyName>
@@ -1740,7 +1740,7 @@
         <Parameter Name="location" Type="Azure.Core.AzureLocation" />
         <Parameter Name="properties" Type="Azure.ResourceManager.Hci.Vm.Models.HciVmNetworkSecurityGroupProperties" />
         <Parameter Name="extendedLocation" Type="Azure.ResourceManager.Hci.Vm.Models.HciVmExtendedLocation" />
-        <Parameter Name="etag" Type="System.String" />
+        <Parameter Name="eTag" Type="System.String" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -1751,8 +1751,8 @@
         <param name="location"> The geo-location where the resource lives. </param>
         <param name="properties"> The resource-specific properties for this resource. </param>
         <param name="extendedLocation"> The extendedLocation of the resource. </param>
-        <param name="etag"> If eTag is provided in the response body, it may also be provided as a header per the normal etag convention.  Entity tags are used for comparing two or more entities from the same requested resource. HTTP/1.1 uses entity tags in the etag (section 14.19), If-Match (section 14.24), If-None-Match (section 14.26), and If-Range (section 14.27) header fields. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData" />. </summary>
+        <param name="eTag"> If eTag is provided in the response body, it may also be provided as a header per the normal etag convention.  Entity tags are used for comparing two or more entities from the same requested resource. HTTP/1.1 uses entity tags in the etag (section 14.19), If-Match (section 14.24), If-None-Match (section 14.26), and If-Range (section 14.27) header fields. </param>
+        <summary> NetworkSecurityGroup resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.Hci.Vm.HciVmNetworkSecurityGroupData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>

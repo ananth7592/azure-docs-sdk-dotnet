@@ -20,6 +20,7 @@
     <AssemblyVersion>1.14.0.0</AssemblyVersion>
     <AssemblyVersion>1.15.0.0</AssemblyVersion>
     <AssemblyVersion>1.16.0.0</AssemblyVersion>
+    <AssemblyVersion>1.17.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>Azure.ResourceManager.ArmResource</BaseTypeName>
@@ -39,10 +40,11 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Parameters />
       <Docs>
-        <summary> Initializes a new instance of the <see cref="T:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource" /> class for mocking. </summary>
+        <summary> Initializes a new instance of MockableNetAppSubscriptionResource for mocking. </summary>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -56,6 +58,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppCheckAvailabilityResult&gt;</ReturnType>
@@ -66,13 +69,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The file path availability request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Check if a file path is available.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/checkFilePathAvailability</description></item><item><term>Operation Id</term><description>NetAppResource_CheckFilePathAvailability</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Checks if a file path is available. </summary>
+        <returns> The availability result. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -88,6 +89,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppCheckAvailabilityResult&gt;&gt;</ReturnType>
@@ -98,13 +100,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The file path availability request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Check if a file path is available.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/checkFilePathAvailability</description></item><item><term>Operation Id</term><description>NetAppResource_CheckFilePathAvailability</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Checks if a file path is available. </summary>
+        <returns> The availability result. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -120,6 +120,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppCheckAvailabilityResult&gt;</ReturnType>
@@ -130,13 +131,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The name availability request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Check if a resource name is available.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/checkNameAvailability</description></item><item><term>Operation Id</term><description>NetAppResource_CheckNameAvailability</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Checks if a NetApp resource name is available. </summary>
+        <returns> The availability result. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -152,6 +151,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppCheckAvailabilityResult&gt;&gt;</ReturnType>
@@ -162,13 +162,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The name availability request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Check if a resource name is available.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/checkNameAvailability</description></item><item><term>Operation Id</term><description>NetAppResource_CheckNameAvailability</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Checks if a NetApp resource name is available. </summary>
+        <returns> The availability result. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -184,6 +182,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppCheckAvailabilityResult&gt;</ReturnType>
@@ -194,13 +193,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The quota availability request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Check if a quota is available.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/checkQuotaAvailability</description></item><item><term>Operation Id</term><description>NetAppResource_CheckQuotaAvailability</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Checks if a quota is available. </summary>
+        <returns> The availability result. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -216,6 +213,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppCheckAvailabilityResult&gt;&gt;</ReturnType>
@@ -226,13 +224,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The quota availability request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Check if a quota is available.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/checkQuotaAvailability</description></item><item><term>Operation Id</term><description>NetAppResource_CheckQuotaAvailability</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Checks if a quota is available. </summary>
+        <returns> The availability result. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -248,6 +244,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.NetApp.NetAppAccountResource&gt;</ReturnType>
@@ -259,7 +256,7 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             List and describe all NetApp accounts in the subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/netAppAccounts</description></item><item><term>Operation Id</term><description>Accounts_ListBySubscription</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.NetAppAccountResource" /></description></item></list></summary>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/netAppAccounts. </description></item><item><term> Operation Id. </term><description> NetAppAccounts_ListBySubscription. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppAccountResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -274,6 +271,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.NetApp.NetAppAccountResource&gt;</ReturnType>
@@ -285,8 +283,8 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             List and describe all NetApp accounts in the subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/netAppAccounts</description></item><item><term>Operation Id</term><description>Accounts_ListBySubscription</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.NetAppAccountResource" /></description></item></list></summary>
-        <returns> An async collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppAccountResource" /> that may take multiple service requests to iterate over. </returns>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/netAppAccounts. </description></item><item><term> Operation Id. </term><description> NetAppAccounts_ListBySubscription. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppAccountResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -299,7 +297,7 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
-        <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.NetApp.NetAppActiveDirectoryConfigResource&gt;</ReturnType>
@@ -311,7 +309,7 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             List all active directory configurations within the subscription
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/activeDirectoryConfigs</description></item><item><term>Operation Id</term><description>ActiveDirectoryConfigs_ListBySubscription</description></item><item><term>Default Api Version</term><description>2025-12-15-preview</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.NetAppActiveDirectoryConfigResource" /></description></item></list></summary>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/activeDirectoryConfigs. </description></item><item><term> Operation Id. </term><description> ActiveDirectoryConfigs_ListBySubscription. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppActiveDirectoryConfigResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -325,7 +323,7 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
-        <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.NetApp.NetAppActiveDirectoryConfigResource&gt;</ReturnType>
@@ -337,8 +335,8 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             List all active directory configurations within the subscription
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/activeDirectoryConfigs</description></item><item><term>Operation Id</term><description>ActiveDirectoryConfigs_ListBySubscription</description></item><item><term>Default Api Version</term><description>2025-12-15-preview</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.NetAppActiveDirectoryConfigResource" /></description></item></list></summary>
-        <returns> An async collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppActiveDirectoryConfigResource" /> that may take multiple service requests to iterate over. </returns>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/activeDirectoryConfigs. </description></item><item><term> Operation Id. </term><description> ActiveDirectoryConfigs_ListBySubscription. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppActiveDirectoryConfigResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -351,7 +349,7 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
-        <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.NetApp.NetAppElasticAccountResource&gt;</ReturnType>
@@ -363,7 +361,7 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             List and describe all NetApp elastic accounts in the subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/elasticAccounts</description></item><item><term>Operation Id</term><description>ElasticAccounts_ListBySubscription</description></item><item><term>Default Api Version</term><description>2025-12-15-preview</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.NetAppElasticAccountResource" /></description></item></list></summary>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/elasticAccounts. </description></item><item><term> Operation Id. </term><description> ElasticAccounts_ListBySubscription. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppElasticAccountResource" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -377,7 +375,7 @@
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
-        <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.NetApp.NetAppElasticAccountResource&gt;</ReturnType>
@@ -389,8 +387,40 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             List and describe all NetApp elastic accounts in the subscription.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/elasticAccounts</description></item><item><term>Operation Id</term><description>ElasticAccounts_ListBySubscription</description></item><item><term>Default Api Version</term><description>2025-12-15-preview</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.NetAppElasticAccountResource" /></description></item></list></summary>
-        <returns> An async collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppElasticAccountResource" /> that may take multiple service requests to iterate over. </returns>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/elasticAccounts. </description></item><item><term> Operation Id. </term><description> ElasticAccounts_ListBySubscription. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.NetAppElasticAccountResource" /> that may take multiple service requests to iterate over. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="GetNetAppQuotaLimit">
+      <MemberSignature Language="C#" Value="public virtual Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource GetNetAppQuotaLimit (Azure.Core.AzureLocation location, string quotaLimitName);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource GetNetAppQuotaLimit(valuetype Azure.Core.AzureLocation location, string quotaLimitName) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetNetAppQuotaLimit(Azure.Core.AzureLocation,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetNetAppQuotaLimit (location As AzureLocation, quotaLimitName As String) As NetAppSubscriptionQuotaItemResource" />
+      <MemberSignature Language="F#" Value="abstract member GetNetAppQuotaLimit : Azure.Core.AzureLocation * string -&gt; Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&#xA;override this.GetNetAppQuotaLimit : Azure.Core.AzureLocation * string -&gt; Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource" Usage="mockableNetAppSubscriptionResource.GetNetAppQuotaLimit (location, quotaLimitName)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="quotaLimitName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="location"> The location name. </param>
+        <param name="quotaLimitName"> The quota limit name. </param>
+        <summary> Gets the default and current quota limit for a subscription and location. </summary>
+        <returns> The quota limit resource. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -404,6 +434,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -420,13 +451,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="quotaLimitName"> The name of the Quota Limit. </param>
+        <param name="location"> The location name. </param>
+        <param name="quotaLimitName"> The quota limit name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get the default and current quota limit
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/quotaLimits/{quotaLimitName}</description></item><item><term>Operation Id</term><description>NetAppResourceQuotaLimits_Get</description></item><item><term>Default Api Version</term><description>2025-09-01-preview</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Gets the default and current quota limit for a subscription and location. </summary>
+        <returns> The default and current quota limit. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentException">
           <paramref name="quotaLimitName" /> is an empty string, and was expected to be non-empty. </exception>
@@ -444,6 +473,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -459,10 +489,10 @@
         <Parameter Name="quotaLimitName" Type="System.String" />
       </Parameters>
       <Docs>
-        <param name="location">To be added.</param>
-        <param name="quotaLimitName">To be added.</param>
-        <summary>To be added.</summary>
-        <returns>To be added.</returns>
+        <param name="location"> The location name. </param>
+        <param name="quotaLimitName"> The quota limit name. </param>
+        <summary> Gets the default and current quota limit for a subscription and location. </summary>
+        <returns> The quota limit resource. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -476,6 +506,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -492,13 +523,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="quotaLimitName"> The name of the Quota Limit. </param>
+        <param name="location"> The location name. </param>
+        <param name="quotaLimitName"> The quota limit name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get the default and current quota limit
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/quotaLimits/{quotaLimitName}</description></item><item><term>Operation Id</term><description>NetAppResourceQuotaLimits_Get</description></item><item><term>Default Api Version</term><description>2025-09-01-preview</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Gets the default and current quota limit for a subscription and location. </summary>
+        <returns> The default and current quota limit. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentException">
           <paramref name="quotaLimitName" /> is an empty string, and was expected to be non-empty. </exception>
@@ -516,6 +545,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -531,12 +561,10 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
+        <param name="location"> The location name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get the default and current limits for quotas
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/quotaLimits</description></item><item><term>Operation Id</term><description>NetAppResourceQuotaLimits_List</description></item><item><term>Default Api Version</term><description>2025-09-01-preview</description></item></list></summary>
-        <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppSubscriptionQuotaItem" /> that may take multiple service requests to iterate over. </returns>
+        <summary> Lists quota limits for a subscription and location. </summary>
+        <returns> A collection of quota limits. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -550,6 +578,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -564,9 +593,9 @@
         <Parameter Name="location" Type="Azure.Core.AzureLocation" />
       </Parameters>
       <Docs>
-        <param name="location">To be added.</param>
-        <summary>To be added.</summary>
-        <returns>To be added.</returns>
+        <param name="location"> The location name. </param>
+        <summary> Lists quota limits for a subscription and location. </summary>
+        <returns> A collection of quota limit resources. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -580,6 +609,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -595,12 +625,10 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
+        <param name="location"> The location name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get the default and current limits for quotas
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/quotaLimits</description></item><item><term>Operation Id</term><description>NetAppResourceQuotaLimits_List</description></item><item><term>Default Api Version</term><description>2025-09-01-preview</description></item></list></summary>
-        <returns> An async collection of <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppSubscriptionQuotaItem" /> that may take multiple service requests to iterate over. </returns>
+        <summary> Lists quota limits for a subscription and location. </summary>
+        <returns> A collection of quota limits. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -614,6 +642,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppUsageResult&gt;</ReturnType>
@@ -629,13 +658,13 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Get current subscription usage of the specific type
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages/{usageType}</description></item><item><term>Operation Id</term><description>NetAppResourceUsages_Get</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages/{usageType}. </description></item><item><term> Operation Id. </term><description> NetAppResourceUsagesOperationGroup_Get. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentException">
-          <paramref name="usageType" /> is an empty string, and was expected to be non-empty. </exception>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="usageType" /> is null. </exception>
+        <exception cref="T:System.ArgumentException">
+          <paramref name="usageType" /> is an empty string, and was expected to be non-empty. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetNetAppResourceUsageAsync">
@@ -648,6 +677,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppUsageResult&gt;&gt;</ReturnType>
@@ -663,13 +693,13 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Get current subscription usage of the specific type
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages/{usageType}</description></item><item><term>Operation Id</term><description>NetAppResourceUsages_Get</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages/{usageType}. </description></item><item><term> Operation Id. </term><description> NetAppResourceUsagesOperationGroup_Get. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
-        <exception cref="T:System.ArgumentException">
-          <paramref name="usageType" /> is an empty string, and was expected to be non-empty. </exception>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="usageType" /> is null. </exception>
+        <exception cref="T:System.ArgumentException">
+          <paramref name="usageType" /> is an empty string, and was expected to be non-empty. </exception>
       </Docs>
     </Member>
     <Member MemberName="GetNetAppResourceUsages">
@@ -682,6 +712,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Pageable&lt;Azure.ResourceManager.NetApp.Models.NetAppUsageResult&gt;</ReturnType>
@@ -695,7 +726,7 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Get current subscription usages
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages</description></item><item><term>Operation Id</term><description>NetAppResourceUsages_List</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages. </description></item><item><term> Operation Id. </term><description> NetAppResourceUsagesOperationGroup_List. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
         <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppUsageResult" /> that may take multiple service requests to iterate over. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -710,6 +741,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.AsyncPageable&lt;Azure.ResourceManager.NetApp.Models.NetAppUsageResult&gt;</ReturnType>
@@ -723,8 +755,100 @@
         <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Get current subscription usages
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages</description></item><item><term>Operation Id</term><description>NetAppResourceUsages_List</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns> An async collection of <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppUsageResult" /> that may take multiple service requests to iterate over. </returns>
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/usages. </description></item><item><term> Operation Id. </term><description> NetAppResourceUsagesOperationGroup_List. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
+        <returns> A collection of <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppUsageResult" /> that may take multiple service requests to iterate over. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="GetNetAppSubscriptionQuotaItem">
+      <MemberSignature Language="C#" Value="public virtual Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt; GetNetAppSubscriptionQuotaItem (Azure.Core.AzureLocation location, string quotaLimitName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.Response`1&lt;class Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt; GetNetAppSubscriptionQuotaItem(valuetype Azure.Core.AzureLocation location, string quotaLimitName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetNetAppSubscriptionQuotaItem(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetNetAppSubscriptionQuotaItem (location As AzureLocation, quotaLimitName As String, Optional cancellationToken As CancellationToken = Nothing) As Response(Of NetAppSubscriptionQuotaItemResource)" />
+      <MemberSignature Language="F#" Value="abstract member GetNetAppSubscriptionQuotaItem : Azure.Core.AzureLocation * string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;&#xA;override this.GetNetAppSubscriptionQuotaItem : Azure.Core.AzureLocation * string * System.Threading.CancellationToken -&gt; Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;" Usage="mockableNetAppSubscriptionResource.GetNetAppSubscriptionQuotaItem (location, quotaLimitName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="quotaLimitName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="location"> The location for the resource. </param>
+        <param name="quotaLimitName"> The name of the Quota Limit. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get the default and current quota limit
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/quotaLimits/{quotaLimitName}. </description></item><item><term> Operation Id. </term><description> SubscriptionQuotaItems_Get. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="quotaLimitName" /> is null. </exception>
+        <exception cref="T:System.ArgumentException">
+          <paramref name="quotaLimitName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetNetAppSubscriptionQuotaItemAsync">
+      <MemberSignature Language="C#" Value="public virtual System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;&gt; GetNetAppSubscriptionQuotaItemAsync (Azure.Core.AzureLocation location, string quotaLimitName, System.Threading.CancellationToken cancellationToken = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class System.Threading.Tasks.Task`1&lt;class Azure.Response`1&lt;class Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;&gt; GetNetAppSubscriptionQuotaItemAsync(valuetype Azure.Core.AzureLocation location, string quotaLimitName, valuetype System.Threading.CancellationToken cancellationToken) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetNetAppSubscriptionQuotaItemAsync(Azure.Core.AzureLocation,System.String,System.Threading.CancellationToken)" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetNetAppSubscriptionQuotaItemAsync (location As AzureLocation, quotaLimitName As String, Optional cancellationToken As CancellationToken = Nothing) As Task(Of Response(Of NetAppSubscriptionQuotaItemResource))" />
+      <MemberSignature Language="F#" Value="abstract member GetNetAppSubscriptionQuotaItemAsync : Azure.Core.AzureLocation * string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;&gt;&#xA;override this.GetNetAppSubscriptionQuotaItemAsync : Azure.Core.AzureLocation * string * System.Threading.CancellationToken -&gt; System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;&gt;" Usage="mockableNetAppSubscriptionResource.GetNetAppSubscriptionQuotaItemAsync (location, quotaLimitName, cancellationToken)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemResource&gt;&gt;</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="quotaLimitName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="location"> The location for the resource. </param>
+        <param name="quotaLimitName"> The name of the Quota Limit. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
+        <summary>
+            Get the default and current quota limit
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/quotaLimits/{quotaLimitName}. </description></item><item><term> Operation Id. </term><description> SubscriptionQuotaItems_Get. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item></list></summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="quotaLimitName" /> is null. </exception>
+        <exception cref="T:System.ArgumentException">
+          <paramref name="quotaLimitName" /> is an empty string, and was expected to be non-empty. </exception>
+      </Docs>
+    </Member>
+    <Member MemberName="GetNetAppSubscriptionQuotaItems">
+      <MemberSignature Language="C#" Value="public virtual Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemCollection GetNetAppSubscriptionQuotaItems (Azure.Core.AzureLocation location);" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemCollection GetNetAppSubscriptionQuotaItems(valuetype Azure.Core.AzureLocation location) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetNetAppSubscriptionQuotaItems(Azure.Core.AzureLocation)" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetNetAppSubscriptionQuotaItems (location As AzureLocation) As NetAppSubscriptionQuotaItemCollection" />
+      <MemberSignature Language="F#" Value="abstract member GetNetAppSubscriptionQuotaItems : Azure.Core.AzureLocation -&gt; Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemCollection&#xA;override this.GetNetAppSubscriptionQuotaItems : Azure.Core.AzureLocation -&gt; Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemCollection" Usage="mockableNetAppSubscriptionResource.GetNetAppSubscriptionQuotaItems location" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NetApp.NetAppSubscriptionQuotaItemCollection</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="location"> The location for the resource. </param>
+        <summary> Gets a collection of NetAppSubscriptionQuotaItems in the <see cref="T:Azure.ResourceManager.Resources.SubscriptionResource" />. </summary>
+        <returns> An object representing collection of NetAppSubscriptionQuotaItems and their operations over a NetAppSubscriptionQuotaItemResource. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -738,6 +862,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -754,13 +879,13 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location">The Azure region.</param>
-        <param name="quotaLimitName">The name of the quota limit.</param>
-        <param name="cancellationToken">The cancellation token to use.</param>
+        <param name="location"> The location name. </param>
+        <param name="quotaLimitName"> The quota limit name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Gets the default and current quota limit for a subscription and location.
             </summary>
-        <returns>A quota item response mapped to <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppSubscriptionQuotaItem" />.</returns>
+        <returns> The default and current quota limit. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -774,6 +899,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -790,13 +916,13 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location">The Azure region.</param>
-        <param name="quotaLimitName">The name of the quota limit.</param>
-        <param name="cancellationToken">The cancellation token to use.</param>
+        <param name="location"> The location name. </param>
+        <param name="quotaLimitName"> The quota limit name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Gets the default and current quota limit for a subscription and location.
             </summary>
-        <returns>A quota item response mapped to <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppSubscriptionQuotaItem" />.</returns>
+        <returns> The default and current quota limit. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -810,6 +936,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -825,12 +952,12 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location">The Azure region.</param>
-        <param name="cancellationToken">The cancellation token to use.</param>
+        <param name="location"> The location name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Lists quota limits for a subscription and location.
             </summary>
-        <returns>A pageable collection of <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppSubscriptionQuotaItem" />.</returns>
+        <returns> A collection of quota limits. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -844,6 +971,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -859,12 +987,35 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location">The Azure region.</param>
-        <param name="cancellationToken">The cancellation token to use.</param>
+        <param name="location"> The location name. </param>
+        <param name="cancellationToken"> The cancellation token to use. </param>
         <summary>
             Lists quota limits for a subscription and location.
             </summary>
-        <returns>An async collection of <see cref="T:Azure.ResourceManager.NetApp.Models.NetAppSubscriptionQuotaItem" />.</returns>
+        <returns> A collection of quota limits. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="GetRegionInfoResource">
+      <MemberSignature Language="C#" Value="public virtual Azure.ResourceManager.NetApp.RegionInfoResource GetRegionInfoResource ();" />
+      <MemberSignature Language="ILAsm" Value=".method public hidebysig newslot virtual instance class Azure.ResourceManager.NetApp.RegionInfoResource GetRegionInfoResource() cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NetApp.Mocking.MockableNetAppSubscriptionResource.GetRegionInfoResource" />
+      <MemberSignature Language="VB.NET" Value="Public Overridable Function GetRegionInfoResource () As RegionInfoResource" />
+      <MemberSignature Language="F#" Value="abstract member GetRegionInfoResource : unit -&gt; Azure.ResourceManager.NetApp.RegionInfoResource&#xA;override this.GetRegionInfoResource : unit -&gt; Azure.ResourceManager.NetApp.RegionInfoResource" Usage="mockableNetAppSubscriptionResource.GetRegionInfoResource " />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NetApp.RegionInfoResource</ReturnType>
+      </ReturnValue>
+      <Parameters />
+      <Docs>
+        <summary>
+            Provides storage to network proximity and logical zone mapping information.
+            <list type="bullet"><item><term> Request Path. </term><description> /subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/regionInfos/default. </description></item><item><term> Operation Id. </term><description> RegionInfoResources_Get. </description></item><item><term> Default Api Version. </term><description> 2026-01-15-preview. </description></item><item><term> Resource. </term><description><see cref="T:Azure.ResourceManager.NetApp.RegionInfoResource" />. </description></item></list></summary>
+        <returns> Returns a <see cref="T:Azure.ResourceManager.NetApp.RegionInfoResource" /> object. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -878,7 +1029,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.RegionInfoResource&gt;</ReturnType>
       </ReturnValue>
@@ -887,12 +1045,10 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
+        <param name="location"> The location name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Provides storage to network proximity and logical zone mapping information.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/regionInfos/default</description></item><item><term>Operation Id</term><description>NetAppResourceRegionInfos_Get</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.RegionInfoResource" /></description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Gets a region info resource. </summary>
+        <returns> The region info resource. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -906,7 +1062,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.RegionInfoResource&gt;&gt;</ReturnType>
       </ReturnValue>
@@ -915,12 +1078,10 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
+        <param name="location"> The location name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Provides storage to network proximity and logical zone mapping information.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/regionInfos/default</description></item><item><term>Operation Id</term><description>NetAppResourceRegionInfos_Get</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item><item><term>Resource</term><description><see cref="T:Azure.ResourceManager.NetApp.RegionInfoResource" /></description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Gets a region info resource. </summary>
+        <returns> The region info resource. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -934,7 +1095,18 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.Obsolete("GetRegionInfoResources is not supported. Use GetRegionInfoResource instead.", false)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.Obsolete("GetRegionInfoResources is not supported. Use GetRegionInfoResource instead.", false)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.NetApp.RegionInfoResourceCollection</ReturnType>
       </ReturnValue>
@@ -942,9 +1114,9 @@
         <Parameter Name="location" Type="Azure.Core.AzureLocation" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <summary> Gets a collection of RegionInfoResources in the SubscriptionResource. </summary>
-        <returns> An object representing collection of RegionInfoResources and their operations over a RegionInfoResource. </returns>
+        <param name="location"> The location name. </param>
+        <summary> Gets the region info resources for a subscription and location. </summary>
+        <returns> The region info resource collection. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -958,6 +1130,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetworkSiblingSet&gt;</ReturnType>
@@ -968,13 +1141,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The network sibling set request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get details of the specified network sibling set.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/queryNetworkSiblingSet</description></item><item><term>Operation Id</term><description>NetAppResource_QueryNetworkSiblingSet</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Gets details of the specified network sibling set. </summary>
+        <returns> The network sibling set. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -990,6 +1161,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetworkSiblingSet&gt;&gt;</ReturnType>
@@ -1000,13 +1172,11 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The network sibling set request content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Get details of the specified network sibling set.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/queryNetworkSiblingSet</description></item><item><term>Operation Id</term><description>NetAppResource_QueryNetworkSiblingSet</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Gets details of the specified network sibling set. </summary>
+        <returns> The network sibling set. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -1022,6 +1192,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppRegionInfo&gt;</ReturnType>
@@ -1031,12 +1202,10 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
+        <param name="location"> The location name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Provides storage to network proximity and logical zone mapping information.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/regionInfo</description></item><item><term>Operation Id</term><description>NetAppResource_QueryRegionInfo</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Provides storage to network proximity and target region information. </summary>
+        <returns> The region information. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -1050,6 +1219,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.Response&lt;Azure.ResourceManager.NetApp.Models.NetAppRegionInfo&gt;&gt;</ReturnType>
@@ -1059,12 +1229,10 @@
         <Parameter Name="cancellationToken" Type="System.Threading.CancellationToken" />
       </Parameters>
       <Docs>
-        <param name="location"> The name of the Azure region. </param>
+        <param name="location"> The location name. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Provides storage to network proximity and logical zone mapping information.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/regionInfo</description></item><item><term>Operation Id</term><description>NetAppResource_QueryRegionInfo</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Provides storage to network proximity and target region information. </summary>
+        <returns> The region information. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -1078,6 +1246,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ArmOperation&lt;Azure.ResourceManager.NetApp.Models.NetworkSiblingSet&gt;</ReturnType>
@@ -1090,14 +1259,12 @@
       </Parameters>
       <Docs>
         <param name="waitUntil">
-          <see cref="F:Azure.WaitUntil.Completed" /> if the method should wait to return until the long-running operation has completed on the service; <see cref="F:Azure.WaitUntil.Started" /> if it should return after starting the operation. For more information on long-running operations, please see <see href="https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/core/Azure.Core/samples/LongRunningOperations.md"> Azure.Core Long-Running Operation samples</see>. </param>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+          <see cref="F:Azure.WaitUntil.Completed" /> if the method should wait to return until the long-running operation has completed on the service; <see cref="F:Azure.WaitUntil.Started" /> if it should return after starting the operation. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The network sibling set update content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Update the network features of the specified network sibling set.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/updateNetworkSiblingSet</description></item><item><term>Operation Id</term><description>NetAppResource_UpdateNetworkSiblingSet</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Updates the network features of the specified network sibling set. </summary>
+        <returns> An operation representing the update. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>
@@ -1113,6 +1280,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NetApp</AssemblyName>
         <AssemblyVersion>1.16.0.0</AssemblyVersion>
+        <AssemblyVersion>1.17.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>System.Threading.Tasks.Task&lt;Azure.ResourceManager.ArmOperation&lt;Azure.ResourceManager.NetApp.Models.NetworkSiblingSet&gt;&gt;</ReturnType>
@@ -1125,14 +1293,12 @@
       </Parameters>
       <Docs>
         <param name="waitUntil">
-          <see cref="F:Azure.WaitUntil.Completed" /> if the method should wait to return until the long-running operation has completed on the service; <see cref="F:Azure.WaitUntil.Started" /> if it should return after starting the operation. For more information on long-running operations, please see <see href="https://github.com/Azure/azure-sdk-for-net/blob/main/sdk/core/Azure.Core/samples/LongRunningOperations.md"> Azure.Core Long-Running Operation samples</see>. </param>
-        <param name="location"> The name of the Azure region. </param>
-        <param name="content"> The request body. </param>
+          <see cref="F:Azure.WaitUntil.Completed" /> if the method should wait to return until the long-running operation has completed on the service; <see cref="F:Azure.WaitUntil.Started" /> if it should return after starting the operation. </param>
+        <param name="location"> The location name. </param>
+        <param name="content"> The network sibling set update content. </param>
         <param name="cancellationToken"> The cancellation token to use. </param>
-        <summary>
-            Update the network features of the specified network sibling set.
-            <list type="bullet"><item><term>Request Path</term><description>/subscriptions/{subscriptionId}/providers/Microsoft.NetApp/locations/{location}/updateNetworkSiblingSet</description></item><item><term>Operation Id</term><description>NetAppResource_UpdateNetworkSiblingSet</description></item><item><term>Default Api Version</term><description>2026-01-01</description></item></list></summary>
-        <returns>To be added.</returns>
+        <summary> Updates the network features of the specified network sibling set. </summary>
+        <returns> An operation representing the update. </returns>
         <remarks>To be added.</remarks>
         <exception cref="T:System.ArgumentNullException">
           <paramref name="content" /> is null. </exception>

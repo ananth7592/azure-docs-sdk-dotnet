@@ -17,10 +17,36 @@
   </Base>
   <Interfaces />
   <Docs>
-    <summary> Model factory for models. </summary>
+    <summary> A factory class for creating instances of the models for mocking. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
+    <Member MemberName="ActivateSaaSParameterContent">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.Models.ActivateSaaSParameterContent ActivateSaaSParameterContent (string saasGuid = default, string publisherId = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.Models.ActivateSaaSParameterContent ActivateSaaSParameterContent(string saasGuid, string publisherId) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.ActivateSaaSParameterContent(System.String,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ActivateSaaSParameterContent (Optional saasGuid As String = Nothing, Optional publisherId As String = Nothing) As ActivateSaaSParameterContent" />
+      <MemberSignature Language="F#" Value="static member ActivateSaaSParameterContent : string * string -&gt; Azure.ResourceManager.NewRelicObservability.Models.ActivateSaaSParameterContent" Usage="Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.ActivateSaaSParameterContent (saasGuid, publisherId)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NewRelicObservability</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.ActivateSaaSParameterContent</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="saasGuid" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="publisherId" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="saasGuid"> SaaS guid for Activate and Validate SaaS Resource. </param>
+        <param name="publisherId"> Publisher Id for NewRelic resource. </param>
+        <summary> SaaS guid &amp; PublishedId for Activate and Validate SaaS Resource. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.ActivateSaaSParameterContent" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="MarketplaceSaaSInfo">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.Models.MarketplaceSaaSInfo MarketplaceSaaSInfo (string marketplaceSubscriptionId = default, string marketplaceSubscriptionName = default, string marketplaceResourceId = default, string marketplaceStatus = default, string billedAzureSubscriptionId = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.Models.MarketplaceSaaSInfo MarketplaceSaaSInfo(string marketplaceSubscriptionId, string marketplaceSubscriptionName, string marketplaceResourceId, string marketplaceStatus, string billedAzureSubscriptionId) cil managed" />
@@ -35,12 +61,6 @@
         <AssemblyVersion>1.1.1.0</AssemblyVersion>
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
-      <Attributes>
-        <Attribute FrameworkAlternate="azure-dotnet-preview">
-          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
-          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
-        </Attribute>
-      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.MarketplaceSaaSInfo</ReturnType>
       </ReturnValue>
@@ -57,7 +77,7 @@
         <param name="marketplaceResourceId"> Marketplace Subscription Details: Resource URI. </param>
         <param name="marketplaceStatus"> Marketplace Subscription Details: SaaS Subscription Status. </param>
         <param name="billedAzureSubscriptionId"> The Azure Subscription ID to which the Marketplace Subscription belongs and gets billed into. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.MarketplaceSaaSInfo" />. </summary>
+        <summary> Initializes a new instance of MarketplaceSaaSInfo (5-param overload). </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.MarketplaceSaaSInfo" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -93,7 +113,7 @@
         <param name="billedAzureSubscriptionId"> The Azure Subscription ID to which the Marketplace Subscription belongs and gets billed into. </param>
         <param name="publisherId"> Publisher Id of the Marketplace offer. </param>
         <param name="offerId"> Offer Id of the Marketplace offer,. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.MarketplaceSaaSInfo" />. </summary>
+        <summary> Marketplace SAAS Info of the resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.MarketplaceSaaSInfo" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -110,6 +130,12 @@
         <AssemblyVersion>1.1.1.0</AssemblyVersion>
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountResourceData</ReturnType>
       </ReturnValue>
@@ -132,7 +158,7 @@
         <param name="accountId"> account id. </param>
         <param name="accountName"> account name. </param>
         <param name="region"> Region where New Relic account is present. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountResourceData" />. </summary>
+        <summary> Initializes a new instance of NewRelicAccountResourceData. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountResourceData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -158,8 +184,8 @@
       </Parameters>
       <Docs>
         <param name="azureResourceIds"> Azure resource IDs. </param>
-        <param name="userEmail"> User Email. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicAppServicesGetContent" />. </summary>
+        <param name="userEmail"> Reusable representation of an email address. </param>
+        <summary> Request of a app services get Operation. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicAppServicesGetContent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -186,7 +212,7 @@
       <Docs>
         <param name="marketplaceSaasInfo"> Marketplace Subscription details. </param>
         <param name="partnerBillingEntity"> Partner Billing Entity details: Organization Info. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicBillingInfoResult" />. </summary>
+        <summary> Marketplace Subscription and Organization details to which resource gets billed into. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicBillingInfoResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -211,7 +237,7 @@
       </Parameters>
       <Docs>
         <param name="properties"> Connected Partner Resource Properties. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicConnectedPartnerResourceInfo" />. </summary>
+        <summary> Connected Partner Resources List Format. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicConnectedPartnerResourceInfo" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -242,7 +268,7 @@
         <param name="accountId"> NewRelic Account Id. </param>
         <param name="azureResourceId"> The azure resource Id of the deployment. </param>
         <param name="location"> The location of the deployment. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicConnectedPartnerResourceProperties" />. </summary>
+        <summary> Connected Partner Resource Properties. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicConnectedPartnerResourceProperties" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -268,9 +294,33 @@
       </Parameters>
       <Docs>
         <param name="vmIds"> VM resource IDs. </param>
-        <param name="userEmail"> User Email. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicHostsGetContent" />. </summary>
+        <param name="userEmail"> Reusable representation of an email address. </param>
+        <summary> Request of a Hosts get Operation. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicHostsGetContent" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="NewRelicMetricsContent">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsContent NewRelicMetricsContent (string userEmail = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsContent NewRelicMetricsContent(string userEmail) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMetricsContent(System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function NewRelicMetricsContent (Optional userEmail As String = Nothing) As NewRelicMetricsContent" />
+      <MemberSignature Language="F#" Value="static member NewRelicMetricsContent : string -&gt; Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsContent" Usage="Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMetricsContent userEmail" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NewRelicObservability</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsContent</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="userEmail" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="userEmail"> Reusable representation of an email address. </param>
+        <summary> Request of get metrics Operation. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsContent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -295,8 +345,8 @@
       </Parameters>
       <Docs>
         <param name="azureResourceIds"> Azure resource IDs. </param>
-        <param name="userEmail"> User Email. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsStatusContent" />. </summary>
+        <param name="userEmail"> Reusable representation of an email address. </param>
+        <summary> Request of get metrics status Operation. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsStatusContent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -321,7 +371,7 @@
       </Parameters>
       <Docs>
         <param name="azureResourceIds"> Azure resource IDs. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsStatusResult" />. </summary>
+        <summary> Response of get metrics status Operation. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMetricsStatusResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -349,12 +399,12 @@
         <Parameter Name="properties" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitoredSubscriptionProperties" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="properties"> The request to update subscriptions needed to be monitored by the NewRelic monitor resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitoredSubscriptionData" />. </summary>
+        <summary> The request to update subscriptions needed to be monitored by the NewRelic monitor resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitoredSubscriptionData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -383,7 +433,7 @@
         <param name="patchOperation"> The operation for the patch on the resource. </param>
         <param name="monitoredSubscriptionList"> List of subscriptions and the state of the monitoring. </param>
         <param name="provisioningState"> Provisioning State of the resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitoredSubscriptionProperties" />. </summary>
+        <summary> The request to update subscriptions needed to be monitored by the NewRelic monitor resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitoredSubscriptionProperties" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -412,7 +462,7 @@
         <param name="provisioningState"> Provisioning State of the resource. </param>
         <param name="logRules"> Set of rules for sending logs for the Monitor resource. </param>
         <param name="metricRules"> Set of rules for sending metrics for the Monitor resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitoringTagRules" />. </summary>
+        <summary> The resource-specific properties for this resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitoringTagRules" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -430,7 +480,7 @@
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
-        <Attribute>
+        <Attribute FrameworkAlternate="azure-dotnet">
           <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
           <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
         </Attribute>
@@ -477,7 +527,7 @@
         <param name="liftrResourcePreference"> Liftr resource preference. The priority of the resource. </param>
         <param name="orgCreationSource"> Source of org creation. </param>
         <param name="accountCreationSource"> Source of account creation. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" />. </summary>
+        <summary> Initializes a new instance of NewRelicMonitorResourceData (17-param overload). </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -496,12 +546,6 @@
         <AssemblyVersion>1.1.1.0</AssemblyVersion>
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
-      <Attributes>
-        <Attribute FrameworkAlternate="azure-dotnet-preview">
-          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
-          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
-        </Attribute>
-      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData</ReturnType>
       </ReturnValue>
@@ -548,17 +592,17 @@
         <param name="accountCreationSource"> Source of account creation. </param>
         <param name="subscriptionState"> State of the Azure Subscription containing the monitor resource. </param>
         <param name="saaSAzureSubscriptionStatus"> Status of Azure Subscription where Marketplace SaaS is located. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" />. </summary>
+        <summary> Initializes a new instance of NewRelicMonitorResourceData (19-param overload). </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
     <Member MemberName="NewRelicMonitorResourceData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData NewRelicMonitorResourceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState? provisioningState = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus? monitoringStatus = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus? marketplaceSubscriptionStatus = default, string marketplaceSubscriptionId = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties newRelicAccountProperties = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo userInfo = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails planData = default, string saaSResourceId = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory? liftrResourceCategory = default, int? liftrResourcePreference = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource? orgCreationSource = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource? accountCreationSource = default, string subscriptionState = default, string saaSAzureSubscriptionStatus = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData NewRelicMonitorResourceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.Models.ManagedServiceIdentity identity, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState&gt; provisioningState, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus&gt; monitoringStatus, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus&gt; marketplaceSubscriptionStatus, string marketplaceSubscriptionId, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties newRelicAccountProperties, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo userInfo, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails planData, string saaSResourceId, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory&gt; liftrResourceCategory, valuetype System.Nullable`1&lt;int32&gt; liftrResourcePreference, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt; orgCreationSource, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt; accountCreationSource, string subscriptionState, string saaSAzureSubscriptionStatus) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMonitorResourceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.ResourceManager.Models.ManagedServiceIdentity,System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus},System.String,Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties,Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo,Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails,System.String,System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory},System.Nullable{System.Int32},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource},System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function NewRelicMonitorResourceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional provisioningState As Nullable(Of NewRelicProvisioningState) = Nothing, Optional monitoringStatus As Nullable(Of NewRelicObservabilityMonitoringStatus) = Nothing, Optional marketplaceSubscriptionStatus As Nullable(Of NewRelicObservabilityMarketplaceSubscriptionStatus) = Nothing, Optional marketplaceSubscriptionId As String = Nothing, Optional newRelicAccountProperties As NewRelicAccountProperties = Nothing, Optional userInfo As NewRelicObservabilityUserInfo = Nothing, Optional planData As NewRelicPlanDetails = Nothing, Optional saaSResourceId As String = Nothing, Optional liftrResourceCategory As Nullable(Of NewRelicLiftrResourceCategory) = Nothing, Optional liftrResourcePreference As Nullable(Of Integer) = Nothing, Optional orgCreationSource As Nullable(Of NewRelicObservabilityOrgCreationSource) = Nothing, Optional accountCreationSource As Nullable(Of NewRelicObservabilityAccountCreationSource) = Nothing, Optional subscriptionState As String = Nothing, Optional saaSAzureSubscriptionStatus As String = Nothing) As NewRelicMonitorResourceData" />
-      <MemberSignature Language="F#" Value="static member NewRelicMonitorResourceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.Models.ManagedServiceIdentity * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus&gt; * string * Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties * Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo * Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails * string * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory&gt; * Nullable&lt;int&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt; * string * string -&gt; Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" Usage="Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMonitorResourceData (id, name, resourceType, systemData, tags, location, identity, provisioningState, monitoringStatus, marketplaceSubscriptionStatus, marketplaceSubscriptionId, newRelicAccountProperties, userInfo, planData, saaSResourceId, liftrResourceCategory, liftrResourcePreference, orgCreationSource, accountCreationSource, subscriptionState, saaSAzureSubscriptionStatus)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData NewRelicMonitorResourceData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState? provisioningState = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus? monitoringStatus = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus? marketplaceSubscriptionStatus = default, string marketplaceSubscriptionId = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties newRelicAccountProperties = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo userInfo = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails planData = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory? liftrResourceCategory = default, int? liftrResourcePreference = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource? orgCreationSource = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource? accountCreationSource = default, string subscriptionState = default, string saaSAzureSubscriptionStatus = default, string saaSResourceId = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData NewRelicMonitorResourceData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState&gt; provisioningState, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus&gt; monitoringStatus, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus&gt; marketplaceSubscriptionStatus, string marketplaceSubscriptionId, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties newRelicAccountProperties, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo userInfo, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails planData, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory&gt; liftrResourceCategory, valuetype System.Nullable`1&lt;int32&gt; liftrResourcePreference, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt; orgCreationSource, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt; accountCreationSource, string subscriptionState, string saaSAzureSubscriptionStatus, string saaSResourceId, class Azure.ResourceManager.Models.ManagedServiceIdentity identity) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMonitorResourceData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus},System.String,Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties,Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo,Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails,System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory},System.Nullable{System.Int32},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource},System.String,System.String,System.String,Azure.ResourceManager.Models.ManagedServiceIdentity)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function NewRelicMonitorResourceData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional provisioningState As Nullable(Of NewRelicProvisioningState) = Nothing, Optional monitoringStatus As Nullable(Of NewRelicObservabilityMonitoringStatus) = Nothing, Optional marketplaceSubscriptionStatus As Nullable(Of NewRelicObservabilityMarketplaceSubscriptionStatus) = Nothing, Optional marketplaceSubscriptionId As String = Nothing, Optional newRelicAccountProperties As NewRelicAccountProperties = Nothing, Optional userInfo As NewRelicObservabilityUserInfo = Nothing, Optional planData As NewRelicPlanDetails = Nothing, Optional liftrResourceCategory As Nullable(Of NewRelicLiftrResourceCategory) = Nothing, Optional liftrResourcePreference As Nullable(Of Integer) = Nothing, Optional orgCreationSource As Nullable(Of NewRelicObservabilityOrgCreationSource) = Nothing, Optional accountCreationSource As Nullable(Of NewRelicObservabilityAccountCreationSource) = Nothing, Optional subscriptionState As String = Nothing, Optional saaSAzureSubscriptionStatus As String = Nothing, Optional saaSResourceId As String = Nothing, Optional identity As ManagedServiceIdentity = Nothing) As NewRelicMonitorResourceData" />
+      <MemberSignature Language="F#" Value="static member NewRelicMonitorResourceData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus&gt; * string * Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties * Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo * Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory&gt; * Nullable&lt;int&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt; * string * string * string * Azure.ResourceManager.Models.ManagedServiceIdentity -&gt; Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" Usage="Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMonitorResourceData (id, name, resourceType, systemData, tags, location, provisioningState, monitoringStatus, marketplaceSubscriptionStatus, marketplaceSubscriptionId, newRelicAccountProperties, userInfo, planData, liftrResourceCategory, liftrResourcePreference, orgCreationSource, accountCreationSource, subscriptionState, saaSAzureSubscriptionStatus, saaSResourceId, identity)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.NewRelicObservability</AssemblyName>
@@ -574,30 +618,29 @@
         <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="monitoringStatus" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus&gt;" Index="8" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="marketplaceSubscriptionStatus" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus&gt;" Index="9" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="marketplaceSubscriptionId" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="newRelicAccountProperties" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties" Index="11" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="userInfo" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo" Index="12" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="planData" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails" Index="13" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="saaSResourceId" Type="System.String" Index="14" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="liftrResourceCategory" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory&gt;" Index="15" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="liftrResourcePreference" Type="System.Nullable&lt;System.Int32&gt;" Index="16" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="orgCreationSource" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt;" Index="17" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="accountCreationSource" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt;" Index="18" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="subscriptionState" Type="System.String" Index="19" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="saaSAzureSubscriptionStatus" Type="System.String" Index="20" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicProvisioningState&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="monitoringStatus" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMonitoringStatus&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="marketplaceSubscriptionStatus" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMarketplaceSubscriptionStatus&gt;" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="marketplaceSubscriptionId" Type="System.String" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="newRelicAccountProperties" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties" Index="10" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="userInfo" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo" Index="11" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="planData" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails" Index="12" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="liftrResourceCategory" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicLiftrResourceCategory&gt;" Index="13" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="liftrResourcePreference" Type="System.Nullable&lt;System.Int32&gt;" Index="14" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="orgCreationSource" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt;" Index="15" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="accountCreationSource" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt;" Index="16" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="subscriptionState" Type="System.String" Index="17" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="saaSAzureSubscriptionStatus" Type="System.String" Index="18" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="saaSResourceId" Type="System.String" Index="19" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="20" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
-        <param name="tags"> The tags. </param>
-        <param name="location"> The location. </param>
-        <param name="identity"> The managed service identities assigned to this resource. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="tags"> Resource tags. </param>
+        <param name="location"> The geo-location where the resource lives. </param>
         <param name="provisioningState"> Provisioning State of the resource. </param>
         <param name="monitoringStatus"> MonitoringStatus of the resource. </param>
         <param name="marketplaceSubscriptionStatus"> NewRelic Organization properties of the resource. </param>
@@ -605,15 +648,54 @@
         <param name="newRelicAccountProperties"> MarketplaceSubscriptionStatus of the resource. </param>
         <param name="userInfo"> User Info. </param>
         <param name="planData"> Plan details. </param>
-        <param name="saaSResourceId"> SaaS details. </param>
         <param name="liftrResourceCategory"> Liftr resource category. </param>
         <param name="liftrResourcePreference"> Liftr resource preference. The priority of the resource. </param>
         <param name="orgCreationSource"> Source of org creation. </param>
         <param name="accountCreationSource"> Source of account creation. </param>
         <param name="subscriptionState"> State of the Azure Subscription containing the monitor resource. </param>
         <param name="saaSAzureSubscriptionStatus"> Status of Azure Subscription where Marketplace SaaS is located. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" />. </summary>
+        <param name="saaSResourceId"> SaaS resource id. </param>
+        <param name="identity"> The managed service identities assigned to this resource. </param>
+        <summary>To be added.</summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.NewRelicMonitorResourceData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="NewRelicMonitorResourcePatch">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitorResourcePatch NewRelicMonitorResourcePatch (Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties newRelicAccountProperties = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo userInfo = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails planData = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource? orgCreationSource = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource? accountCreationSource = default, string saaSResourceId = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitorResourcePatch NewRelicMonitorResourcePatch(class Azure.ResourceManager.Models.ManagedServiceIdentity identity, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties newRelicAccountProperties, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo userInfo, class Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails planData, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt; orgCreationSource, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt; accountCreationSource, string saaSResourceId) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMonitorResourcePatch(Azure.ResourceManager.Models.ManagedServiceIdentity,System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties,Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo,Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails,System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource},System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function NewRelicMonitorResourcePatch (Optional identity As ManagedServiceIdentity = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional newRelicAccountProperties As NewRelicAccountProperties = Nothing, Optional userInfo As NewRelicObservabilityUserInfo = Nothing, Optional planData As NewRelicPlanDetails = Nothing, Optional orgCreationSource As Nullable(Of NewRelicObservabilityOrgCreationSource) = Nothing, Optional accountCreationSource As Nullable(Of NewRelicObservabilityAccountCreationSource) = Nothing, Optional saaSResourceId As String = Nothing) As NewRelicMonitorResourcePatch" />
+      <MemberSignature Language="F#" Value="static member NewRelicMonitorResourcePatch : Azure.ResourceManager.Models.ManagedServiceIdentity * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties * Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo * Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt; * string -&gt; Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitorResourcePatch" Usage="Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicMonitorResourcePatch (identity, tags, newRelicAccountProperties, userInfo, planData, orgCreationSource, accountCreationSource, saaSResourceId)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NewRelicObservability</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitorResourcePatch</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="newRelicAccountProperties" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicAccountProperties" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="userInfo" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityUserInfo" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="planData" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanDetails" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="orgCreationSource" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityOrgCreationSource&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="accountCreationSource" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAccountCreationSource&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="saaSResourceId" Type="System.String" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="identity"> The managed service identities assigned to this resource. </param>
+        <param name="tags"> Resource tags. </param>
+        <param name="newRelicAccountProperties"> MarketplaceSubscriptionStatus of the resource. </param>
+        <param name="userInfo"> User Info. </param>
+        <param name="planData"> Plan details. </param>
+        <param name="orgCreationSource"> Source of org creation. </param>
+        <param name="accountCreationSource"> Source of account creation. </param>
+        <param name="saaSResourceId"> SaaS resource id. </param>
+        <summary>To be added.</summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicMonitorResourcePatch" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -641,7 +723,7 @@
         <param name="azureResourceId"> Azure App service resource ID. </param>
         <param name="agentVersion"> Version of the NewRelic agent installed on the App service. </param>
         <param name="agentStatus"> Status of the NewRelic agent installed on the App service. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAppServiceInfo" />. </summary>
+        <summary> Details of VM Resource having NewRelic OneAgent installed. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityAppServiceInfo" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -667,8 +749,69 @@
       <Docs>
         <param name="saaSResourceId"> SaaS resource id. </param>
         <param name="isHiddenSaaS"> Flag indicating if the SaaS resource is hidden. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityLatestLinkedSaaSResult" />. </summary>
+        <summary> Response of get latest linked SaaS resource operation. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityLatestLinkedSaaSResult" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="NewRelicObservabilityLogRules">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityLogRules NewRelicObservabilityLogRules (Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendAadLogsStatus? sendAadLogs = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendSubscriptionLogsStatus? sendSubscriptionLogs = default, Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendActivityLogsStatus? sendActivityLogs = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt; filteringTags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityLogRules NewRelicObservabilityLogRules(valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendAadLogsStatus&gt; sendAadLogs, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendSubscriptionLogsStatus&gt; sendSubscriptionLogs, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendActivityLogsStatus&gt; sendActivityLogs, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt; filteringTags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicObservabilityLogRules(System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendAadLogsStatus},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendSubscriptionLogsStatus},System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendActivityLogsStatus},System.Collections.Generic.IEnumerable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function NewRelicObservabilityLogRules (Optional sendAadLogs As Nullable(Of NewRelicObservabilitySendAadLogsStatus) = Nothing, Optional sendSubscriptionLogs As Nullable(Of NewRelicObservabilitySendSubscriptionLogsStatus) = Nothing, Optional sendActivityLogs As Nullable(Of NewRelicObservabilitySendActivityLogsStatus) = Nothing, Optional filteringTags As IEnumerable(Of NewRelicObservabilityFilteringTag) = Nothing) As NewRelicObservabilityLogRules" />
+      <MemberSignature Language="F#" Value="static member NewRelicObservabilityLogRules : Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendAadLogsStatus&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendSubscriptionLogsStatus&gt; * Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendActivityLogsStatus&gt; * seq&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt; -&gt; Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityLogRules" Usage="Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicObservabilityLogRules (sendAadLogs, sendSubscriptionLogs, sendActivityLogs, filteringTags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NewRelicObservability</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityLogRules</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="sendAadLogs" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendAadLogsStatus&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="sendSubscriptionLogs" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendSubscriptionLogsStatus&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="sendActivityLogs" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendActivityLogsStatus&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="filteringTags" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="sendAadLogs"> Flag specifying if AAD logs should be sent for the Monitor resource. </param>
+        <param name="sendSubscriptionLogs"> Flag specifying if subscription logs should be sent for the Monitor resource. </param>
+        <param name="sendActivityLogs"> Flag specifying if activity logs from Azure resources should be sent for the Monitor resource. </param>
+        <param name="filteringTags">
+            List of filtering tags to be used for capturing logs. This only takes effect if SendActivityLogs flag is enabled. If empty, all resources will be captured.
+            If only Exclude action is specified, the rules will apply to the list of all available resources. If Include actions are specified, the rules will only include resources with the associated tags.
+            </param>
+        <summary> Set of rules for sending logs for the Monitor resource. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityLogRules" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="NewRelicObservabilityMetricRules">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMetricRules NewRelicObservabilityMetricRules (Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendMetricsStatus? sendMetrics = default, System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt; filteringTags = default, string userEmail = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMetricRules NewRelicObservabilityMetricRules(valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendMetricsStatus&gt; sendMetrics, class System.Collections.Generic.IEnumerable`1&lt;class Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt; filteringTags, string userEmail) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicObservabilityMetricRules(System.Nullable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendMetricsStatus},System.Collections.Generic.IEnumerable{Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag},System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function NewRelicObservabilityMetricRules (Optional sendMetrics As Nullable(Of NewRelicObservabilitySendMetricsStatus) = Nothing, Optional filteringTags As IEnumerable(Of NewRelicObservabilityFilteringTag) = Nothing, Optional userEmail As String = Nothing) As NewRelicObservabilityMetricRules" />
+      <MemberSignature Language="F#" Value="static member NewRelicObservabilityMetricRules : Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendMetricsStatus&gt; * seq&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt; * string -&gt; Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMetricRules" Usage="Azure.ResourceManager.NewRelicObservability.Models.ArmNewRelicObservabilityModelFactory.NewRelicObservabilityMetricRules (sendMetrics, filteringTags, userEmail)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.NewRelicObservability</AssemblyName>
+        <AssemblyVersion>1.2.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMetricRules</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="sendMetrics" Type="System.Nullable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySendMetricsStatus&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="filteringTags" Type="System.Collections.Generic.IEnumerable&lt;Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityFilteringTag&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="userEmail" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="sendMetrics"> Flag specifying if metrics should be sent for the Monitor resource. </param>
+        <param name="filteringTags"> List of filtering tags to be used for capturing metrics. </param>
+        <param name="userEmail"> Reusable representation of an email address. </param>
+        <summary> Set of rules for sending metrics for the Monitor resource. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMetricRules" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -694,12 +837,12 @@
         <Parameter Name="saasId" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="saasId"> Id of the Marketplace SaaS Resource. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySaaSResourceDetailsResult" />. </summary>
+        <summary> Marketplace SaaS resource details. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilitySaaSResourceDetailsResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -729,10 +872,10 @@
         <Parameter Name="metricRules" Type="Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityMetricRules" />
       </Parameters>
       <Docs>
-        <param name="id"> The id. </param>
-        <param name="name"> The name. </param>
-        <param name="resourceType"> The resourceType. </param>
-        <param name="systemData"> The systemData. </param>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="provisioningState"> Provisioning State of the resource. </param>
         <param name="logRules"> Set of rules for sending logs for the Monitor resource. </param>
         <param name="metricRules"> Set of rules for sending metrics for the Monitor resource. </param>
@@ -761,7 +904,7 @@
       </Parameters>
       <Docs>
         <param name="ingestionKey"> Ingestion key of the account. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityVmExtensionPayload" />. </summary>
+        <summary> Response of payload to be passed while installing VM agent. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityVmExtensionPayload" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -790,7 +933,7 @@
         <param name="vmId"> Azure VM resource ID. </param>
         <param name="agentVersion"> Version of the NewRelic agent installed on the VM. </param>
         <param name="agentStatus"> Status of the NewRelic agent installed on the VM. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityVmInfo" />. </summary>
+        <summary> Details of VM Resource having NewRelic OneAgent installed. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicObservabilityVmInfo" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -807,6 +950,12 @@
         <AssemblyVersion>1.1.1.0</AssemblyVersion>
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.NewRelicOrganizationResourceData</ReturnType>
       </ReturnValue>
@@ -827,7 +976,7 @@
         <param name="organizationId"> organization id. </param>
         <param name="organizationName"> organization name. </param>
         <param name="billingSource"> Billing source. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicOrganizationResourceData" />. </summary>
+        <summary> Initializes a new instance of NewRelicOrganizationResourceData. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicOrganizationResourceData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -844,6 +993,12 @@
         <AssemblyVersion>1.1.1.0</AssemblyVersion>
         <AssemblyVersion>1.2.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanData</ReturnType>
       </ReturnValue>
@@ -864,7 +1019,7 @@
         <param name="planData"> Plan details. </param>
         <param name="orgCreationSource"> Source of org creation. </param>
         <param name="accountCreationSource"> Source of account creation. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanData" />. </summary>
+        <summary> Initializes a new instance of NewRelicPlanData. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicPlanData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -897,7 +1052,7 @@
         <param name="reasonForMetricsStatus"> Reason for why the resource is sending metrics (or why it is not sending). </param>
         <param name="sendingLogs"> Flag indicating if resource is sending logs to NewRelic. </param>
         <param name="reasonForLogsStatus"> Reason for why the resource is sending logs (or why it is not sending). </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicResourceMonitorResult" />. </summary>
+        <summary> Details of resource being monitored by NewRelic monitor resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicResourceMonitorResult" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -927,8 +1082,8 @@
         <param name="azureResourceId"> Azure resource Id. </param>
         <param name="organizationId"> Organization id. </param>
         <param name="planData"> Plan details. </param>
-        <param name="userEmail"> User Email. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicSwitchBillingContent" />. </summary>
+        <param name="userEmail"> Reusable representation of an email address. </param>
+        <summary> Request of a switch billing Operation. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.NewRelicSwitchBillingContent" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -955,7 +1110,7 @@
       <Docs>
         <param name="organizationId"> The New Relic Organization Id. </param>
         <param name="organizationName"> The New Relic Organization Name. </param>
-        <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.PartnerBillingEntity" />. </summary>
+        <summary> Partner Billing details associated with the resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.NewRelicObservability.Models.PartnerBillingEntity" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
