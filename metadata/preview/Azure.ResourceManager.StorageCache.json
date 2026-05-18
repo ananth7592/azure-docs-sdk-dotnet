@@ -1,7 +1,7 @@
 {
   "Name": "Azure.ResourceManager.StorageCache",
-  "Version": "1.5.0-beta.1",
-  "DevVersion": null,
+  "Version": "1.5.0-alpha.20260518.1",
+  "DevVersion": "1.5.0-alpha.20260518.1",
   "DirectoryPath": "sdk/storagecache/Azure.ResourceManager.StorageCache",
   "ServiceDirectory": "storagecache",
   "ReadMePath": "sdk/storagecache/Azure.ResourceManager.StorageCache/README.md",
@@ -10,19 +10,19 @@
   "SdkType": "mgmt",
   "IsNewSdk": true,
   "ArtifactName": "Azure.ResourceManager.StorageCache",
-  "ReleaseStatus": "2026-03-27",
+  "ReleaseStatus": "Unreleased",
   "IncludedForValidation": false,
   "AdditionalValidationPackages": null,
   "ArtifactDetails": {
-    "safeName": "AzureResourceManagerStorageCache",
-    "name": "Azure.ResourceManager.StorageCache",
     "triggeringPaths": [
       "/sdk/storagecache/ci.mgmt.yml"
-    ]
+    ],
+    "name": "Azure.ResourceManager.StorageCache",
+    "safeName": "AzureResourceManagerStorageCache"
   },
   "CIParameters": {
-    "BuildSnippets": true,
-    "CIMatrixConfigs": []
+    "CIMatrixConfigs": [],
+    "BuildSnippets": true
   },
   "SpecProjectPath": null,
   "Namespaces": [
