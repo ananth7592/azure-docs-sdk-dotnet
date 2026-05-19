@@ -10,6 +10,7 @@
     <AssemblyVersion>1.0.1.0</AssemblyVersion>
     <AssemblyVersion>1.0.2.0</AssemblyVersion>
     <AssemblyVersion>1.0.3.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -30,6 +31,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.AlertPropertiesDetails</ReturnType>
@@ -96,6 +98,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.AllSavingsBenefitDetails</ReturnType>
@@ -136,6 +139,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.AllSavingsList</ReturnType>
@@ -162,6 +166,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.AsyncOperationStatusProperties</ReturnType>
@@ -190,6 +195,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BenefitDetails</ReturnType>
@@ -222,6 +228,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BenefitRecommendationModel</ReturnType>
@@ -241,8 +248,8 @@
         <param name="systemData"> The systemData. </param>
         <param name="properties">
             The properties of the benefit recommendations.
-                        Please note  is the base class. According to the scenario, a derived class of the base class might need to be assigned here, or this property needs to be casted to one of the possible derived classes.
-                        The available derived classes include  and .
+                                    Please note  is the base class. According to the scenario, a derived class of the base class might need to be assigned here, or this property needs to be casted to one of the possible derived classes.
+                                    The available derived classes include  and .
             </param>
         <param name="kind"> Reservation or SavingsPlan. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.CostManagement.Models.BenefitRecommendationModel" />. </summary>
@@ -260,6 +267,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BenefitRecommendationProperties</ReturnType>
@@ -311,6 +319,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BenefitUtilizationSummariesOperationStatus</ReturnType>
@@ -339,6 +348,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BenefitUtilizationSummary</ReturnType>
@@ -371,6 +381,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BudgetComparisonExpression</ReturnType>
@@ -399,6 +410,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.BudgetData</ReturnType>
@@ -476,6 +488,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BudgetFilter</ReturnType>
@@ -516,6 +529,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.BudgetNotification</ReturnType>
@@ -589,6 +603,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -629,6 +644,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.CommonExportProperties</ReturnType>
@@ -661,6 +677,34 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="CostAllocationRuleCheckNameAvailabilityResponse">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityResponse CostAllocationRuleCheckNameAvailabilityResponse (bool? nameAvailable = default, Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityReason? reason = default, string message = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityResponse CostAllocationRuleCheckNameAvailabilityResponse(valuetype System.Nullable`1&lt;bool&gt; nameAvailable, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityReason&gt; reason, string message) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CostManagement.Models.ArmCostManagementModelFactory.CostAllocationRuleCheckNameAvailabilityResponse(System.Nullable{System.Boolean},System.Nullable{Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityReason},System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CostAllocationRuleCheckNameAvailabilityResponse (Optional nameAvailable As Nullable(Of Boolean) = Nothing, Optional reason As Nullable(Of CostAllocationRuleCheckNameAvailabilityReason) = Nothing, Optional message As String = Nothing) As CostAllocationRuleCheckNameAvailabilityResponse" />
+      <MemberSignature Language="F#" Value="static member CostAllocationRuleCheckNameAvailabilityResponse : Nullable&lt;bool&gt; * Nullable&lt;Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityReason&gt; * string -&gt; Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityResponse" Usage="Azure.ResourceManager.CostManagement.Models.ArmCostManagementModelFactory.CostAllocationRuleCheckNameAvailabilityResponse (nameAvailable, reason, message)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityResponse</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="nameAvailable" Type="System.Nullable&lt;System.Boolean&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="reason" Type="System.Nullable&lt;Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityReason&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="message" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="nameAvailable"> Whether this rule name is available. </param>
+        <param name="reason"> The reason this name is not available. </param>
+        <param name="message"> Error message if the name is not available. </param>
+        <summary> The cost allocation rule check name availability response. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CostManagement.Models.CostAllocationRuleCheckNameAvailabilityResponse" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="CostAllocationRuleData">
       <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CostManagement.CostAllocationRuleData CostAllocationRuleData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CostManagement.Models.CostAllocationRuleProperties properties = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CostManagement.CostAllocationRuleData CostAllocationRuleData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CostManagement.Models.CostAllocationRuleProperties properties) cil managed" />
@@ -671,6 +715,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.CostAllocationRuleData</ReturnType>
@@ -703,6 +748,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.CostAllocationRuleDetails</ReturnType>
@@ -729,6 +775,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.CostAllocationRuleProperties</ReturnType>
@@ -761,6 +808,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.CostDetailsOperationResults</ReturnType>
@@ -811,6 +859,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.CostManagementAlertData</ReturnType>
@@ -865,6 +914,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.CostManagementDimension</ReturnType>
@@ -921,6 +971,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -973,6 +1024,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.CostManagementExportData</ReturnType>
@@ -1031,6 +1083,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.CostManagementNameAvailabilityResult</ReturnType>
@@ -1059,6 +1112,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.CostManagementSettingData</ReturnType>
@@ -1094,6 +1148,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.CostManagementViewData</ReturnType>
@@ -1158,6 +1213,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.CurrentSpend</ReturnType>
@@ -1187,6 +1243,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.DownloadURL</ReturnType>
@@ -1215,6 +1272,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ErrorDetailsWithNestedDetails</ReturnType>
@@ -1241,6 +1299,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ExportBlobInfo</ReturnType>
@@ -1267,6 +1326,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ExportProperties</ReturnType>
@@ -1311,6 +1371,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -1367,6 +1428,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ExportRun</ReturnType>
@@ -1423,6 +1485,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ExportRunErrorDetails</ReturnType>
@@ -1449,6 +1512,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ExportSuspensionContext</ReturnType>
@@ -1477,6 +1541,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastAggregation</ReturnType>
@@ -1503,6 +1568,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastColumn</ReturnType>
@@ -1529,6 +1595,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastComparisonExpression</ReturnType>
@@ -1557,6 +1624,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastDataset</ReturnType>
@@ -1587,6 +1655,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastDefinition</ReturnType>
@@ -1621,6 +1690,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastFilter</ReturnType>
@@ -1651,6 +1721,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastResult</ReturnType>
@@ -1695,6 +1766,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastSpend</ReturnType>
@@ -1724,6 +1796,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ForecastTimePeriod</ReturnType>
@@ -1750,6 +1823,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.GenerateDetailedCostReportOperationResultData</ReturnType>
@@ -1786,6 +1860,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.GenerateDetailedCostReportOperationStatusesData</ReturnType>
@@ -1830,6 +1905,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.GenerateDetailedCostReportTimePeriod</ReturnType>
@@ -1856,6 +1932,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.IncludedQuantityUtilizationSummary</ReturnType>
@@ -1898,6 +1975,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.McaPriceSheetProperties</ReturnType>
@@ -1988,6 +2066,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.NotificationProperties</ReturnType>
@@ -2020,6 +2099,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.OperationStatus</ReturnType>
@@ -2048,6 +2128,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.PriceSheetDownloadProperties</ReturnType>
@@ -2076,6 +2157,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryAggregation</ReturnType>
@@ -2102,6 +2184,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryColumn</ReturnType>
@@ -2128,6 +2211,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryComparisonExpression</ReturnType>
@@ -2156,6 +2240,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryDataset</ReturnType>
@@ -2188,6 +2273,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryDefinition</ReturnType>
@@ -2218,6 +2304,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryFilter</ReturnType>
@@ -2248,6 +2335,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryGrouping</ReturnType>
@@ -2274,6 +2362,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryResult</ReturnType>
@@ -2318,6 +2407,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.QueryTimePeriod</ReturnType>
@@ -2344,6 +2434,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.RecommendationUsageDetails</ReturnType>
@@ -2370,6 +2461,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ReportConfigComparisonExpression</ReturnType>
@@ -2398,6 +2490,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ReportConfigDataset</ReturnType>
@@ -2432,6 +2525,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ReportConfigFilter</ReturnType>
@@ -2462,6 +2556,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.SavingsPlanUtilizationSummary</ReturnType>
@@ -2508,6 +2603,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.ScheduledActionData</ReturnType>
@@ -2558,6 +2654,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <Attributes>
         <Attribute>
@@ -2614,6 +2711,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.ScheduleProperties</ReturnType>
@@ -2650,6 +2748,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.SharedScopeBenefitRecommendationProperties</ReturnType>
@@ -2696,6 +2795,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.SingleScopeBenefitRecommendationProperties</ReturnType>
@@ -2746,6 +2846,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.SourceCostAllocationEntity</ReturnType>
@@ -2774,6 +2875,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.TagInheritanceSetting</ReturnType>
@@ -2806,6 +2908,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CostManagement</AssemblyName>
         <AssemblyVersion>1.0.3.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CostManagement.Models.TargetCostAllocationEntity</ReturnType>

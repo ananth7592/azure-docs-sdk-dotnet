@@ -218,6 +218,18 @@
         - Azure.ResourceManager.ArizeAIObservabilityEval
         - Azure.ResourceManager.ArizeAIObservabilityEval.Mocking
         - Azure.ResourceManager.ArizeAIObservabilityEval.Models
+  - name: Artifactsigning
+    href: ~/api/overview/azure/preview/artifactsigning.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Artifactsigning
+        href: ~/api/overview/azure/preview/resourcemanager.artifactsigning-readme.md
+        children:
+        - Azure.ResourceManager.ArtifactSigning
+        - Azure.ResourceManager.ArtifactSigning.Mocking
+        - Azure.ResourceManager.ArtifactSigning.Models
   - name: Astro
     href: ~/api/overview/azure/preview/astro.md
     landingPageType: Service
@@ -250,10 +262,7 @@
       href: ~/api/overview/azure/preview/microsoft.azure.webjobs.extensions.authenticationevents-readme.md
       children:
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.Framework
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Actions
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Data
   - name: Authorization
     href: ~/api/overview/azure/preview/authorization.md
     landingPageType: Service
@@ -518,11 +527,11 @@
       - Azure.AI.Language.Conversations.Authoring
       - Microsoft.Extensions.Azure
     - name: Question Answering
+      href: ~/api/overview/azure/preview/ai.language.questionanswering-readme.md
       children:
       - Azure.AI.Language.QuestionAnswering
       - Azure.AI.Language.QuestionAnswering.Authoring
       - Microsoft.Extensions.Azure
-      landingPageType: Service
     - name: Question Answering Authoring
       href: ~/api/overview/azure/preview/ai.language.questionanswering.authoring-readme.md
       children:
@@ -532,7 +541,6 @@
       href: ~/api/overview/azure/preview/ai.language.questionanswering.inference-readme.md
       children:
       - Azure.AI.Language.QuestionAnswering.Inference
-      - Microsoft.Extensions.Azure
     - name: Language Text
       href: ~/api/overview/azure/preview/ai.language.text-readme.md
       children:
@@ -571,10 +579,10 @@
       - Azure.AI.Projects
       - Azure.AI.Projects.OpenAI
     - name: Text Analytics
+      href: ~/api/overview/azure/preview/ai.textanalytics-readme.md
       children:
       - Azure.AI.TextAnalytics
       - Microsoft.Extensions.Azure
-      landingPageType: Service
     - name: Document Translation
       href: ~/api/overview/azure/preview/ai.translation.document-readme.md
       children:
@@ -1002,6 +1010,18 @@
         - Azure.ResourceManager.CosmosDBForPostgreSql
         - Azure.ResourceManager.CosmosDBForPostgreSql.Mocking
         - Azure.ResourceManager.CosmosDBForPostgreSql.Models
+  - name: Cost Management
+    href: ~/api/overview/azure/preview/cost-management.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Costmanagement
+        href: ~/api/overview/azure/preview/resourcemanager.costmanagement-readme.md
+        children:
+        - Azure.ResourceManager.CostManagement
+        - Azure.ResourceManager.CostManagement.Mocking
+        - Azure.ResourceManager.CostManagement.Models
   - name: Customer Insights
     href: ~/api/overview/azure/preview/customer-insights.md
     landingPageType: Service
@@ -1274,7 +1294,7 @@
         - Azure.ResourceManager.DisconnectedOperations
         - Azure.ResourceManager.DisconnectedOperations.Mocking
         - Azure.ResourceManager.DisconnectedOperations.Models
-  - name: DNS
+  - name: Dns
     href: ~/api/overview/azure/preview/dns.md
     landingPageType: Service
     items:
@@ -1561,6 +1581,18 @@
         - Azure.ResourceManager.Grafana
         - Azure.ResourceManager.Grafana.Mocking
         - Azure.ResourceManager.Grafana.Models
+  - name: Graph Services
+    href: ~/api/overview/azure/preview/graph-services.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Graph Services
+        href: ~/api/overview/azure/preview/resourcemanager.graphservices-readme.md
+        children:
+        - Azure.ResourceManager.GraphServices
+        - Azure.ResourceManager.GraphServices.Mocking
+        - Azure.ResourceManager.GraphServices.Models
   - name: Guest Configuration
     href: ~/api/overview/azure/preview/guest-configuration.md
     landingPageType: Service
@@ -1747,10 +1779,19 @@
     href: ~/api/overview/azure/preview/iot.md
     landingPageType: Service
     items:
+    - name: Digital Twins
+      href: ~/api/overview/azure/preview/digitaltwins.core-readme.md
+      children:
+      - Azure.DigitalTwins.Core
+      - Azure.DigitalTwins.Core.Models
     - name: Models Repository
       href: ~/api/overview/azure/preview/iot.modelsrepository-readme.md
       children:
       - Azure.IoT.ModelsRepository
+    - name: Time Series Insights
+      href: ~/api/overview/azure/preview/iot.timeseriesinsights-readme.md
+      children:
+      - Azure.IoT.TimeSeriesInsights
     - name: Microsoft.Azure.Devices
       children:
       - Microsoft.Azure.Devices
@@ -2249,17 +2290,17 @@
       - Microsoft.Extensions.Azure
       landingPageType: Service
     - name: Monitor Query Logs
+      href: ~/api/overview/azure/preview/monitor.query.logs-readme.md
       children:
       - Azure.Monitor.Query.Logs
       - Azure.Monitor.Query.Logs.Models
       - Microsoft.Extensions.Azure
-      landingPageType: Service
     - name: Monitor Query Metrics
+      href: ~/api/overview/azure/preview/monitor.query.metrics-readme.md
       children:
       - Azure.Monitor.Query.Metrics
       - Azure.Monitor.Query.Metrics.Models
       - Microsoft.Extensions.Azure
-      landingPageType: Service
     - name: Management
       items:
       - name: Provisioning - Monitor
@@ -2302,7 +2343,7 @@
         - Azure.ResourceManager.Monitor.Slis
         - Azure.ResourceManager.Monitor.Slis.Mocking
         - Azure.ResourceManager.Monitor.Slis.Models
-  - name: MySQL
+  - name: Mysql
     href: ~/api/overview/azure/preview/mysql.md
     landingPageType: Service
     items:
@@ -2830,6 +2871,12 @@
         - Azure.ResourceManager.RecoveryServicesDataReplication
         - Azure.ResourceManager.RecoveryServicesDataReplication.Mocking
         - Azure.ResourceManager.RecoveryServicesDataReplication.Models
+      - name: Resource Management - Recovery Services Site Recovery
+        href: ~/api/overview/azure/preview/resourcemanager.recoveryservicessiterecovery-readme.md
+        children:
+        - Azure.ResourceManager.RecoveryServicesSiteRecovery
+        - Azure.ResourceManager.RecoveryServicesSiteRecovery.Mocking
+        - Azure.ResourceManager.RecoveryServicesSiteRecovery.Models
   - name: Redis
     href: ~/api/overview/azure/preview/redis.md
     landingPageType: Service
@@ -3487,12 +3534,12 @@
     landingPageType: Service
     items:
     - name: Tables
+      href: ~/api/overview/azure/preview/data.tables-readme.md
       children:
       - Azure.Data.Tables
       - Azure.Data.Tables.Models
       - Azure.Data.Tables.Sas
       - Microsoft.Extensions.Azure
-      landingPageType: Service
   - name: Terraform
     href: ~/api/overview/azure/preview/terraform.md
     landingPageType: Service
@@ -3576,6 +3623,18 @@
         - Azure.ResourceManager.VirtualEnclaves
         - Azure.ResourceManager.VirtualEnclaves.Mocking
         - Azure.ResourceManager.VirtualEnclaves.Models
+  - name: Voice Services
+    href: ~/api/overview/azure/preview/voice-services.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Voice Services
+        href: ~/api/overview/azure/preview/resourcemanager.voiceservices-readme.md
+        children:
+        - Azure.ResourceManager.VoiceServices
+        - Azure.ResourceManager.VoiceServices.Mocking
+        - Azure.ResourceManager.VoiceServices.Models
   - name: Web PubSub
     href: ~/api/overview/azure/preview/web-pubsub.md
     landingPageType: Service
@@ -3627,6 +3686,18 @@
         - Azure.ResourceManager.WorkloadMonitor
         - Azure.ResourceManager.WorkloadMonitor.Mocking
         - Azure.ResourceManager.WorkloadMonitor.Models
+  - name: Workloadorchestration
+    href: ~/api/overview/azure/preview/workloadorchestration.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Workloadorchestration
+        href: ~/api/overview/azure/preview/resourcemanager.workloadorchestration-readme.md
+        children:
+        - Azure.ResourceManager.WorkloadOrchestration
+        - Azure.ResourceManager.WorkloadOrchestration.Mocking
+        - Azure.ResourceManager.WorkloadOrchestration.Models
   - name: Workloads
     href: ~/api/overview/azure/preview/workloads.md
     landingPageType: Service

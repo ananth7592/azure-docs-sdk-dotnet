@@ -15,7 +15,7 @@
   </Base>
   <Interfaces />
   <Docs>
-    <summary> Extension methods to add <see cref="T:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient" /> to client builder. </summary>
+    <summary> Backward-compat stub — old name was AIAgentsPersistentClientBuilderExtensions. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
@@ -49,7 +49,7 @@
         <typeparam name="TBuilder">To be added.</typeparam>
         <param name="builder"> The builder to register with. </param>
         <param name="endpoint"> Project endpoint in the form of: https://&lt;aiservices-id&gt;.services.ai.azure.com/api/projects/&lt;project-name&gt;. </param>
-        <summary> Registers a <see cref="T:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient" /> instance. </summary>
+        <summary> Registers a PersistentAgentsAdministrationClient. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -86,7 +86,7 @@
         <typeparam name="TConfiguration">To be added.</typeparam>
         <param name="builder"> The builder to register with. </param>
         <param name="configuration"> The configuration values. </param>
-        <summary> Registers a <see cref="T:Azure.AI.Agents.Persistent.PersistentAgentsAdministrationClient" /> instance. </summary>
+        <summary> Registers a PersistentAgentsAdministrationClient from configuration. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
       </Docs>

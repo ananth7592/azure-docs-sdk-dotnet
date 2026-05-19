@@ -171,10 +171,7 @@
       href: ~/api/overview/azure/latest/microsoft.azure.webjobs.extensions.authenticationevents-readme.md
       children:
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.Framework
       - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Actions
-      - Microsoft.Azure.WebJobs.Extensions.AuthenticationEvents.TokenIssuanceStart.Data
   - name: Authorization
     href: ~/api/overview/azure/latest/authorization.md
     landingPageType: Service
@@ -387,11 +384,6 @@
     - name: Question Answering Authoring
       children:
       - Azure.AI.Language.QuestionAnswering.Authoring
-      - Microsoft.Extensions.Azure
-      landingPageType: Service
-    - name: Question Answering
-      children:
-      - Azure.AI.Language.QuestionAnswering.Inference
       - Microsoft.Extensions.Azure
       landingPageType: Service
     - name: Text Authoring
@@ -1080,7 +1072,7 @@
         - Azure.ResourceManager.DisconnectedOperations
         - Azure.ResourceManager.DisconnectedOperations.Mocking
         - Azure.ResourceManager.DisconnectedOperations.Models
-  - name: DNS
+  - name: Dns
     href: ~/api/overview/azure/latest/dns.md
     landingPageType: Service
     items:
@@ -1912,7 +1904,7 @@
         - Azure.ResourceManager.OperationalInsights
         - Azure.ResourceManager.OperationalInsights.Mocking
         - Azure.ResourceManager.OperationalInsights.Models
-  - name: MySQL
+  - name: Mysql
     href: ~/api/overview/azure/latest/mysql.md
     landingPageType: Service
     items:

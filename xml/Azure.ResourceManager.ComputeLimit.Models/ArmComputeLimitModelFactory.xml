@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -27,16 +28,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.ComputeLimitFeatureData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="properties" Type="Azure.ResourceManager.ComputeLimit.Models.ComputeLimitFeatureProperties" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.ComputeLimit.Models.ComputeLimitFeatureProperties" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -59,13 +61,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.Models.ComputeLimitFeatureProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.ComputeLimit.Models.ComputeLimitFeatureState&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.ComputeLimit.Models.ComputeLimitResourceProvisioningState&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.ComputeLimit.Models.ComputeLimitFeatureState&gt;" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.ComputeLimit.Models.ComputeLimitResourceProvisioningState&gt;" />
       </Parameters>
       <Docs>
         <param name="state"> The current state of the feature (for example, Enabled, Disabled). </param>
@@ -85,6 +88,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.ComputeLimitGuestSubscriptionData</ReturnType>
@@ -117,6 +121,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.Models.ComputeLimitLimitName</ReturnType>
@@ -143,6 +148,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.ComputeLimitSharedLimitData</ReturnType>
@@ -175,6 +181,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.Models.ComputeLimitSharedLimitProperties</ReturnType>
@@ -205,16 +212,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.ComputeLimitVmFamilyData</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="properties" Type="Azure.ResourceManager.ComputeLimit.Models.ComputeLimitVmFamilyProperties" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" />
+        <Parameter Name="name" Type="System.String" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.ComputeLimit.Models.ComputeLimitVmFamilyProperties" />
       </Parameters>
       <Docs>
         <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
@@ -237,13 +245,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.ComputeLimit</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.ComputeLimit.Models.ComputeLimitVmFamilyProperties</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="category" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.ComputeLimit.Models.ComputeLimitResourceProvisioningState&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="category" Type="System.String" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.ComputeLimit.Models.ComputeLimitResourceProvisioningState&gt;" />
       </Parameters>
       <Docs>
         <param name="category"> The category of the VM family (for example, GeneralPurpose, ComputeOptimized). </param>

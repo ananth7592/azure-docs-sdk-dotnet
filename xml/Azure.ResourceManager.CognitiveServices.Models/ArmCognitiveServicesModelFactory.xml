@@ -369,17 +369,69 @@
       </Docs>
     </Member>
     <Member MemberName="CognitiveServicesAccountData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData CognitiveServicesAccountData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, string kind = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties properties = default, Azure.ETag? etag = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData CognitiveServicesAccountData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties properties = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ETag? eTag = default, string kind = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData CognitiveServicesAccountData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties properties, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, string kind, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, class Azure.ResourceManager.Models.ManagedServiceIdentity identity) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.Core.AzureLocation,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.ETag},System.String,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku,Azure.ResourceManager.Models.ManagedServiceIdentity)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional location As AzureLocation = Nothing, Optional properties As CognitiveServicesAccountProperties = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional kind As String = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional identity As ManagedServiceIdentity = Nothing) As CognitiveServicesAccountData" />
+      <MemberSignature Language="F#" Value="static member CognitiveServicesAccountData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.Core.AzureLocation * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties * System.Collections.Generic.IDictionary&lt;string, string&gt; * Nullable&lt;Azure.ETag&gt; * string * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku * Azure.ResourceManager.Models.ManagedServiceIdentity -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountData (id, name, resourceType, systemData, location, properties, tags, eTag, kind, sku, identity)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="kind" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="sku" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="10" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="location"> The geo-location where the resource lives. </param>
+        <param name="properties"> Properties of Cognitive Services account. </param>
+        <param name="tags"> Resource tags. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="kind"> The kind (type) of cognitive service account. </param>
+        <param name="sku"> The resource model definition representing SKU. </param>
+        <param name="identity"> Identity for the resource. </param>
+        <summary> Cognitive Services account is an Azure resource representing the provisioned account, it's type, location and SKU. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="CognitiveServicesAccountData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData CognitiveServicesAccountData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, string kind = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties properties = default, Azure.ETag? etag = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData CognitiveServicesAccountData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, string kind, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, class Azure.ResourceManager.Models.ManagedServiceIdentity identity, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,System.String,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku,Azure.ResourceManager.Models.ManagedServiceIdentity,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties,System.Nullable{Azure.ETag})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional kind As String = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional properties As CognitiveServicesAccountProperties = Nothing, Optional etag As Nullable(Of ETag) = Nothing) As CognitiveServicesAccountData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional kind As String = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional properties As CognitiveServicesAccountProperties = Nothing, Optional etag As Nullable(Of ETag) = Nothing) As CognitiveServicesAccountData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member CognitiveServicesAccountData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * string * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku * Azure.ResourceManager.Models.ManagedServiceIdentity * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties * Nullable&lt;Azure.ETag&gt; -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountData (id, name, resourceType, systemData, tags, location, kind, sku, identity, properties, etag)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData CognitiveServicesAccountData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, string kind, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, Azure.ResourceManager.Models.ManagedServiceIdentity identity, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountProperties properties, Azure.ETag? etag);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, kind As String, sku As CognitiveServicesSku, identity As ManagedServiceIdentity, properties As CognitiveServicesAccountProperties, etag As Nullable(Of ETag)) As CognitiveServicesAccountData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountData</ReturnType>
       </ReturnValue>
@@ -457,17 +509,63 @@
       </Docs>
     </Member>
     <Member MemberName="CognitiveServicesAccountDeploymentData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData CognitiveServicesAccountDeploymentData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties properties = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData CognitiveServicesAccountDeploymentData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties properties = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData CognitiveServicesAccountDeploymentData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties properties, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountDeploymentData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountDeploymentData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As CognitiveServicesAccountDeploymentProperties = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As CognitiveServicesAccountDeploymentData" />
+      <MemberSignature Language="F#" Value="static member CognitiveServicesAccountDeploymentData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountDeploymentData (id, name, resourceType, systemData, properties, sku, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="sku" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="properties"> Properties of Cognitive Services account deployment. </param>
+        <param name="sku"> The resource model definition representing SKU. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="tags"> Resource tags. </param>
+        <summary> Cognitive Services account deployment. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="CognitiveServicesAccountDeploymentData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData CognitiveServicesAccountDeploymentData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties properties = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData CognitiveServicesAccountDeploymentData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties properties) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountDeploymentData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountDeploymentData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As CognitiveServicesAccountDeploymentProperties = Nothing) As CognitiveServicesAccountDeploymentData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountDeploymentData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As CognitiveServicesAccountDeploymentProperties = Nothing) As CognitiveServicesAccountDeploymentData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member CognitiveServicesAccountDeploymentData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesAccountDeploymentData (id, name, resourceType, systemData, sku, etag, tags, properties)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData CognitiveServicesAccountDeploymentData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesAccountDeploymentProperties properties);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesAccountDeploymentData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, sku As CognitiveServicesSku, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), properties As CognitiveServicesAccountDeploymentProperties) As CognitiveServicesAccountDeploymentData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesAccountDeploymentData</ReturnType>
       </ReturnValue>
@@ -2019,17 +2117,61 @@
       </Docs>
     </Member>
     <Member MemberName="CognitiveServicesEncryptionScopeData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData CognitiveServicesEncryptionScopeData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties properties = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData CognitiveServicesEncryptionScopeData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData CognitiveServicesEncryptionScopeData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesEncryptionScopeData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesEncryptionScopeData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As CognitiveServicesEncryptionScopeProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As CognitiveServicesEncryptionScopeData" />
+      <MemberSignature Language="F#" Value="static member CognitiveServicesEncryptionScopeData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesEncryptionScopeData (id, name, resourceType, systemData, properties, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="properties"> Properties of Cognitive Services EncryptionScope. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="tags"> Resource tags. </param>
+        <summary> Cognitive Services EncryptionScope. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="CognitiveServicesEncryptionScopeData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData CognitiveServicesEncryptionScopeData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties properties = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData CognitiveServicesEncryptionScopeData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties properties) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesEncryptionScopeData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesEncryptionScopeData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As CognitiveServicesEncryptionScopeProperties = Nothing) As CognitiveServicesEncryptionScopeData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesEncryptionScopeData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As CognitiveServicesEncryptionScopeProperties = Nothing) As CognitiveServicesEncryptionScopeData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member CognitiveServicesEncryptionScopeData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesEncryptionScopeData (id, name, resourceType, systemData, etag, tags, properties)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData CognitiveServicesEncryptionScopeData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesEncryptionScopeProperties properties);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesEncryptionScopeData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), properties As CognitiveServicesEncryptionScopeProperties) As CognitiveServicesEncryptionScopeData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesEncryptionScopeData</ReturnType>
       </ReturnValue>
@@ -2680,17 +2822,67 @@
       </Docs>
     </Member>
     <Member MemberName="CognitiveServicesPrivateEndpointConnectionData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData CognitiveServicesPrivateEndpointConnectionData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.Core.AzureLocation? location = default, Azure.Core.ResourceIdentifier privateEndpointId = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState connectionState = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState? provisioningState = default, System.Collections.Generic.IEnumerable&lt;string&gt; groupIds = default, Azure.ETag? etag = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData CognitiveServicesPrivateEndpointConnectionData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState connectionState = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState? provisioningState = default, System.Collections.Generic.IEnumerable&lt;string&gt; groupIds = default, Azure.Core.ResourceIdentifier privateEndpointId = default, Azure.ETag? eTag = default, Azure.Core.AzureLocation? location = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData CognitiveServicesPrivateEndpointConnectionData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState connectionState, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState&gt; provisioningState, class System.Collections.Generic.IEnumerable`1&lt;string&gt; groupIds, class Azure.Core.ResourceIdentifier privateEndpointId, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, valuetype System.Nullable`1&lt;valuetype Azure.Core.AzureLocation&gt; location) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesPrivateEndpointConnectionData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState,System.Nullable{Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState},System.Collections.Generic.IEnumerable{System.String},Azure.Core.ResourceIdentifier,System.Nullable{Azure.ETag},System.Nullable{Azure.Core.AzureLocation})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesPrivateEndpointConnectionData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional connectionState As CognitiveServicesPrivateLinkServiceConnectionState = Nothing, Optional provisioningState As Nullable(Of CognitiveServicesPrivateEndpointConnectionProvisioningState) = Nothing, Optional groupIds As IEnumerable(Of String) = Nothing, Optional privateEndpointId As ResourceIdentifier = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional location As Nullable(Of AzureLocation) = Nothing) As CognitiveServicesPrivateEndpointConnectionData" />
+      <MemberSignature Language="F#" Value="static member CognitiveServicesPrivateEndpointConnectionData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState * Nullable&lt;Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState&gt; * seq&lt;string&gt; * Azure.Core.ResourceIdentifier * Nullable&lt;Azure.ETag&gt; * Nullable&lt;Azure.Core.AzureLocation&gt; -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesPrivateEndpointConnectionData (id, name, resourceType, systemData, connectionState, provisioningState, groupIds, privateEndpointId, eTag, location)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="connectionState" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="provisioningState" Type="System.Nullable&lt;Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="groupIds" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="privateEndpointId" Type="Azure.Core.ResourceIdentifier" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="connectionState"> A collection of information about the state of the connection between service consumer and provider. </param>
+        <param name="provisioningState"> The provisioning state of the private endpoint connection resource. </param>
+        <param name="groupIds"> The private link resource group ids. </param>
+        <param name="privateEndpointId"> The resource identifier of the private endpoint. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="location"> The location of the private endpoint connection. </param>
+        <summary>To be added.</summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="CognitiveServicesPrivateEndpointConnectionData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData CognitiveServicesPrivateEndpointConnectionData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.Core.AzureLocation? location = default, Azure.Core.ResourceIdentifier privateEndpointId = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState connectionState = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState? provisioningState = default, System.Collections.Generic.IEnumerable&lt;string&gt; groupIds = default, Azure.ETag? etag = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData CognitiveServicesPrivateEndpointConnectionData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.Core.AzureLocation&gt; location, class Azure.Core.ResourceIdentifier privateEndpointId, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState connectionState, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState&gt; provisioningState, class System.Collections.Generic.IEnumerable`1&lt;string&gt; groupIds, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesPrivateEndpointConnectionData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.Core.AzureLocation},Azure.Core.ResourceIdentifier,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState,System.Nullable{Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState},System.Collections.Generic.IEnumerable{System.String},System.Nullable{Azure.ETag})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesPrivateEndpointConnectionData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional location As Nullable(Of AzureLocation) = Nothing, Optional privateEndpointId As ResourceIdentifier = Nothing, Optional connectionState As CognitiveServicesPrivateLinkServiceConnectionState = Nothing, Optional provisioningState As Nullable(Of CognitiveServicesPrivateEndpointConnectionProvisioningState) = Nothing, Optional groupIds As IEnumerable(Of String) = Nothing, Optional etag As Nullable(Of ETag) = Nothing) As CognitiveServicesPrivateEndpointConnectionData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesPrivateEndpointConnectionData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional location As Nullable(Of AzureLocation) = Nothing, Optional privateEndpointId As ResourceIdentifier = Nothing, Optional connectionState As CognitiveServicesPrivateLinkServiceConnectionState = Nothing, Optional provisioningState As Nullable(Of CognitiveServicesPrivateEndpointConnectionProvisioningState) = Nothing, Optional groupIds As IEnumerable(Of String) = Nothing, Optional etag As Nullable(Of ETag) = Nothing) As CognitiveServicesPrivateEndpointConnectionData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member CognitiveServicesPrivateEndpointConnectionData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.Core.AzureLocation&gt; * Azure.Core.ResourceIdentifier * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState * Nullable&lt;Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState&gt; * seq&lt;string&gt; * Nullable&lt;Azure.ETag&gt; -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesPrivateEndpointConnectionData (id, name, resourceType, systemData, location, privateEndpointId, connectionState, provisioningState, groupIds, etag)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData CognitiveServicesPrivateEndpointConnectionData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.Core.AzureLocation? location, Azure.Core.ResourceIdentifier privateEndpointId, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateLinkServiceConnectionState connectionState, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesPrivateEndpointConnectionProvisioningState? provisioningState, System.Collections.Generic.IEnumerable&lt;string&gt; groupIds, Azure.ETag? etag);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesPrivateEndpointConnectionData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, location As Nullable(Of AzureLocation), privateEndpointId As ResourceIdentifier, connectionState As CognitiveServicesPrivateLinkServiceConnectionState, provisioningState As Nullable(Of CognitiveServicesPrivateEndpointConnectionProvisioningState), groupIds As IEnumerable(Of String), etag As Nullable(Of ETag)) As CognitiveServicesPrivateEndpointConnectionData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesPrivateEndpointConnectionData</ReturnType>
       </ReturnValue>
@@ -2821,17 +3013,65 @@
       </Docs>
     </Member>
     <Member MemberName="CognitiveServicesProjectData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData CognitiveServicesProjectData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties properties = default, Azure.ETag? etag = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData CognitiveServicesProjectData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties properties = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ETag? eTag = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData CognitiveServicesProjectData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties properties, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class Azure.ResourceManager.Models.ManagedServiceIdentity identity) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesProjectData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.Core.AzureLocation,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.ETag},Azure.ResourceManager.Models.ManagedServiceIdentity)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesProjectData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional location As AzureLocation = Nothing, Optional properties As CognitiveServicesProjectProperties = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional identity As ManagedServiceIdentity = Nothing) As CognitiveServicesProjectData" />
+      <MemberSignature Language="F#" Value="static member CognitiveServicesProjectData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.Core.AzureLocation * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties * System.Collections.Generic.IDictionary&lt;string, string&gt; * Nullable&lt;Azure.ETag&gt; * Azure.ResourceManager.Models.ManagedServiceIdentity -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesProjectData (id, name, resourceType, systemData, location, properties, tags, eTag, identity)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="location" Type="Azure.Core.AzureLocation" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="location"> The geo-location where the resource lives. </param>
+        <param name="properties"> Properties of Cognitive Services project. </param>
+        <param name="tags"> Resource tags. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="identity"> Identity for the resource. </param>
+        <summary> Cognitive Services project is an Azure resource representing the provisioned account's project, it's type, location and SKU. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="CognitiveServicesProjectData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData CognitiveServicesProjectData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation location = default, Azure.ResourceManager.Models.ManagedServiceIdentity identity = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties properties = default, Azure.ETag? etag = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData CognitiveServicesProjectData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype Azure.Core.AzureLocation location, class Azure.ResourceManager.Models.ManagedServiceIdentity identity, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesProjectData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Collections.Generic.IDictionary{System.String,System.String},Azure.Core.AzureLocation,Azure.ResourceManager.Models.ManagedServiceIdentity,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties,System.Nullable{Azure.ETag})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesProjectData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional properties As CognitiveServicesProjectProperties = Nothing, Optional etag As Nullable(Of ETag) = Nothing) As CognitiveServicesProjectData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesProjectData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As AzureLocation = Nothing, Optional identity As ManagedServiceIdentity = Nothing, Optional properties As CognitiveServicesProjectProperties = Nothing, Optional etag As Nullable(Of ETag) = Nothing) As CognitiveServicesProjectData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member CognitiveServicesProjectData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.Core.AzureLocation * Azure.ResourceManager.Models.ManagedServiceIdentity * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties * Nullable&lt;Azure.ETag&gt; -&gt; Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CognitiveServicesProjectData (id, name, resourceType, systemData, tags, location, identity, properties, etag)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData CognitiveServicesProjectData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation location, Azure.ResourceManager.Models.ManagedServiceIdentity identity, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesProjectProperties properties, Azure.ETag? etag);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CognitiveServicesProjectData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, tags As IDictionary(Of String, String), location As AzureLocation, identity As ManagedServiceIdentity, properties As CognitiveServicesProjectProperties, etag As Nullable(Of ETag)) As CognitiveServicesProjectData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.CognitiveServicesProjectData</ReturnType>
       </ReturnValue>
@@ -3328,17 +3568,25 @@
       </Docs>
     </Member>
     <Member MemberName="CommitmentPlanAccountAssociationData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData CommitmentPlanAccountAssociationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, string accountId = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData CommitmentPlanAccountAssociationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, string accountId = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData CommitmentPlanAccountAssociationData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, string accountId) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanAccountAssociationData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanAccountAssociationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional accountId As String = Nothing) As CommitmentPlanAccountAssociationData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanAccountAssociationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional accountId As String = Nothing) As CommitmentPlanAccountAssociationData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member CommitmentPlanAccountAssociationData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * string -&gt; Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanAccountAssociationData (id, name, resourceType, systemData, etag, tags, accountId)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData CommitmentPlanAccountAssociationData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, string accountId);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanAccountAssociationData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), accountId As String) As CommitmentPlanAccountAssociationData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData</ReturnType>
       </ReturnValue>
@@ -3360,6 +3608,42 @@
         <param name="tags"> Resource tags. </param>
         <param name="accountId"> The Azure resource id of the account. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData" />. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="CommitmentPlanAccountAssociationData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData CommitmentPlanAccountAssociationData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string accountId = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData CommitmentPlanAccountAssociationData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string accountId, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanAccountAssociationData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.String,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanAccountAssociationData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional accountId As String = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As CommitmentPlanAccountAssociationData" />
+      <MemberSignature Language="F#" Value="static member CommitmentPlanAccountAssociationData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanAccountAssociationData (id, name, resourceType, systemData, accountId, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="accountId" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="accountId"> The Azure resource id of the account. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="tags"> Resource tags. </param>
+        <summary>To be added.</summary>
         <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CommitmentPlanAccountAssociationData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -3392,17 +3676,67 @@
       </Docs>
     </Member>
     <Member MemberName="CommitmentPlanData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanData CommitmentPlanData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, string kind = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation? location = default, Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties properties = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanData CommitmentPlanData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties properties = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation? location = default, Azure.ETag? eTag = default, string kind = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CommitmentPlanData CommitmentPlanData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties properties, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype System.Nullable`1&lt;valuetype Azure.Core.AzureLocation&gt; location, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, string kind, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.Core.AzureLocation},System.Nullable{Azure.ETag},System.String,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As CommitmentPlanProperties = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As Nullable(Of AzureLocation) = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional kind As String = Nothing, Optional sku As CognitiveServicesSku = Nothing) As CommitmentPlanData" />
+      <MemberSignature Language="F#" Value="static member CommitmentPlanData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties * System.Collections.Generic.IDictionary&lt;string, string&gt; * Nullable&lt;Azure.Core.AzureLocation&gt; * Nullable&lt;Azure.ETag&gt; * string * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku -&gt; Azure.ResourceManager.CognitiveServices.CommitmentPlanData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanData (id, name, resourceType, systemData, properties, tags, location, eTag, kind, sku)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.CommitmentPlanData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="location" Type="System.Nullable&lt;Azure.Core.AzureLocation&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="kind" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="sku" Type="Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="properties"> Properties of Cognitive Services account commitment plan. </param>
+        <param name="tags"> Resource tags. </param>
+        <param name="location"> The geo-location where the resource lives. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="kind"> The kind (type) of cognitive service account. </param>
+        <param name="sku"> The resource model definition representing SKU. </param>
+        <summary> Cognitive Services account commitment plan. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.CommitmentPlanData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="CommitmentPlanData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanData CommitmentPlanData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, string kind = default, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.Core.AzureLocation? location = default, Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties properties = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.CommitmentPlanData CommitmentPlanData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, string kind, class Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype System.Nullable`1&lt;valuetype Azure.Core.AzureLocation&gt; location, class Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties properties) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.String,Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku,System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.Core.AzureLocation},Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional kind As String = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As Nullable(Of AzureLocation) = Nothing, Optional properties As CommitmentPlanProperties = Nothing) As CommitmentPlanData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional kind As String = Nothing, Optional sku As CognitiveServicesSku = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional location As Nullable(Of AzureLocation) = Nothing, Optional properties As CommitmentPlanProperties = Nothing) As CommitmentPlanData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member CommitmentPlanData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * string * Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku * System.Collections.Generic.IDictionary&lt;string, string&gt; * Nullable&lt;Azure.Core.AzureLocation&gt; * Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties -&gt; Azure.ResourceManager.CognitiveServices.CommitmentPlanData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.CommitmentPlanData (id, name, resourceType, systemData, etag, kind, sku, tags, location, properties)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.CommitmentPlanData CommitmentPlanData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, string kind, Azure.ResourceManager.CognitiveServices.Models.CognitiveServicesSku sku, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.Core.AzureLocation? location, Azure.ResourceManager.CognitiveServices.Models.CommitmentPlanProperties properties);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CommitmentPlanData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), kind As String, sku As CognitiveServicesSku, tags As IDictionary(Of String, String), location As Nullable(Of AzureLocation), properties As CommitmentPlanProperties) As CommitmentPlanData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.CommitmentPlanData</ReturnType>
       </ReturnValue>
@@ -3591,17 +3925,25 @@
       </Docs>
     </Member>
     <Member MemberName="DefenderForAISettingData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.DefenderForAISettingData DefenderForAISettingData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState? state = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.DefenderForAISettingData DefenderForAISettingData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState? state = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.DefenderForAISettingData DefenderForAISettingData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState&gt; state) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.DefenderForAISettingData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},System.Nullable{Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DefenderForAISettingData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional state As Nullable(Of DefenderForAISettingState) = Nothing) As DefenderForAISettingData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function DefenderForAISettingData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional state As Nullable(Of DefenderForAISettingState) = Nothing) As DefenderForAISettingData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member DefenderForAISettingData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Nullable&lt;Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState&gt; -&gt; Azure.ResourceManager.CognitiveServices.DefenderForAISettingData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.DefenderForAISettingData (id, name, resourceType, systemData, etag, tags, state)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.DefenderForAISettingData DefenderForAISettingData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState? state);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function DefenderForAISettingData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), state As Nullable(Of DefenderForAISettingState)) As DefenderForAISettingData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.DefenderForAISettingData</ReturnType>
       </ReturnValue>
@@ -3623,6 +3965,42 @@
         <param name="tags"> Resource tags. </param>
         <param name="state"> Defender for AI state on the AI resource. </param>
         <summary> Initializes a new instance of <see cref="T:Azure.ResourceManager.CognitiveServices.DefenderForAISettingData" />. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.DefenderForAISettingData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="DefenderForAISettingData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.DefenderForAISettingData DefenderForAISettingData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState? state = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.DefenderForAISettingData DefenderForAISettingData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState&gt; state, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.DefenderForAISettingData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState},System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function DefenderForAISettingData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional state As Nullable(Of DefenderForAISettingState) = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As DefenderForAISettingData" />
+      <MemberSignature Language="F#" Value="static member DefenderForAISettingData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState&gt; * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.DefenderForAISettingData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.DefenderForAISettingData (id, name, resourceType, systemData, state, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.DefenderForAISettingData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.CognitiveServices.Models.DefenderForAISettingState&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="state"> Defender for AI state on the AI resource. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="tags"> Resource tags. </param>
+        <summary>To be added.</summary>
         <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.DefenderForAISettingData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -4078,17 +4456,25 @@
       </Docs>
     </Member>
     <Member MemberName="RaiBlocklistData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistData RaiBlocklistData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, string raiBlocklistDescription = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistData RaiBlocklistData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, string raiBlocklistDescription = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiBlocklistData RaiBlocklistData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, string raiBlocklistDescription) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional raiBlocklistDescription As String = Nothing) As RaiBlocklistData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional raiBlocklistDescription As String = Nothing) As RaiBlocklistData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member RaiBlocklistData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * string -&gt; Azure.ResourceManager.CognitiveServices.RaiBlocklistData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistData (id, name, resourceType, systemData, etag, tags, raiBlocklistDescription)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistData RaiBlocklistData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, string raiBlocklistDescription);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), raiBlocklistDescription As String) As RaiBlocklistData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.RaiBlocklistData</ReturnType>
       </ReturnValue>
@@ -4114,18 +4500,98 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="RaiBlocklistData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistData RaiBlocklistData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, string raiBlocklistDescription = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiBlocklistData RaiBlocklistData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, string raiBlocklistDescription, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.String,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional raiBlocklistDescription As String = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiBlocklistData" />
+      <MemberSignature Language="F#" Value="static member RaiBlocklistData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * string * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiBlocklistData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistData (id, name, resourceType, systemData, raiBlocklistDescription, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.RaiBlocklistData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="raiBlocklistDescription" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="raiBlocklistDescription"> Description of the block list. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="tags"> Resource tags. </param>
+        <summary>To be added.</summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.RaiBlocklistData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="RaiBlocklistItemData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData RaiBlocklistItemData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties properties = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData RaiBlocklistItemData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData RaiBlocklistItemData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistItemData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistItemData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiBlocklistItemProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiBlocklistItemData" />
+      <MemberSignature Language="F#" Value="static member RaiBlocklistItemData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistItemData (id, name, resourceType, systemData, properties, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="properties"> Properties of Cognitive Services RaiBlocklist Item. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="tags"> Resource tags. </param>
+        <summary> Cognitive Services RaiBlocklist Item. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="RaiBlocklistItemData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData RaiBlocklistItemData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties properties = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData RaiBlocklistItemData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties properties) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistItemData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistItemData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As RaiBlocklistItemProperties = Nothing) As RaiBlocklistItemData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistItemData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As RaiBlocklistItemProperties = Nothing) As RaiBlocklistItemData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member RaiBlocklistItemData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties -&gt; Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiBlocklistItemData (id, name, resourceType, systemData, etag, tags, properties)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData RaiBlocklistItemData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.ResourceManager.CognitiveServices.Models.RaiBlocklistItemProperties properties);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiBlocklistItemData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), properties As RaiBlocklistItemProperties) As RaiBlocklistItemData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.RaiBlocklistItemData</ReturnType>
       </ReturnValue>
@@ -4185,11 +4651,11 @@
       </Docs>
     </Member>
     <Member MemberName="RaiExternalSafetyProviderSchemaData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiExternalSafetyProviderSchemaData RaiExternalSafetyProviderSchemaData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties properties = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiExternalSafetyProviderSchemaData RaiExternalSafetyProviderSchemaData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiExternalSafetyProviderSchemaData RaiExternalSafetyProviderSchemaData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiExternalSafetyProviderSchemaData RaiExternalSafetyProviderSchemaData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiExternalSafetyProviderSchemaData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiExternalSafetyProviderSchemaData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiExternalSafetyProviderSchemaProperties = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiExternalSafetyProviderSchemaData" />
-      <MemberSignature Language="F#" Value="static member RaiExternalSafetyProviderSchemaData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiExternalSafetyProviderSchemaData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiExternalSafetyProviderSchemaData (id, name, resourceType, systemData, properties, etag, tags)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiExternalSafetyProviderSchemaData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiExternalSafetyProviderSchemaProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiExternalSafetyProviderSchemaData" />
+      <MemberSignature Language="F#" Value="static member RaiExternalSafetyProviderSchemaData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiExternalSafetyProviderSchemaData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiExternalSafetyProviderSchemaData (id, name, resourceType, systemData, properties, eTag, tags)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
@@ -4204,7 +4670,7 @@
         <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.RaiExternalSafetyProviderSchemaProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="etag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
@@ -4213,9 +4679,9 @@
         <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
         <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="properties"> Properties of Cognitive Services Rai External Safety provider. </param>
-        <param name="etag"> Resource Etag. </param>
+        <param name="eTag"> Resource Etag. </param>
         <param name="tags"> Resource tags. </param>
-        <summary>To be added.</summary>
+        <summary> Cognitive Services Rai External Safety provider Schema. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.RaiExternalSafetyProviderSchemaData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -4261,17 +4727,61 @@
       </Docs>
     </Member>
     <Member MemberName="RaiPolicyData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiPolicyData RaiPolicyData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties properties = default);" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiPolicyData RaiPolicyData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiPolicyData RaiPolicyData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiPolicyData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiPolicyData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiPolicyProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiPolicyData" />
+      <MemberSignature Language="F#" Value="static member RaiPolicyData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiPolicyData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiPolicyData (id, name, resourceType, systemData, properties, eTag, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
+        <AssemblyVersion>1.6.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.ResourceManager.CognitiveServices.RaiPolicyData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="id" Type="Azure.Core.ResourceIdentifier" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="id"> Fully qualified resource ID for the resource. Ex - /subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}/providers/{resourceProviderNamespace}/{resourceType}/{resourceName}. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
+        <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
+        <param name="properties"> Properties of Cognitive Services RaiPolicy. </param>
+        <param name="eTag"> Resource Etag. </param>
+        <param name="tags"> Resource tags. </param>
+        <summary> Cognitive Services RaiPolicy. </summary>
+        <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.RaiPolicyData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="RaiPolicyData">
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiPolicyData RaiPolicyData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties properties = default);" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiPolicyData RaiPolicyData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties properties) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiPolicyData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String},Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiPolicyData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As RaiPolicyProperties = Nothing) As RaiPolicyData" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiPolicyData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing, Optional properties As RaiPolicyProperties = Nothing) As RaiPolicyData" FrameworkAlternate="azure-dotnet" />
       <MemberSignature Language="F#" Value="static member RaiPolicyData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties -&gt; Azure.ResourceManager.CognitiveServices.RaiPolicyData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiPolicyData (id, name, resourceType, systemData, etag, tags, properties)" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiPolicyData RaiPolicyData (Azure.Core.ResourceIdentifier id, string name, Azure.Core.ResourceType resourceType, Azure.ResourceManager.Models.SystemData systemData, Azure.ETag? etag, System.Collections.Generic.IDictionary&lt;string,string&gt; tags, Azure.ResourceManager.CognitiveServices.Models.RaiPolicyProperties properties);" FrameworkAlternate="azure-dotnet-preview" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiPolicyData (id As ResourceIdentifier, name As String, resourceType As ResourceType, systemData As SystemData, etag As Nullable(Of ETag), tags As IDictionary(Of String, String), properties As RaiPolicyProperties) As RaiPolicyData" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
         <AssemblyVersion>1.5.2.0</AssemblyVersion>
         <AssemblyVersion>1.6.0.0</AssemblyVersion>
       </AssemblyInfo>
+      <Attributes>
+        <Attribute FrameworkAlternate="azure-dotnet-preview">
+          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
+          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
+        </Attribute>
+      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.CognitiveServices.RaiPolicyData</ReturnType>
       </ReturnValue>
@@ -4373,11 +4883,11 @@
       </Docs>
     </Member>
     <Member MemberName="RaiToolLabelData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiToolLabelData RaiToolLabelData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties properties = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiToolLabelData RaiToolLabelData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiToolLabelData RaiToolLabelData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiToolLabelData RaiToolLabelData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiToolLabelData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiToolLabelData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiToolLabelProperties = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiToolLabelData" />
-      <MemberSignature Language="F#" Value="static member RaiToolLabelData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiToolLabelData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiToolLabelData (id, name, resourceType, systemData, properties, etag, tags)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiToolLabelData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiToolLabelProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiToolLabelData" />
+      <MemberSignature Language="F#" Value="static member RaiToolLabelData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiToolLabelData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiToolLabelData (id, name, resourceType, systemData, properties, eTag, tags)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
@@ -4392,7 +4902,7 @@
         <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.RaiToolLabelProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="etag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
@@ -4401,9 +4911,9 @@
         <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
         <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="properties"> Properties of the RAI Tool Label. </param>
-        <param name="etag"> Resource Etag. </param>
+        <param name="eTag"> Resource Etag. </param>
         <param name="tags"> Resource tags. </param>
-        <summary>To be added.</summary>
+        <summary> Cognitive Services RAI Tool Label resource. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.RaiToolLabelData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
@@ -4463,11 +4973,11 @@
       </Docs>
     </Member>
     <Member MemberName="RaiTopicData">
-      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiTopicData RaiTopicData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties properties = default, Azure.ETag? etag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiTopicData RaiTopicData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; etag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="C#" Value="public static Azure.ResourceManager.CognitiveServices.RaiTopicData RaiTopicData (Azure.Core.ResourceIdentifier id = default, string name = default, Azure.Core.ResourceType resourceType = default, Azure.ResourceManager.Models.SystemData systemData = default, Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties properties = default, Azure.ETag? eTag = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.ResourceManager.CognitiveServices.RaiTopicData RaiTopicData(class Azure.Core.ResourceIdentifier id, string name, valuetype Azure.Core.ResourceType resourceType, class Azure.ResourceManager.Models.SystemData systemData, class Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties properties, valuetype System.Nullable`1&lt;valuetype Azure.ETag&gt; eTag, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiTopicData(Azure.Core.ResourceIdentifier,System.String,Azure.Core.ResourceType,Azure.ResourceManager.Models.SystemData,Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties,System.Nullable{Azure.ETag},System.Collections.Generic.IDictionary{System.String,System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiTopicData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiTopicProperties = Nothing, Optional etag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiTopicData" />
-      <MemberSignature Language="F#" Value="static member RaiTopicData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiTopicData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiTopicData (id, name, resourceType, systemData, properties, etag, tags)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function RaiTopicData (Optional id As ResourceIdentifier = Nothing, Optional name As String = Nothing, Optional resourceType As ResourceType = Nothing, Optional systemData As SystemData = Nothing, Optional properties As RaiTopicProperties = Nothing, Optional eTag As Nullable(Of ETag) = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As RaiTopicData" />
+      <MemberSignature Language="F#" Value="static member RaiTopicData : Azure.Core.ResourceIdentifier * string * Azure.Core.ResourceType * Azure.ResourceManager.Models.SystemData * Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties * Nullable&lt;Azure.ETag&gt; * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.ResourceManager.CognitiveServices.RaiTopicData" Usage="Azure.ResourceManager.CognitiveServices.Models.ArmCognitiveServicesModelFactory.RaiTopicData (id, name, resourceType, systemData, properties, eTag, tags)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.CognitiveServices</AssemblyName>
@@ -4482,7 +4992,7 @@
         <Parameter Name="resourceType" Type="Azure.Core.ResourceType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="systemData" Type="Azure.ResourceManager.Models.SystemData" Index="3" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="properties" Type="Azure.ResourceManager.CognitiveServices.Models.RaiTopicProperties" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="etag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="eTag" Type="System.Nullable&lt;Azure.ETag&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
         <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
@@ -4491,9 +5001,9 @@
         <param name="resourceType"> The type of the resource. E.g. "Microsoft.Compute/virtualMachines" or "Microsoft.Storage/storageAccounts". </param>
         <param name="systemData"> Azure Resource Manager metadata containing createdBy and modifiedBy information. </param>
         <param name="properties"> Properties of Cognitive Services Rai Topic. </param>
-        <param name="etag"> Resource Etag. </param>
+        <param name="eTag"> Resource Etag. </param>
         <param name="tags"> Resource tags. </param>
-        <summary>To be added.</summary>
+        <summary> Cognitive Services Rai Topic. </summary>
         <returns> A new <see cref="T:Azure.ResourceManager.CognitiveServices.RaiTopicData" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>

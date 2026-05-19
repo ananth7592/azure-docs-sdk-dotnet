@@ -133,6 +133,30 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="op_Explicit">
+      <MemberSignature Language="C#" Value="public static explicit operator Azure.AI.Projects.Memory.MemoryItem (System.ClientModel.ClientResult result);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig specialname class Azure.AI.Projects.Memory.MemoryItem op_Explicit(class System.ClientModel.ClientResult result) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.Memory.MemoryItem.op_Explicit(System.ClientModel.ClientResult)~Azure.AI.Projects.Memory.MemoryItem" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Narrowing Operator CType (result As ClientResult) As MemoryItem" />
+      <MemberSignature Language="F#" Value="static member op_Explicit : System.ClientModel.ClientResult -&gt; Azure.AI.Projects.Memory.MemoryItem" Usage="Azure.AI.Projects.Memory.MemoryItem.op_Explicit result" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.Memory.MemoryItem</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="result" Type="System.ClientModel.ClientResult" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="result"> The <see cref="T:System.ClientModel.ClientResult" /> to deserialize the <see cref="T:Azure.AI.Projects.Memory.MemoryItem" /> from. </param>
+        <summary>To be added.</summary>
+        <returns>To be added.</returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="PersistableModelCreateCore">
       <MemberSignature Language="C#" Value="protected virtual Azure.AI.Projects.Memory.MemoryItem PersistableModelCreateCore (BinaryData data, System.ClientModel.Primitives.ModelReaderWriterOptions options);" />
       <MemberSignature Language="ILAsm" Value=".method familyhidebysig newslot virtual instance class Azure.AI.Projects.Memory.MemoryItem PersistableModelCreateCore(class System.BinaryData data, class System.ClientModel.Primitives.ModelReaderWriterOptions options) cil managed" />

@@ -7,6 +7,7 @@
   <AssemblyInfo>
     <AssemblyName>Azure.ResourceManager.WeightsAndBiases</AssemblyName>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
   </AssemblyInfo>
   <Base>
     <BaseTypeName>System.Object</BaseTypeName>
@@ -27,6 +28,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WeightsAndBiases</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WeightsAndBiases.WeightsAndBiasesInstanceData</ReturnType>
@@ -65,13 +67,14 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WeightsAndBiases</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesInstancePatch</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" Index="1" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" />
+        <Parameter Name="identity" Type="Azure.ResourceManager.Models.ManagedServiceIdentity" />
       </Parameters>
       <Docs>
         <param name="tags"> Resource tags. </param>
@@ -91,6 +94,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WeightsAndBiases</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesInstanceProperties</ReturnType>
@@ -123,6 +127,7 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WeightsAndBiases</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesMarketplaceDetails</ReturnType>
@@ -151,16 +156,17 @@
       <AssemblyInfo>
         <AssemblyName>Azure.ResourceManager.WeightsAndBiases</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <AssemblyVersion>1.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
         <ReturnType>Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesSingleSignOnPropertiesV2</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="type" Type="Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesSingleSignOnType" Index="0" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesSingleSignOnState&gt;" Index="1" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="enterpriseAppId" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="uri" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet" />
-        <Parameter Name="aadDomains" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet" />
+        <Parameter Name="type" Type="Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesSingleSignOnType" />
+        <Parameter Name="state" Type="System.Nullable&lt;Azure.ResourceManager.WeightsAndBiases.Models.WeightsAndBiasesSingleSignOnState&gt;" />
+        <Parameter Name="enterpriseAppId" Type="System.String" />
+        <Parameter Name="uri" Type="System.String" />
+        <Parameter Name="aadDomains" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" />
       </Parameters>
       <Docs>
         <param name="type"> Type of Single Sign-On mechanism being used. </param>

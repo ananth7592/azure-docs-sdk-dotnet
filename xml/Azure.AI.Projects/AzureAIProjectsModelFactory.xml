@@ -74,62 +74,6 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="AgentDataGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.AgentDataGenerationJobSource AgentDataGenerationJobSource (string description = default, string agentName = default, string agentVersion = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.AgentDataGenerationJobSource AgentDataGenerationJobSource(string description, string agentName, string agentVersion) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.AgentDataGenerationJobSource(System.String,System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function AgentDataGenerationJobSource (Optional description As String = Nothing, Optional agentName As String = Nothing, Optional agentVersion As String = Nothing) As AgentDataGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member AgentDataGenerationJobSource : string * string * string -&gt; Azure.AI.Projects.AgentDataGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.AgentDataGenerationJobSource (description, agentName, agentVersion)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.AgentDataGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentVersion" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="agentName"> The agent name to fetch instructions from. </param>
-        <param name="agentVersion"> The agent version. If not specified, the latest version is used. </param>
-        <summary> Agent source for data generation jobs — references an agent to fetch instructions and metadata from. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.AgentDataGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="AgentEvaluatorGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.AgentEvaluatorGenerationJobSource AgentEvaluatorGenerationJobSource (string description = default, string agentName = default, string agentVersion = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.AgentEvaluatorGenerationJobSource AgentEvaluatorGenerationJobSource(string description, string agentName, string agentVersion) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.AgentEvaluatorGenerationJobSource(System.String,System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function AgentEvaluatorGenerationJobSource (Optional description As String = Nothing, Optional agentName As String = Nothing, Optional agentVersion As String = Nothing) As AgentEvaluatorGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member AgentEvaluatorGenerationJobSource : string * string * string -&gt; Azure.AI.Projects.AgentEvaluatorGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.AgentEvaluatorGenerationJobSource (description, agentName, agentVersion)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.AgentEvaluatorGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentVersion" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="agentName"> The agent name to fetch instructions from. </param>
-        <param name="agentVersion"> The agent version. If not specified, the latest version is used. </param>
-        <summary> Agent source for evaluator generation jobs — references an agent to fetch instructions and metadata from. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.AgentEvaluatorGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
     <Member MemberName="AgenticIdentityPreviewCredentials">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.AgenticIdentityPreviewCredentials AgenticIdentityPreviewCredentials ();" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.AgenticIdentityPreviewCredentials AgenticIdentityPreviewCredentials() cil managed" />
@@ -533,6 +477,32 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="ArtifactProfile">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ArtifactProfile ArtifactProfile (Azure.AI.Projects.FoundryModelArtifactProfileCategory category = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.FoundryModelArtifactProfileSignal&gt; signals = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ArtifactProfile ArtifactProfile(valuetype Azure.AI.Projects.FoundryModelArtifactProfileCategory category, class System.Collections.Generic.IEnumerable`1&lt;valuetype Azure.AI.Projects.FoundryModelArtifactProfileSignal&gt; signals) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ArtifactProfile(Azure.AI.Projects.FoundryModelArtifactProfileCategory,System.Collections.Generic.IEnumerable{Azure.AI.Projects.FoundryModelArtifactProfileSignal})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ArtifactProfile (Optional category As FoundryModelArtifactProfileCategory = Nothing, Optional signals As IEnumerable(Of FoundryModelArtifactProfileSignal) = Nothing) As ArtifactProfile" />
+      <MemberSignature Language="F#" Value="static member ArtifactProfile : Azure.AI.Projects.FoundryModelArtifactProfileCategory * seq&lt;Azure.AI.Projects.FoundryModelArtifactProfileSignal&gt; -&gt; Azure.AI.Projects.ArtifactProfile" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ArtifactProfile (category, signals)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.ArtifactProfile</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="category" Type="Azure.AI.Projects.FoundryModelArtifactProfileCategory" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="signals" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.FoundryModelArtifactProfileSignal&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="category"> The category of the artifact profile. </param>
+        <param name="signals"> Signals detected in the model artifact. </param>
+        <summary> Artifact profile of the model. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.ArtifactProfile" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="AzureAIAgentTarget">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.AzureAIAgentTarget AzureAIAgentTarget (string name = default, string version = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.ToolDescription&gt; toolDescriptions = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Evaluation.AzureAIAgentTarget AzureAIAgentTarget(string name, string version, class System.Collections.Generic.IEnumerable`1&lt;class Azure.AI.Projects.ToolDescription&gt; toolDescriptions) cil managed" />
@@ -740,6 +710,36 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="ChatSummaryMemoryItem">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Memory.ChatSummaryMemoryItem ChatSummaryMemoryItem (string memoryId = default, DateTimeOffset updatedAt = default, string scope = default, string content = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Memory.ChatSummaryMemoryItem ChatSummaryMemoryItem(string memoryId, valuetype System.DateTimeOffset updatedAt, string scope, string content) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ChatSummaryMemoryItem(System.String,System.DateTimeOffset,System.String,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ChatSummaryMemoryItem (Optional memoryId As String = Nothing, Optional updatedAt As DateTimeOffset = Nothing, Optional scope As String = Nothing, Optional content As String = Nothing) As ChatSummaryMemoryItem" />
+      <MemberSignature Language="F#" Value="static member ChatSummaryMemoryItem : string * DateTimeOffset * string * string -&gt; Azure.AI.Projects.Memory.ChatSummaryMemoryItem" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ChatSummaryMemoryItem (memoryId, updatedAt, scope, content)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.Memory.ChatSummaryMemoryItem</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="memoryId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="updatedAt" Type="System.DateTimeOffset" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="scope" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="content" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="memoryId"> The unique ID of the memory item. </param>
+        <param name="updatedAt"> The last update time of the memory item. </param>
+        <param name="scope"> The namespace that logically groups and isolates memories, such as a user ID. </param>
+        <param name="content"> The content of the memory. </param>
+        <summary> A memory item containing a summary extracted from conversations. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.Memory.ChatSummaryMemoryItem" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="ClusterInsightResult">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.ClusterInsightResult ClusterInsightResult (Azure.AI.Projects.Evaluation.InsightSummary summary = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.InsightCluster&gt; clusters = default, System.Collections.Generic.IDictionary&lt;string,Azure.AI.Projects.Evaluation.ChartCoordinate&gt; coordinates = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Evaluation.ClusterInsightResult ClusterInsightResult(class Azure.AI.Projects.Evaluation.InsightSummary summary, class System.Collections.Generic.IEnumerable`1&lt;class Azure.AI.Projects.Evaluation.InsightCluster&gt; clusters, class System.Collections.Generic.IDictionary`2&lt;string, class Azure.AI.Projects.Evaluation.ChartCoordinate&gt; coordinates) cil managed" />
@@ -915,202 +915,29 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="DataGenerationJobInputs">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DataGenerationJobInputs DataGenerationJobInputs (string name = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.DataGenerationJobSource&gt; sources = default, Azure.AI.Projects.DataGenerationJobOptions options = default, Azure.AI.Projects.DataGenerationJobScenario scenario = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DataGenerationJobInputs DataGenerationJobInputs(string name, class System.Collections.Generic.IEnumerable`1&lt;class Azure.AI.Projects.DataGenerationJobSource&gt; sources, class Azure.AI.Projects.DataGenerationJobOptions options, valuetype Azure.AI.Projects.DataGenerationJobScenario scenario) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobInputs(System.String,System.Collections.Generic.IEnumerable{Azure.AI.Projects.DataGenerationJobSource},Azure.AI.Projects.DataGenerationJobOptions,Azure.AI.Projects.DataGenerationJobScenario)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DataGenerationJobInputs (Optional name As String = Nothing, Optional sources As IEnumerable(Of DataGenerationJobSource) = Nothing, Optional options As DataGenerationJobOptions = Nothing, Optional scenario As DataGenerationJobScenario = Nothing) As DataGenerationJobInputs" />
-      <MemberSignature Language="F#" Value="static member DataGenerationJobInputs : string * seq&lt;Azure.AI.Projects.DataGenerationJobSource&gt; * Azure.AI.Projects.DataGenerationJobOptions * Azure.AI.Projects.DataGenerationJobScenario -&gt; Azure.AI.Projects.DataGenerationJobInputs" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobInputs (name, sources, options, scenario)" />
+    <Member MemberName="CreateAsyncResponse">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.CreateAsyncResponse CreateAsyncResponse (Uri location = default, Uri operationResult = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.CreateAsyncResponse CreateAsyncResponse(class System.Uri location, class System.Uri operationResult) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.CreateAsyncResponse(System.Uri,System.Uri)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function CreateAsyncResponse (Optional location As Uri = Nothing, Optional operationResult As Uri = Nothing) As CreateAsyncResponse" />
+      <MemberSignature Language="F#" Value="static member CreateAsyncResponse : Uri * Uri -&gt; Azure.AI.Projects.CreateAsyncResponse" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.CreateAsyncResponse (location, operationResult)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Projects</AssemblyName>
         <AssemblyVersion>2.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DataGenerationJobInputs</ReturnType>
+        <ReturnType>Azure.AI.Projects.CreateAsyncResponse</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="sources" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.DataGenerationJobSource&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="options" Type="Azure.AI.Projects.DataGenerationJobOptions" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="scenario" Type="Azure.AI.Projects.DataGenerationJobScenario" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="location" Type="System.Uri" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="operationResult" Type="System.Uri" Index="1" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
-        <param name="name"> The display name of the data generation job. </param>
-        <param name="sources"> The sources used for the data generation job. </param>
-        <param name="options"> The options for the data generation job. </param>
-        <param name="scenario"> The scenario of the data generation job. Either for fine-tuning or evaluation. </param>
-        <summary> Caller-supplied inputs for a data generation job. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DataGenerationJobInputs" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DataGenerationJobOptions">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DataGenerationJobOptions DataGenerationJobOptions (string type = default, int maxSamples = 0, float? trainSplit = default, Azure.AI.Projects.DataGenerationModelOptions modelOptions = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DataGenerationJobOptions DataGenerationJobOptions(string type, int32 maxSamples, valuetype System.Nullable`1&lt;float32&gt; trainSplit, class Azure.AI.Projects.DataGenerationModelOptions modelOptions) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobOptions(System.String,System.Int32,System.Nullable{System.Single},Azure.AI.Projects.DataGenerationModelOptions)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DataGenerationJobOptions (Optional type As String = Nothing, Optional maxSamples As Integer = 0, Optional trainSplit As Nullable(Of Single) = Nothing, Optional modelOptions As DataGenerationModelOptions = Nothing) As DataGenerationJobOptions" />
-      <MemberSignature Language="F#" Value="static member DataGenerationJobOptions : string * int * Nullable&lt;single&gt; * Azure.AI.Projects.DataGenerationModelOptions -&gt; Azure.AI.Projects.DataGenerationJobOptions" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobOptions (type, maxSamples, trainSplit, modelOptions)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DataGenerationJobOptions</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="type" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="maxSamples" Type="System.Int32" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="trainSplit" Type="System.Nullable&lt;System.Single&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="modelOptions" Type="Azure.AI.Projects.DataGenerationModelOptions" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="type"> The data generation job type. </param>
-        <param name="maxSamples"> Maximum number of samples to generate. </param>
-        <param name="trainSplit"> The proportion of the generated data to be used for training when the data is used for fine-tuning. The rest will be used for validation. Value should be between 0 and 1. </param>
-        <param name="modelOptions"> The LLM model options. </param>
-        <summary>
-            Options for managing data generation jobs.
-            Please note this is the abstract base class. The derived classes available for instantiation are: <see cref="T:Azure.AI.Projects.SimpleQnADataGenerationJobOptions" />, <see cref="T:Azure.AI.Projects.TracesDataGenerationJobOptions" />, and <see cref="T:Azure.AI.Projects.ToolUseFineTuningDataGenerationJobOptions" />.
-            </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DataGenerationJobOptions" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DataGenerationJobOutput">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DataGenerationJobOutput DataGenerationJobOutput (string type = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DataGenerationJobOutput DataGenerationJobOutput(string type) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobOutput(System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DataGenerationJobOutput (Optional type As String = Nothing) As DataGenerationJobOutput" />
-      <MemberSignature Language="F#" Value="static member DataGenerationJobOutput : string -&gt; Azure.AI.Projects.DataGenerationJobOutput" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobOutput type" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DataGenerationJobOutput</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="type" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="type"> The type of the output. </param>
-        <summary>
-            Output information for a data generation job.
-            Please note this is the abstract base class. The derived classes available for instantiation are: <see cref="T:Azure.AI.Projects.FileDataGenerationJobOutput" /> and <see cref="T:Azure.AI.Projects.DatasetDataGenerationJobOutput" />.
-            </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DataGenerationJobOutput" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DataGenerationJobResult">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DataGenerationJobResult DataGenerationJobResult (System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.DataGenerationJobOutput&gt; outputs = default, int generatedSamples = 0, Azure.AI.Projects.DataGenerationTokenUsage tokenUsage = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DataGenerationJobResult DataGenerationJobResult(class System.Collections.Generic.IEnumerable`1&lt;class Azure.AI.Projects.DataGenerationJobOutput&gt; outputs, int32 generatedSamples, class Azure.AI.Projects.DataGenerationTokenUsage tokenUsage) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobResult(System.Collections.Generic.IEnumerable{Azure.AI.Projects.DataGenerationJobOutput},System.Int32,Azure.AI.Projects.DataGenerationTokenUsage)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DataGenerationJobResult (Optional outputs As IEnumerable(Of DataGenerationJobOutput) = Nothing, Optional generatedSamples As Integer = 0, Optional tokenUsage As DataGenerationTokenUsage = Nothing) As DataGenerationJobResult" />
-      <MemberSignature Language="F#" Value="static member DataGenerationJobResult : seq&lt;Azure.AI.Projects.DataGenerationJobOutput&gt; * int * Azure.AI.Projects.DataGenerationTokenUsage -&gt; Azure.AI.Projects.DataGenerationJobResult" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobResult (outputs, generatedSamples, tokenUsage)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DataGenerationJobResult</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="outputs" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.DataGenerationJobOutput&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="generatedSamples" Type="System.Int32" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="tokenUsage" Type="Azure.AI.Projects.DataGenerationTokenUsage" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="outputs"> The final job outputs: Azure OpenAI files for fine-tuning, or datasets for evaluation. </param>
-        <param name="generatedSamples"> The number of samples actually generated. </param>
-        <param name="tokenUsage"> The token usage information for the data generation job. </param>
-        <summary> Result produced by a successful data generation job. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DataGenerationJobResult" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DataGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DataGenerationJobSource DataGenerationJobSource (string type = default, string description = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DataGenerationJobSource DataGenerationJobSource(string type, string description) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobSource(System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DataGenerationJobSource (Optional type As String = Nothing, Optional description As String = Nothing) As DataGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member DataGenerationJobSource : string * string -&gt; Azure.AI.Projects.DataGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationJobSource (type, description)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DataGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="type" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="description" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="type"> The type of source. </param>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <summary>
-            The base source model for data generation jobs.
-            Please note this is the abstract base class. The derived classes available for instantiation are: <see cref="T:Azure.AI.Projects.PromptDataGenerationJobSource" />, <see cref="T:Azure.AI.Projects.AgentDataGenerationJobSource" />, <see cref="T:Azure.AI.Projects.TracesDataGenerationJobSource" />, <see cref="T:Azure.AI.Projects.DatasetDataGenerationJobSource" />, and <see cref="T:Azure.AI.Projects.FileDataGenerationJobSource" />.
-            </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DataGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DataGenerationModelOptions">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DataGenerationModelOptions DataGenerationModelOptions (string model = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DataGenerationModelOptions DataGenerationModelOptions(string model) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationModelOptions(System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DataGenerationModelOptions (Optional model As String = Nothing) As DataGenerationModelOptions" />
-      <MemberSignature Language="F#" Value="static member DataGenerationModelOptions : string -&gt; Azure.AI.Projects.DataGenerationModelOptions" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationModelOptions model" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DataGenerationModelOptions</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="model" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="model"> Base model name used to generate data. </param>
-        <summary> LLM model options for data generation jobs. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DataGenerationModelOptions" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DataGenerationTokenUsage">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DataGenerationTokenUsage DataGenerationTokenUsage (long promptTokens = 0, long completionTokens = 0, long totalTokens = 0);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DataGenerationTokenUsage DataGenerationTokenUsage(int64 promptTokens, int64 completionTokens, int64 totalTokens) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationTokenUsage(System.Int64,System.Int64,System.Int64)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DataGenerationTokenUsage (Optional promptTokens As Long = 0, Optional completionTokens As Long = 0, Optional totalTokens As Long = 0) As DataGenerationTokenUsage" />
-      <MemberSignature Language="F#" Value="static member DataGenerationTokenUsage : int64 * int64 * int64 -&gt; Azure.AI.Projects.DataGenerationTokenUsage" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DataGenerationTokenUsage (promptTokens, completionTokens, totalTokens)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DataGenerationTokenUsage</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="promptTokens" Type="System.Int64" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="completionTokens" Type="System.Int64" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="totalTokens" Type="System.Int64" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="promptTokens"> The number of prompt tokens used. </param>
-        <param name="completionTokens"> The number of completion tokens generated. </param>
-        <param name="totalTokens"> Total number of tokens used. </param>
-        <summary> Token usage information for a data generation job. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DataGenerationTokenUsage" /> instance for mocking. </returns>
+        <param name="location"> URL to poll for operation status. </param>
+        <param name="operationResult"> URL to the operation result, or null if the operation is still in progress. </param>
+        <summary> The CreateAsyncResponse. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.CreateAsyncResponse" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -1139,117 +966,31 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="DatasetDataGenerationJobOutput">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DatasetDataGenerationJobOutput DatasetDataGenerationJobOutput (string id = default, string name = default, string version = default, string description = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DatasetDataGenerationJobOutput DatasetDataGenerationJobOutput(string id, string name, string version, string description, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetDataGenerationJobOutput(System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DatasetDataGenerationJobOutput (Optional id As String = Nothing, Optional name As String = Nothing, Optional version As String = Nothing, Optional description As String = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As DatasetDataGenerationJobOutput" />
-      <MemberSignature Language="F#" Value="static member DatasetDataGenerationJobOutput : string * string * string * string * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.AI.Projects.DatasetDataGenerationJobOutput" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetDataGenerationJobOutput (id, name, version, description, tags)" />
+    <Member MemberName="DeleteMemoryResponse">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DeleteMemoryResponse DeleteMemoryResponse (string name = default, string memoryId = default, bool deleted = false);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DeleteMemoryResponse DeleteMemoryResponse(string name, string memoryId, bool deleted) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DeleteMemoryResponse(System.String,System.String,System.Boolean)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function DeleteMemoryResponse (Optional name As String = Nothing, Optional memoryId As String = Nothing, Optional deleted As Boolean = false) As DeleteMemoryResponse" />
+      <MemberSignature Language="F#" Value="static member DeleteMemoryResponse : string * string * bool -&gt; Azure.AI.Projects.DeleteMemoryResponse" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DeleteMemoryResponse (name, memoryId, deleted)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Projects</AssemblyName>
         <AssemblyVersion>2.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DatasetDataGenerationJobOutput</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="id" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="version" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="description" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="id"> The id of the output dataset created. </param>
-        <param name="name"> The name of the output dataset and can be optionally set during job creation time. </param>
-        <param name="version"> The version of the output dataset. </param>
-        <param name="description"> Description of the output dataset and can be optionally set during job creation time. </param>
-        <param name="tags"> Tag dictionary of the output dataset and can be optionally set during job creation time. </param>
-        <summary> Dataset output for a data generation job. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DatasetDataGenerationJobOutput" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DatasetDataGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DatasetDataGenerationJobSource DatasetDataGenerationJobSource (string description = default, string name = default, string version = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DatasetDataGenerationJobSource DatasetDataGenerationJobSource(string description, string name, string version) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetDataGenerationJobSource(System.String,System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DatasetDataGenerationJobSource (Optional description As String = Nothing, Optional name As String = Nothing, Optional version As String = Nothing) As DatasetDataGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member DatasetDataGenerationJobSource : string * string * string -&gt; Azure.AI.Projects.DatasetDataGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetDataGenerationJobSource (description, name, version)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DatasetDataGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="version" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="name"> The name of the dataset. </param>
-        <param name="version"> The version of the dataset. If not specified, the latest version is used. </param>
-        <summary> Dataset source for data generation jobs — reference to a dataset. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DatasetDataGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DatasetEvaluatorGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DatasetEvaluatorGenerationJobSource DatasetEvaluatorGenerationJobSource (string description = default, string name = default, string version = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DatasetEvaluatorGenerationJobSource DatasetEvaluatorGenerationJobSource(string description, string name, string version) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetEvaluatorGenerationJobSource(System.String,System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DatasetEvaluatorGenerationJobSource (Optional description As String = Nothing, Optional name As String = Nothing, Optional version As String = Nothing) As DatasetEvaluatorGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member DatasetEvaluatorGenerationJobSource : string * string * string -&gt; Azure.AI.Projects.DatasetEvaluatorGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetEvaluatorGenerationJobSource (description, name, version)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DatasetEvaluatorGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="version" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="name"> The name of the dataset. </param>
-        <param name="version"> The version of the dataset. If not specified, the latest version is used. </param>
-        <summary> Dataset source for evaluator generation jobs — reference to a dataset. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DatasetEvaluatorGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="DatasetReference">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.DatasetReference DatasetReference (string name = default, string version = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.DatasetReference DatasetReference(string name, string version) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetReference(System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function DatasetReference (Optional name As String = Nothing, Optional version As String = Nothing) As DatasetReference" />
-      <MemberSignature Language="F#" Value="static member DatasetReference : string * string -&gt; Azure.AI.Projects.DatasetReference" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.DatasetReference (name, version)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.DatasetReference</ReturnType>
+        <ReturnType>Azure.AI.Projects.DeleteMemoryResponse</ReturnType>
       </ReturnValue>
       <Parameters>
         <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="version" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="memoryId" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="deleted" Type="System.Boolean" Index="2" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
-        <param name="name"> Dataset name. </param>
-        <param name="version"> Dataset version. </param>
-        <summary> Reference to a versioned Foundry Dataset. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.DatasetReference" /> instance for mocking. </returns>
+        <param name="name"> The name of the memory store. </param>
+        <param name="memoryId"> The unique ID of the deleted memory item. </param>
+        <param name="deleted"> Whether the memory item was successfully deleted. </param>
+        <summary> Response for deleting a memory item from a memory store. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.DeleteMemoryResponse" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -1761,122 +1502,9 @@
         <param name="metrics"> List of output metrics produced by this evaluator. </param>
         <summary>
             Base evaluator configuration with discriminator
-            Please note this is the abstract base class. The derived classes available for instantiation are: <see cref="T:Azure.AI.Projects.Evaluation.CodeBasedEvaluatorDefinition" />, <see cref="T:Azure.AI.Projects.Evaluation.PromptBasedEvaluatorDefinition" />, and <see cref="T:Azure.AI.Projects.RubricBasedEvaluatorDefinition" />.
+            Please note this is the abstract base class. The derived classes available for instantiation are: <see cref="T:Azure.AI.Projects.Evaluation.CodeBasedEvaluatorDefinition" /> and <see cref="T:Azure.AI.Projects.Evaluation.PromptBasedEvaluatorDefinition" />.
             </summary>
         <returns> A new <see cref="T:Azure.AI.Projects.Evaluation.EvaluatorDefinition" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="EvaluatorGenerationArtifacts">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.EvaluatorGenerationArtifacts EvaluatorGenerationArtifacts (Azure.AI.Projects.DatasetReference dataset = default, System.Collections.Generic.IEnumerable&lt;string&gt; kinds = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.EvaluatorGenerationArtifacts EvaluatorGenerationArtifacts(class Azure.AI.Projects.DatasetReference dataset, class System.Collections.Generic.IEnumerable`1&lt;string&gt; kinds) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationArtifacts(Azure.AI.Projects.DatasetReference,System.Collections.Generic.IEnumerable{System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorGenerationArtifacts (Optional dataset As DatasetReference = Nothing, Optional kinds As IEnumerable(Of String) = Nothing) As EvaluatorGenerationArtifacts" />
-      <MemberSignature Language="F#" Value="static member EvaluatorGenerationArtifacts : Azure.AI.Projects.DatasetReference * seq&lt;string&gt; -&gt; Azure.AI.Projects.EvaluatorGenerationArtifacts" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationArtifacts (dataset, kinds)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.EvaluatorGenerationArtifacts</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="dataset" Type="Azure.AI.Projects.DatasetReference" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="kinds" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="dataset"> Reference to the single Foundry Dataset (one combined JSONL file, version-aligned to `EvaluatorVersion.version`) holding all artifacts produced by the generation pipeline. Each row in the JSONL carries a `kind` field discriminating its content (e.g. `spec`, `tools`, `context`). </param>
-        <param name="kinds"> The kinds of rows present in `dataset`. Always contains `"spec"` (the generated evaluation specification, a Markdown document describing what the evaluator measures). May additionally contain `"tools"` (when the generation pipeline produced or inferred OpenAI tool schemas) and/or `"context"` (when supplementary materials such as file uploads or trace samples were used during generation). </param>
-        <summary> Service-managed provenance artifacts produced by an evaluator generation job. Present only on EvaluatorVersion resources created via the generation pipeline. The combined-JSONL Foundry Dataset is read-only and resolves to a versioned dataset in a service-reserved namespace. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.EvaluatorGenerationArtifacts" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="EvaluatorGenerationInputs">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.EvaluatorGenerationInputs EvaluatorGenerationInputs (string name = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.EvaluatorGenerationJobSource&gt; sources = default, Azure.AI.Projects.Evaluation.EvaluatorCategory? category = default, string model = default, string evaluatorName = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.EvaluatorGenerationInputs EvaluatorGenerationInputs(string name, class System.Collections.Generic.IEnumerable`1&lt;class Azure.AI.Projects.EvaluatorGenerationJobSource&gt; sources, valuetype System.Nullable`1&lt;valuetype Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; category, string model, string evaluatorName) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationInputs(System.String,System.Collections.Generic.IEnumerable{Azure.AI.Projects.EvaluatorGenerationJobSource},System.Nullable{Azure.AI.Projects.Evaluation.EvaluatorCategory},System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorGenerationInputs (Optional name As String = Nothing, Optional sources As IEnumerable(Of EvaluatorGenerationJobSource) = Nothing, Optional category As Nullable(Of EvaluatorCategory) = Nothing, Optional model As String = Nothing, Optional evaluatorName As String = Nothing) As EvaluatorGenerationInputs" />
-      <MemberSignature Language="F#" Value="static member EvaluatorGenerationInputs : string * seq&lt;Azure.AI.Projects.EvaluatorGenerationJobSource&gt; * Nullable&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; * string * string -&gt; Azure.AI.Projects.EvaluatorGenerationInputs" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationInputs (name, sources, category, model, evaluatorName)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.EvaluatorGenerationInputs</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="name" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="sources" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.EvaluatorGenerationJobSource&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="category" Type="System.Nullable&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="model" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="evaluatorName" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="name"> Display name for this generation job. </param>
-        <param name="sources"> Source materials for generation — agent descriptions, prompts, traces, or datasets. Each entry is an `EvaluatorGenerationJobSource` variant discriminated by `type`. </param>
-        <param name="category"> Category determines the rubric generation focus: 'quality' (default) produces quality-focused rubric criteria, 'safety' produces policy-derived safety rubric criteria. Both use the same rubric structure. Singular because quality and safety generation are mutually exclusive pipelines — the output EvaluatorVersion.categories is an array (e.g., ['agents', 'quality']). </param>
-        <param name="model"> The LLM model to use for rubric generation (e.g., 'gpt-4o'). Required — users must provide their own model rather than relying on service-owned capacity. </param>
-        <param name="evaluatorName"> The evaluator name to create or update. If an evaluator with this name already exists, the service retrieves the latest version's criteria as context for improvement. </param>
-        <summary> Caller-supplied inputs for an evaluator generation job. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.EvaluatorGenerationInputs" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="EvaluatorGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.EvaluatorGenerationJobSource EvaluatorGenerationJobSource (string type = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.EvaluatorGenerationJobSource EvaluatorGenerationJobSource(string type) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationJobSource(System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorGenerationJobSource (Optional type As String = Nothing) As EvaluatorGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member EvaluatorGenerationJobSource : string -&gt; Azure.AI.Projects.EvaluatorGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationJobSource type" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.EvaluatorGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="type" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="type"> The type of source. </param>
-        <summary>
-            The base source model for evaluator generation jobs. Polymorphic over `type`.
-            Please note this is the abstract base class. The derived classes available for instantiation are: <see cref="T:Azure.AI.Projects.PromptEvaluatorGenerationJobSource" />, <see cref="T:Azure.AI.Projects.AgentEvaluatorGenerationJobSource" />, <see cref="T:Azure.AI.Projects.TracesEvaluatorGenerationJobSource" />, and <see cref="T:Azure.AI.Projects.DatasetEvaluatorGenerationJobSource" />.
-            </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.EvaluatorGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="EvaluatorGenerationTokenUsage">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.EvaluatorGenerationTokenUsage EvaluatorGenerationTokenUsage (long inputTokens = 0, long outputTokens = 0, long totalTokens = 0);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.EvaluatorGenerationTokenUsage EvaluatorGenerationTokenUsage(int64 inputTokens, int64 outputTokens, int64 totalTokens) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationTokenUsage(System.Int64,System.Int64,System.Int64)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorGenerationTokenUsage (Optional inputTokens As Long = 0, Optional outputTokens As Long = 0, Optional totalTokens As Long = 0) As EvaluatorGenerationTokenUsage" />
-      <MemberSignature Language="F#" Value="static member EvaluatorGenerationTokenUsage : int64 * int64 * int64 -&gt; Azure.AI.Projects.EvaluatorGenerationTokenUsage" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorGenerationTokenUsage (inputTokens, outputTokens, totalTokens)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.EvaluatorGenerationTokenUsage</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="inputTokens" Type="System.Int64" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="outputTokens" Type="System.Int64" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="totalTokens" Type="System.Int64" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="inputTokens"> Number of input (prompt) tokens consumed. </param>
-        <param name="outputTokens"> Number of output (completion) tokens generated. </param>
-        <param name="totalTokens"> Total tokens consumed (input + output). </param>
-        <summary> Token consumption summary for an evaluator generation job. Populated when the job reaches a terminal state. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.EvaluatorGenerationTokenUsage" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -1956,25 +1584,17 @@
       </Docs>
     </Member>
     <Member MemberName="EvaluatorVersion">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.EvaluatorVersion EvaluatorVersion (string displayName = default, System.Collections.Generic.IDictionary&lt;string,string&gt; metadata = default, Azure.AI.Projects.EvaluatorType evaluatorType = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; categories = default, Azure.AI.Projects.Evaluation.EvaluatorDefinition definition = default, string createdBy = default, string createdAt = default, string modifiedAt = default, string id = default, string name = default, string version = default, string description = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.EvaluatorVersion EvaluatorVersion (string displayName = default, System.Collections.Generic.IDictionary&lt;string,string&gt; metadata = default, Azure.AI.Projects.EvaluatorType evaluatorType = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; categories = default, Azure.AI.Projects.Evaluation.EvaluatorDefinition definition = default, string createdBy = default, string createdAt = default, string modifiedAt = default, string id = default, string name = default, string version = default, string description = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Evaluation.EvaluatorVersion EvaluatorVersion(string displayName, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; metadata, valuetype Azure.AI.Projects.EvaluatorType evaluatorType, class System.Collections.Generic.IEnumerable`1&lt;valuetype Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; categories, class Azure.AI.Projects.Evaluation.EvaluatorDefinition definition, string createdBy, string createdAt, string modifiedAt, string id, string name, string version, string description, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
       <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorVersion(System.String,System.Collections.Generic.IDictionary{System.String,System.String},Azure.AI.Projects.EvaluatorType,System.Collections.Generic.IEnumerable{Azure.AI.Projects.Evaluation.EvaluatorCategory},Azure.AI.Projects.Evaluation.EvaluatorDefinition,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorVersion (Optional displayName As String = Nothing, Optional metadata As IDictionary(Of String, String) = Nothing, Optional evaluatorType As EvaluatorType = Nothing, Optional categories As IEnumerable(Of EvaluatorCategory) = Nothing, Optional definition As EvaluatorDefinition = Nothing, Optional createdBy As String = Nothing, Optional createdAt As String = Nothing, Optional modifiedAt As String = Nothing, Optional id As String = Nothing, Optional name As String = Nothing, Optional version As String = Nothing, Optional description As String = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As EvaluatorVersion" FrameworkAlternate="azure-dotnet" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorVersion (Optional displayName As String = Nothing, Optional metadata As IDictionary(Of String, String) = Nothing, Optional evaluatorType As EvaluatorType = Nothing, Optional categories As IEnumerable(Of EvaluatorCategory) = Nothing, Optional definition As EvaluatorDefinition = Nothing, Optional createdBy As String = Nothing, Optional createdAt As String = Nothing, Optional modifiedAt As String = Nothing, Optional id As String = Nothing, Optional name As String = Nothing, Optional version As String = Nothing, Optional description As String = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As EvaluatorVersion" />
       <MemberSignature Language="F#" Value="static member EvaluatorVersion : string * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.AI.Projects.EvaluatorType * seq&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; * Azure.AI.Projects.Evaluation.EvaluatorDefinition * string * string * string * string * string * string * string * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.AI.Projects.Evaluation.EvaluatorVersion" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorVersion (displayName, metadata, evaluatorType, categories, definition, createdBy, createdAt, modifiedAt, id, name, version, description, tags)" />
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.EvaluatorVersion EvaluatorVersion (string displayName, System.Collections.Generic.IDictionary&lt;string,string&gt; metadata, Azure.AI.Projects.EvaluatorType evaluatorType, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; categories, Azure.AI.Projects.Evaluation.EvaluatorDefinition definition, string createdBy, string createdAt, string modifiedAt, string id, string name, string version, string description, System.Collections.Generic.IDictionary&lt;string,string&gt; tags);" FrameworkAlternate="azure-dotnet-preview" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorVersion (displayName As String, metadata As IDictionary(Of String, String), evaluatorType As EvaluatorType, categories As IEnumerable(Of EvaluatorCategory), definition As EvaluatorDefinition, createdBy As String, createdAt As String, modifiedAt As String, id As String, name As String, version As String, description As String, tags As IDictionary(Of String, String)) As EvaluatorVersion" FrameworkAlternate="azure-dotnet-preview" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Projects</AssemblyName>
         <AssemblyVersion>2.0.1.0</AssemblyVersion>
         <AssemblyVersion>2.1.0.0</AssemblyVersion>
       </AssemblyInfo>
-      <Attributes>
-        <Attribute FrameworkAlternate="azure-dotnet-preview">
-          <AttributeName Language="C#">[System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)]</AttributeName>
-          <AttributeName Language="F#">[&lt;System.ComponentModel.EditorBrowsable(System.ComponentModel.EditorBrowsableState.Never)&gt;]</AttributeName>
-        </Attribute>
-      </Attributes>
       <ReturnValue>
         <ReturnType>Azure.AI.Projects.Evaluation.EvaluatorVersion</ReturnType>
       </ReturnValue>
@@ -2009,108 +1629,6 @@
         <param name="tags"> Tag dictionary. Tags can be added, removed, and updated. </param>
         <summary> Evaluator Definition. </summary>
         <returns> A new <see cref="T:Azure.AI.Projects.Evaluation.EvaluatorVersion" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="EvaluatorVersion">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.EvaluatorVersion EvaluatorVersion (string displayName = default, System.Collections.Generic.IDictionary&lt;string,string&gt; metadata = default, Azure.AI.Projects.EvaluatorType evaluatorType = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; categories = default, Azure.AI.Projects.Evaluation.EvaluatorDefinition definition = default, Azure.AI.Projects.EvaluatorGenerationArtifacts generationArtifacts = default, string createdBy = default, string createdAt = default, string modifiedAt = default, string id = default, string name = default, string version = default, string description = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Evaluation.EvaluatorVersion EvaluatorVersion(string displayName, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; metadata, valuetype Azure.AI.Projects.EvaluatorType evaluatorType, class System.Collections.Generic.IEnumerable`1&lt;valuetype Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; categories, class Azure.AI.Projects.Evaluation.EvaluatorDefinition definition, class Azure.AI.Projects.EvaluatorGenerationArtifacts generationArtifacts, string createdBy, string createdAt, string modifiedAt, string id, string name, string version, string description, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorVersion(System.String,System.Collections.Generic.IDictionary{System.String,System.String},Azure.AI.Projects.EvaluatorType,System.Collections.Generic.IEnumerable{Azure.AI.Projects.Evaluation.EvaluatorCategory},Azure.AI.Projects.Evaluation.EvaluatorDefinition,Azure.AI.Projects.EvaluatorGenerationArtifacts,System.String,System.String,System.String,System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.String})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function EvaluatorVersion (Optional displayName As String = Nothing, Optional metadata As IDictionary(Of String, String) = Nothing, Optional evaluatorType As EvaluatorType = Nothing, Optional categories As IEnumerable(Of EvaluatorCategory) = Nothing, Optional definition As EvaluatorDefinition = Nothing, Optional generationArtifacts As EvaluatorGenerationArtifacts = Nothing, Optional createdBy As String = Nothing, Optional createdAt As String = Nothing, Optional modifiedAt As String = Nothing, Optional id As String = Nothing, Optional name As String = Nothing, Optional version As String = Nothing, Optional description As String = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As EvaluatorVersion" />
-      <MemberSignature Language="F#" Value="static member EvaluatorVersion : string * System.Collections.Generic.IDictionary&lt;string, string&gt; * Azure.AI.Projects.EvaluatorType * seq&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt; * Azure.AI.Projects.Evaluation.EvaluatorDefinition * Azure.AI.Projects.EvaluatorGenerationArtifacts * string * string * string * string * string * string * string * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.AI.Projects.Evaluation.EvaluatorVersion" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.EvaluatorVersion (displayName, metadata, evaluatorType, categories, definition, generationArtifacts, createdBy, createdAt, modifiedAt, id, name, version, description, tags)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.Evaluation.EvaluatorVersion</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="displayName" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="metadata" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="evaluatorType" Type="Azure.AI.Projects.EvaluatorType" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="categories" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.EvaluatorCategory&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="definition" Type="Azure.AI.Projects.Evaluation.EvaluatorDefinition" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="generationArtifacts" Type="Azure.AI.Projects.EvaluatorGenerationArtifacts" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="createdBy" Type="System.String" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="createdAt" Type="System.String" Index="7" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="modifiedAt" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="id" Type="System.String" Index="9" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="name" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="version" Type="System.String" Index="11" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="description" Type="System.String" Index="12" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="13" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="displayName"> Display Name for evaluator. It helps to find the evaluator easily in AI Foundry. It does not need to be unique. </param>
-        <param name="metadata"> Metadata about the evaluator. </param>
-        <param name="evaluatorType"> The type of the evaluator. </param>
-        <param name="categories"> The categories of the evaluator. </param>
-        <param name="definition"> Definition of the evaluator. </param>
-        <param name="generationArtifacts"> Provenance artifacts from the generation pipeline. Read-only; present only on evaluator versions created via an EvaluatorGenerationJob. Each artifact resolves to a versioned Foundry Dataset. </param>
-        <param name="createdBy"> Creator of the evaluator. </param>
-        <param name="createdAt"> Creation date/time of the evaluator. </param>
-        <param name="modifiedAt"> Last modified date/time of the evaluator. </param>
-        <param name="id"> Asset ID, a unique identifier for the asset. </param>
-        <param name="name"> The name of the resource. </param>
-        <param name="version"> The version of the resource. </param>
-        <param name="description"> The asset description text. </param>
-        <param name="tags"> Tag dictionary. Tags can be added, removed, and updated. </param>
-        <summary> Evaluator Definition. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.Evaluation.EvaluatorVersion" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="FileDataGenerationJobOutput">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.FileDataGenerationJobOutput FileDataGenerationJobOutput (string id = default, string filename = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.FileDataGenerationJobOutput FileDataGenerationJobOutput(string id, string filename) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.FileDataGenerationJobOutput(System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function FileDataGenerationJobOutput (Optional id As String = Nothing, Optional filename As String = Nothing) As FileDataGenerationJobOutput" />
-      <MemberSignature Language="F#" Value="static member FileDataGenerationJobOutput : string * string -&gt; Azure.AI.Projects.FileDataGenerationJobOutput" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.FileDataGenerationJobOutput (id, filename)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.FileDataGenerationJobOutput</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="id" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="filename" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="id"> The id of the output Azure OpenAI file. </param>
-        <param name="filename"> The filename of the output Azure OpenAI file. </param>
-        <summary> Azure OpenAI file output for a data generation job. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.FileDataGenerationJobOutput" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="FileDataGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.FileDataGenerationJobSource FileDataGenerationJobSource (string description = default, string id = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.FileDataGenerationJobSource FileDataGenerationJobSource(string description, string id) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.FileDataGenerationJobSource(System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function FileDataGenerationJobSource (Optional description As String = Nothing, Optional id As String = Nothing) As FileDataGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member FileDataGenerationJobSource : string * string -&gt; Azure.AI.Projects.FileDataGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.FileDataGenerationJobSource (description, id)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.FileDataGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="id" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="id"> Input Azure Open AI file id used for data generation. </param>
-        <summary> File source for data generation jobs — Azure OpenAI file input. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.FileDataGenerationJobSource" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -2189,6 +1707,32 @@
         <param name="tags"> Tag dictionary. Tags can be added, removed, and updated. </param>
         <summary> FileDatasetVersion Definition. </summary>
         <returns> A new <see cref="T:Azure.AI.Projects.FolderDataset" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="FoundryModelWarning">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.FoundryModelWarning FoundryModelWarning (Azure.AI.Projects.FoundryModelWarningCode? code = default, string message = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.FoundryModelWarning FoundryModelWarning(valuetype System.Nullable`1&lt;valuetype Azure.AI.Projects.FoundryModelWarningCode&gt; code, string message) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.FoundryModelWarning(System.Nullable{Azure.AI.Projects.FoundryModelWarningCode},System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function FoundryModelWarning (Optional code As Nullable(Of FoundryModelWarningCode) = Nothing, Optional message As String = Nothing) As FoundryModelWarning" />
+      <MemberSignature Language="F#" Value="static member FoundryModelWarning : Nullable&lt;Azure.AI.Projects.FoundryModelWarningCode&gt; * string -&gt; Azure.AI.Projects.FoundryModelWarning" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.FoundryModelWarning (code, message)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.FoundryModelWarning</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="code" Type="System.Nullable&lt;Azure.AI.Projects.FoundryModelWarningCode&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="message" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="code"> The warning code. </param>
+        <param name="message"> The warning message. </param>
+        <summary> A warning associated with a model. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.FoundryModelWarning" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -2480,6 +2024,36 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="LoraConfig">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.LoraConfig LoraConfig (int? rank = default, int? alpha = default, System.Collections.Generic.IEnumerable&lt;string&gt; targetModules = default, float? dropout = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.LoraConfig LoraConfig(valuetype System.Nullable`1&lt;int32&gt; rank, valuetype System.Nullable`1&lt;int32&gt; alpha, class System.Collections.Generic.IEnumerable`1&lt;string&gt; targetModules, valuetype System.Nullable`1&lt;float32&gt; dropout) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.LoraConfig(System.Nullable{System.Int32},System.Nullable{System.Int32},System.Collections.Generic.IEnumerable{System.String},System.Nullable{System.Single})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function LoraConfig (Optional rank As Nullable(Of Integer) = Nothing, Optional alpha As Nullable(Of Integer) = Nothing, Optional targetModules As IEnumerable(Of String) = Nothing, Optional dropout As Nullable(Of Single) = Nothing) As LoraConfig" />
+      <MemberSignature Language="F#" Value="static member LoraConfig : Nullable&lt;int&gt; * Nullable&lt;int&gt; * seq&lt;string&gt; * Nullable&lt;single&gt; -&gt; Azure.AI.Projects.LoraConfig" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.LoraConfig (rank, alpha, targetModules, dropout)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.LoraConfig</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="rank" Type="System.Nullable&lt;System.Int32&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="alpha" Type="System.Nullable&lt;System.Int32&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="targetModules" Type="System.Collections.Generic.IEnumerable&lt;System.String&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="dropout" Type="System.Nullable&lt;System.Single&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="rank"> LoRA rank (r). Positive integer. Common values: 8, 16, 32, 64. </param>
+        <param name="alpha"> LoRA scaling factor (α). Positive integer; typically 2× the rank. </param>
+        <param name="targetModules"> Model layers modified by the adapter (e.g., q_proj, v_proj). Auto-detected from adapter_config.json if omitted. </param>
+        <param name="dropout"> Dropout rate used during training. Informational — not used at serving time. </param>
+        <summary> Adapter-specific metadata for LoRA models. Drives serving engine configuration at deployment time. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.LoraConfig" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="ManagedAzureAISearchIndex">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ManagedAzureAISearchIndex ManagedAzureAISearchIndex (string id = default, string name = default, string version = default, string description = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, string vectorStoreId = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ManagedAzureAISearchIndex ManagedAzureAISearchIndex(string id, string name, string version, string description, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, string vectorStoreId) cil managed" />
@@ -2512,6 +2086,41 @@
         <param name="vectorStoreId"> Vector store id of managed index. </param>
         <summary> Managed Azure AI Search Index Definition. </summary>
         <returns> A new <see cref="T:Azure.AI.Projects.ManagedAzureAISearchIndex" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="MemoryItem">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Memory.MemoryItem MemoryItem (string memoryId = default, DateTimeOffset updatedAt = default, string scope = default, string content = default, string kind = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Memory.MemoryItem MemoryItem(string memoryId, valuetype System.DateTimeOffset updatedAt, string scope, string content, string kind) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.MemoryItem(System.String,System.DateTimeOffset,System.String,System.String,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function MemoryItem (Optional memoryId As String = Nothing, Optional updatedAt As DateTimeOffset = Nothing, Optional scope As String = Nothing, Optional content As String = Nothing, Optional kind As String = Nothing) As MemoryItem" />
+      <MemberSignature Language="F#" Value="static member MemoryItem : string * DateTimeOffset * string * string * string -&gt; Azure.AI.Projects.Memory.MemoryItem" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.MemoryItem (memoryId, updatedAt, scope, content, kind)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.Memory.MemoryItem</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="memoryId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="updatedAt" Type="System.DateTimeOffset" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="scope" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="content" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="kind" Type="System.String" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="memoryId"> The unique ID of the memory item. </param>
+        <param name="updatedAt"> The last update time of the memory item. </param>
+        <param name="scope"> The namespace that logically groups and isolates memories, such as a user ID. </param>
+        <param name="content"> The content of the memory. </param>
+        <param name="kind"> The kind of the memory item. </param>
+        <summary>
+            A single memory item stored in the memory store, containing content and metadata.
+            Please note this is the abstract base class. The derived classes available for instantiation are: <see cref="T:Azure.AI.Projects.Memory.UserProfileMemoryItem" /> and <see cref="T:Azure.AI.Projects.Memory.ChatSummaryMemoryItem" />.
+            </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.Memory.MemoryItem" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -2778,6 +2387,30 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="ModelCredentialRequest">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ModelCredentialRequest ModelCredentialRequest (Uri blobUri = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ModelCredentialRequest ModelCredentialRequest(class System.Uri blobUri) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ModelCredentialRequest(System.Uri)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ModelCredentialRequest (Optional blobUri As Uri = Nothing) As ModelCredentialRequest" />
+      <MemberSignature Language="F#" Value="static member ModelCredentialRequest : Uri -&gt; Azure.AI.Projects.ModelCredentialRequest" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ModelCredentialRequest blobUri" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.ModelCredentialRequest</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="blobUri" Type="System.Uri" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="blobUri"> Blob URI of the model asset to fetch credentials for. </param>
+        <summary> Request to fetch credentials for a model asset. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.ModelCredentialRequest" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="ModelDeployment">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ModelDeployment ModelDeployment (string name = default, string modelName = default, string modelVersion = default, string modelPublisher = default, System.Collections.Generic.IReadOnlyDictionary&lt;string,string&gt; capabilities = default, Azure.AI.Projects.ModelDeploymentSku sku = default, string connectionName = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ModelDeployment ModelDeployment(string name, string modelName, string modelVersion, string modelPublisher, class System.Collections.Generic.IReadOnlyDictionary`2&lt;string, string&gt; capabilities, class Azure.AI.Projects.ModelDeploymentSku sku, string connectionName) cil managed" />
@@ -2848,6 +2481,60 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
+    <Member MemberName="ModelPendingUploadRequest">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ModelPendingUploadRequest ModelPendingUploadRequest (string pendingUploadId = default, string connectionName = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ModelPendingUploadRequest ModelPendingUploadRequest(string pendingUploadId, string connectionName) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ModelPendingUploadRequest(System.String,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ModelPendingUploadRequest (Optional pendingUploadId As String = Nothing, Optional connectionName As String = Nothing) As ModelPendingUploadRequest" />
+      <MemberSignature Language="F#" Value="static member ModelPendingUploadRequest : string * string -&gt; Azure.AI.Projects.ModelPendingUploadRequest" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ModelPendingUploadRequest (pendingUploadId, connectionName)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.ModelPendingUploadRequest</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="pendingUploadId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="connectionName" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="pendingUploadId"> If PendingUploadId is not provided, a random GUID will be used. </param>
+        <param name="connectionName"> Azure Storage Account connection name to use for generating temporary SAS token. </param>
+        <summary> Represents a request for a pending upload of a model version. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.ModelPendingUploadRequest" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ModelPendingUploadResponse">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ModelPendingUploadResponse ModelPendingUploadResponse (Azure.AI.Projects.AIProjectBlobReference blobReference = default, string pendingUploadId = default, string version = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ModelPendingUploadResponse ModelPendingUploadResponse(class Azure.AI.Projects.AIProjectBlobReference blobReference, string pendingUploadId, string version) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ModelPendingUploadResponse(Azure.AI.Projects.AIProjectBlobReference,System.String,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ModelPendingUploadResponse (Optional blobReference As AIProjectBlobReference = Nothing, Optional pendingUploadId As String = Nothing, Optional version As String = Nothing) As ModelPendingUploadResponse" />
+      <MemberSignature Language="F#" Value="static member ModelPendingUploadResponse : Azure.AI.Projects.AIProjectBlobReference * string * string -&gt; Azure.AI.Projects.ModelPendingUploadResponse" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ModelPendingUploadResponse (blobReference, pendingUploadId, version)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.ModelPendingUploadResponse</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="blobReference" Type="Azure.AI.Projects.AIProjectBlobReference" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="pendingUploadId" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="version" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="blobReference"> Container-level read, write, list SAS. </param>
+        <param name="pendingUploadId"> ID for this upload request. </param>
+        <param name="version"> Version of asset to be created if user did not specify version when initially creating upload. </param>
+        <summary> Represents the response for a model pending upload request. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.ModelPendingUploadResponse" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
     <Member MemberName="ModelSamplingParams">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.ModelSamplingParams ModelSamplingParams (float temperature = 0, float topP = 0, int seed = 0, int maxCompletionTokens = 0);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Evaluation.ModelSamplingParams ModelSamplingParams(float32 temperature, float32 topP, int32 seed, int32 maxCompletionTokens) cil managed" />
@@ -2876,6 +2563,80 @@
         <param name="maxCompletionTokens"> The maximum number of tokens allowed in the completion. </param>
         <summary> Represents a set of parameters used to control the sampling behavior of a language model during text generation. </summary>
         <returns> A new <see cref="T:Azure.AI.Projects.Evaluation.ModelSamplingParams" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ModelSourceData">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ModelSourceData ModelSourceData (Azure.AI.Projects.FoundryModelSourceType? sourceType = default, string jobId = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ModelSourceData ModelSourceData(valuetype System.Nullable`1&lt;valuetype Azure.AI.Projects.FoundryModelSourceType&gt; sourceType, string jobId) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ModelSourceData(System.Nullable{Azure.AI.Projects.FoundryModelSourceType},System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ModelSourceData (Optional sourceType As Nullable(Of FoundryModelSourceType) = Nothing, Optional jobId As String = Nothing) As ModelSourceData" />
+      <MemberSignature Language="F#" Value="static member ModelSourceData : Nullable&lt;Azure.AI.Projects.FoundryModelSourceType&gt; * string -&gt; Azure.AI.Projects.ModelSourceData" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ModelSourceData (sourceType, jobId)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.ModelSourceData</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="sourceType" Type="System.Nullable&lt;Azure.AI.Projects.FoundryModelSourceType&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="jobId" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="sourceType"> The source type of the model. </param>
+        <param name="jobId"> The job ID that produced this model. </param>
+        <summary> Source information for the model. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.ModelSourceData" /> instance for mocking. </returns>
+        <remarks>To be added.</remarks>
+      </Docs>
+    </Member>
+    <Member MemberName="ModelVersion">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ModelVersion ModelVersion (Azure.AI.Projects.SystemDataV3 systemData = default, Uri blobUri = default, Azure.AI.Projects.FoundryModelWeightType? weightType = default, string baseModel = default, Azure.AI.Projects.ModelSourceData source = default, Azure.AI.Projects.LoraConfig loraConfig = default, Azure.AI.Projects.ArtifactProfile artifactProfile = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.FoundryModelWarning&gt; warnings = default, string id = default, string name = default, string version = default, string description = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ModelVersion ModelVersion(class Azure.AI.Projects.SystemDataV3 systemData, class System.Uri blobUri, valuetype System.Nullable`1&lt;valuetype Azure.AI.Projects.FoundryModelWeightType&gt; weightType, string baseModel, class Azure.AI.Projects.ModelSourceData source, class Azure.AI.Projects.LoraConfig loraConfig, class Azure.AI.Projects.ArtifactProfile artifactProfile, class System.Collections.Generic.IEnumerable`1&lt;class Azure.AI.Projects.FoundryModelWarning&gt; warnings, string id, string name, string version, string description, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ModelVersion(Azure.AI.Projects.SystemDataV3,System.Uri,System.Nullable{Azure.AI.Projects.FoundryModelWeightType},System.String,Azure.AI.Projects.ModelSourceData,Azure.AI.Projects.LoraConfig,Azure.AI.Projects.ArtifactProfile,System.Collections.Generic.IEnumerable{Azure.AI.Projects.FoundryModelWarning},System.String,System.String,System.String,System.String,System.Collections.Generic.IDictionary{System.String,System.String})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function ModelVersion (Optional systemData As SystemDataV3 = Nothing, Optional blobUri As Uri = Nothing, Optional weightType As Nullable(Of FoundryModelWeightType) = Nothing, Optional baseModel As String = Nothing, Optional source As ModelSourceData = Nothing, Optional loraConfig As LoraConfig = Nothing, Optional artifactProfile As ArtifactProfile = Nothing, Optional warnings As IEnumerable(Of FoundryModelWarning) = Nothing, Optional id As String = Nothing, Optional name As String = Nothing, Optional version As String = Nothing, Optional description As String = Nothing, Optional tags As IDictionary(Of String, String) = Nothing) As ModelVersion" />
+      <MemberSignature Language="F#" Value="static member ModelVersion : Azure.AI.Projects.SystemDataV3 * Uri * Nullable&lt;Azure.AI.Projects.FoundryModelWeightType&gt; * string * Azure.AI.Projects.ModelSourceData * Azure.AI.Projects.LoraConfig * Azure.AI.Projects.ArtifactProfile * seq&lt;Azure.AI.Projects.FoundryModelWarning&gt; * string * string * string * string * System.Collections.Generic.IDictionary&lt;string, string&gt; -&gt; Azure.AI.Projects.ModelVersion" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ModelVersion (systemData, blobUri, weightType, baseModel, source, loraConfig, artifactProfile, warnings, id, name, version, description, tags)" />
+      <MemberType>Method</MemberType>
+      <AssemblyInfo>
+        <AssemblyName>Azure.AI.Projects</AssemblyName>
+        <AssemblyVersion>2.1.0.0</AssemblyVersion>
+      </AssemblyInfo>
+      <ReturnValue>
+        <ReturnType>Azure.AI.Projects.ModelVersion</ReturnType>
+      </ReturnValue>
+      <Parameters>
+        <Parameter Name="systemData" Type="Azure.AI.Projects.SystemDataV3" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="blobUri" Type="System.Uri" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="weightType" Type="System.Nullable&lt;Azure.AI.Projects.FoundryModelWeightType&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="baseModel" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="source" Type="Azure.AI.Projects.ModelSourceData" Index="4" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="loraConfig" Type="Azure.AI.Projects.LoraConfig" Index="5" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="artifactProfile" Type="Azure.AI.Projects.ArtifactProfile" Index="6" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="warnings" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.FoundryModelWarning&gt;" Index="7" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="id" Type="System.String" Index="8" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="name" Type="System.String" Index="9" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="version" Type="System.String" Index="10" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="description" Type="System.String" Index="11" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="tags" Type="System.Collections.Generic.IDictionary&lt;System.String,System.String&gt;" Index="12" FrameworkAlternate="azure-dotnet-preview" />
+      </Parameters>
+      <Docs>
+        <param name="systemData"> System related metadata. </param>
+        <param name="blobUri"> URI of the model artifact in blob storage. </param>
+        <param name="weightType"> The weight type of the model. </param>
+        <param name="baseModel"> Base model asset ID. </param>
+        <param name="source"> The source of the model. </param>
+        <param name="loraConfig"> Adapter-specific configuration. Required when weight_type is lora; ignored otherwise. May be auto-populated from adapter_config.json when present in the uploaded files — user-provided values take precedence over auto-detected values. </param>
+        <param name="artifactProfile"> The artifact profile of the model. </param>
+        <param name="warnings"> Service-computed advisory warnings derived from the artifact profile. </param>
+        <param name="id"> Asset ID, a unique identifier for the asset. </param>
+        <param name="name"> The name of the resource. </param>
+        <param name="version"> The version of the resource. </param>
+        <param name="description"> The asset description text. </param>
+        <param name="tags"> Tag dictionary. Tags can be added, removed, and updated. </param>
+        <summary> Model Version Definition. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.ModelVersion" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -3168,58 +2929,6 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="PromptDataGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.PromptDataGenerationJobSource PromptDataGenerationJobSource (string description = default, string prompt = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.PromptDataGenerationJobSource PromptDataGenerationJobSource(string description, string prompt) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.PromptDataGenerationJobSource(System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function PromptDataGenerationJobSource (Optional description As String = Nothing, Optional prompt As String = Nothing) As PromptDataGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member PromptDataGenerationJobSource : string * string -&gt; Azure.AI.Projects.PromptDataGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.PromptDataGenerationJobSource (description, prompt)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.PromptDataGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="prompt" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="prompt"> Inline prompt text (e.g., agent description, policy text, supplementary context). </param>
-        <summary> Prompt source for data generation jobs — inline text provided by the user. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.PromptDataGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="PromptEvaluatorGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.PromptEvaluatorGenerationJobSource PromptEvaluatorGenerationJobSource (string description = default, string prompt = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.PromptEvaluatorGenerationJobSource PromptEvaluatorGenerationJobSource(string description, string prompt) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.PromptEvaluatorGenerationJobSource(System.String,System.String)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function PromptEvaluatorGenerationJobSource (Optional description As String = Nothing, Optional prompt As String = Nothing) As PromptEvaluatorGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member PromptEvaluatorGenerationJobSource : string * string -&gt; Azure.AI.Projects.PromptEvaluatorGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.PromptEvaluatorGenerationJobSource (description, prompt)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.PromptEvaluatorGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="prompt" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="prompt"> Inline prompt text (e.g., agent description, policy text, supplementary context). </param>
-        <summary> Prompt source for evaluator generation jobs — inline text provided by the user. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.PromptEvaluatorGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
     <Member MemberName="RedTeam">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.RedTeam RedTeam (string name = default, string displayName = default, int? turnCount = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.AttackStrategy&gt; attackStrategies = default, bool? isSimulationOnly = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.Evaluation.RiskCategory&gt; riskCategories = default, string applicationScenario = default, System.Collections.Generic.IDictionary&lt;string,string&gt; tags = default, System.Collections.Generic.IDictionary&lt;string,string&gt; properties = default, string status = default, Azure.AI.Projects.Evaluation.TargetConfig target = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Evaluation.RedTeam RedTeam(string name, string displayName, valuetype System.Nullable`1&lt;int32&gt; turnCount, class System.Collections.Generic.IEnumerable`1&lt;valuetype Azure.AI.Projects.Evaluation.AttackStrategy&gt; attackStrategies, valuetype System.Nullable`1&lt;bool&gt; isSimulationOnly, class System.Collections.Generic.IEnumerable`1&lt;valuetype Azure.AI.Projects.Evaluation.RiskCategory&gt; riskCategories, string applicationScenario, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; tags, class System.Collections.Generic.IDictionary`2&lt;string, string&gt; properties, string status, class Azure.AI.Projects.Evaluation.TargetConfig target) cil managed" />
@@ -3315,66 +3024,6 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="RubricBasedEvaluatorDefinition">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.RubricBasedEvaluatorDefinition RubricBasedEvaluatorDefinition (BinaryData initParameters = default, BinaryData dataSchema = default, System.Collections.Generic.IDictionary&lt;string,Azure.AI.Projects.Evaluation.EvaluatorMetric&gt; metrics = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.RubricCriterion&gt; rubricCriteria = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.RubricBasedEvaluatorDefinition RubricBasedEvaluatorDefinition(class System.BinaryData initParameters, class System.BinaryData dataSchema, class System.Collections.Generic.IDictionary`2&lt;string, class Azure.AI.Projects.Evaluation.EvaluatorMetric&gt; metrics, class System.Collections.Generic.IEnumerable`1&lt;class Azure.AI.Projects.RubricCriterion&gt; rubricCriteria) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.RubricBasedEvaluatorDefinition(System.BinaryData,System.BinaryData,System.Collections.Generic.IDictionary{System.String,Azure.AI.Projects.Evaluation.EvaluatorMetric},System.Collections.Generic.IEnumerable{Azure.AI.Projects.RubricCriterion})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RubricBasedEvaluatorDefinition (Optional initParameters As BinaryData = Nothing, Optional dataSchema As BinaryData = Nothing, Optional metrics As IDictionary(Of String, EvaluatorMetric) = Nothing, Optional rubricCriteria As IEnumerable(Of RubricCriterion) = Nothing) As RubricBasedEvaluatorDefinition" />
-      <MemberSignature Language="F#" Value="static member RubricBasedEvaluatorDefinition : BinaryData * BinaryData * System.Collections.Generic.IDictionary&lt;string, Azure.AI.Projects.Evaluation.EvaluatorMetric&gt; * seq&lt;Azure.AI.Projects.RubricCriterion&gt; -&gt; Azure.AI.Projects.RubricBasedEvaluatorDefinition" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.RubricBasedEvaluatorDefinition (initParameters, dataSchema, metrics, rubricCriteria)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.RubricBasedEvaluatorDefinition</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="initParameters" Type="System.BinaryData" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="dataSchema" Type="System.BinaryData" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="metrics" Type="System.Collections.Generic.IDictionary&lt;System.String,Azure.AI.Projects.Evaluation.EvaluatorMetric&gt;" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="rubricCriteria" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.RubricCriterion&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="initParameters"> The JSON schema (Draft 2020-12) for the evaluator's input parameters. This includes parameters like type, properties, required. </param>
-        <param name="dataSchema"> The JSON schema (Draft 2020-12) for the evaluator's input data. This includes parameters like type, properties, required. </param>
-        <param name="metrics"> List of output metrics produced by this evaluator. </param>
-        <param name="rubricCriteria"> Rubric criteria — the scoring blueprint used by the LLM judge. Quality evaluators include a non-editable residual criterion with rubric_id 'general_quality' (always_applicable: true); safety evaluators include 'general_policy_compliance'. Both use the same rubric structure. </param>
-        <summary> Rubric-based evaluator definition — stores rubric criteria produced by the generate API. Used for both quality and safety evaluators. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.RubricBasedEvaluatorDefinition" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="RubricCriterion">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.RubricCriterion RubricCriterion (string rubricId = default, string description = default, int weight = 0, bool? alwaysApplicable = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.RubricCriterion RubricCriterion(string rubricId, string description, int32 weight, valuetype System.Nullable`1&lt;bool&gt; alwaysApplicable) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.RubricCriterion(System.String,System.String,System.Int32,System.Nullable{System.Boolean})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function RubricCriterion (Optional rubricId As String = Nothing, Optional description As String = Nothing, Optional weight As Integer = 0, Optional alwaysApplicable As Nullable(Of Boolean) = Nothing) As RubricCriterion" />
-      <MemberSignature Language="F#" Value="static member RubricCriterion : string * string * int * Nullable&lt;bool&gt; -&gt; Azure.AI.Projects.RubricCriterion" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.RubricCriterion (rubricId, description, weight, alwaysApplicable)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.RubricCriterion</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="rubricId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="description" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="weight" Type="System.Int32" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="alwaysApplicable" Type="System.Nullable&lt;System.Boolean&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="rubricId"> Stable identifier for this rubric criterion (snake_case, e.g., `correct_resolution`). Required. Provided by the user when manually creating a rubric evaluator or during human-in-the-loop review of a generated catalog; the generation pipeline produces an initial value the user can edit. Editable when saving new versions. </param>
-        <param name="description"> What this criterion measures (e.g., 'Correctly identifies the user's reservation intent and pursues the appropriate workflow'). </param>
-        <param name="weight"> Relative weight of this criterion (1-10). The generation pipeline assigns exactly one criterion weight 8-10; all others use 1-6. User edits are not constrained by this heuristic. </param>
-        <param name="alwaysApplicable"> When true, the LLM judge always scores this criterion regardless of relevance (skips applicability assessment). The service-generated general quality/policy criterion has this set to true and is non-editable. Users may set this on their own custom criteria. </param>
-        <summary> A single rubric criterion — one measurable quality dimension in an evaluator's scoring blueprint. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.RubricCriterion" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
     <Member MemberName="ScheduleRun">
       <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Evaluation.ScheduleRun ScheduleRun (string runId = default, string scheduleId = default, bool success = false, DateTimeOffset? triggerTime = default, string error = default, System.Collections.Generic.IReadOnlyDictionary&lt;string,string&gt; properties = default);" />
       <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Evaluation.ScheduleRun ScheduleRun(string runId, string scheduleId, bool success, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; triggerTime, string error, class System.Collections.Generic.IReadOnlyDictionary`2&lt;string, string&gt; properties) cil managed" />
@@ -3410,33 +3059,33 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="SimpleQnADataGenerationJobOptions">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.SimpleQnADataGenerationJobOptions SimpleQnADataGenerationJobOptions (int maxSamples = 0, float? trainSplit = default, Azure.AI.Projects.DataGenerationModelOptions modelOptions = default, System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.SimpleQnAFineTuningQuestionType&gt; questionTypes = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.SimpleQnADataGenerationJobOptions SimpleQnADataGenerationJobOptions(int32 maxSamples, valuetype System.Nullable`1&lt;float32&gt; trainSplit, class Azure.AI.Projects.DataGenerationModelOptions modelOptions, class System.Collections.Generic.IEnumerable`1&lt;valuetype Azure.AI.Projects.SimpleQnAFineTuningQuestionType&gt; questionTypes) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.SimpleQnADataGenerationJobOptions(System.Int32,System.Nullable{System.Single},Azure.AI.Projects.DataGenerationModelOptions,System.Collections.Generic.IEnumerable{Azure.AI.Projects.SimpleQnAFineTuningQuestionType})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function SimpleQnADataGenerationJobOptions (Optional maxSamples As Integer = 0, Optional trainSplit As Nullable(Of Single) = Nothing, Optional modelOptions As DataGenerationModelOptions = Nothing, Optional questionTypes As IEnumerable(Of SimpleQnAFineTuningQuestionType) = Nothing) As SimpleQnADataGenerationJobOptions" />
-      <MemberSignature Language="F#" Value="static member SimpleQnADataGenerationJobOptions : int * Nullable&lt;single&gt; * Azure.AI.Projects.DataGenerationModelOptions * seq&lt;Azure.AI.Projects.SimpleQnAFineTuningQuestionType&gt; -&gt; Azure.AI.Projects.SimpleQnADataGenerationJobOptions" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.SimpleQnADataGenerationJobOptions (maxSamples, trainSplit, modelOptions, questionTypes)" />
+    <Member MemberName="SystemDataV3">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.SystemDataV3 SystemDataV3 (DateTimeOffset? createdAt = default, string createdBy = default, string createdByType = default, DateTimeOffset? lastModifiedAt = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.SystemDataV3 SystemDataV3(valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; createdAt, string createdBy, string createdByType, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; lastModifiedAt) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.SystemDataV3(System.Nullable{System.DateTimeOffset},System.String,System.String,System.Nullable{System.DateTimeOffset})" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function SystemDataV3 (Optional createdAt As Nullable(Of DateTimeOffset) = Nothing, Optional createdBy As String = Nothing, Optional createdByType As String = Nothing, Optional lastModifiedAt As Nullable(Of DateTimeOffset) = Nothing) As SystemDataV3" />
+      <MemberSignature Language="F#" Value="static member SystemDataV3 : Nullable&lt;DateTimeOffset&gt; * string * string * Nullable&lt;DateTimeOffset&gt; -&gt; Azure.AI.Projects.SystemDataV3" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.SystemDataV3 (createdAt, createdBy, createdByType, lastModifiedAt)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Projects</AssemblyName>
         <AssemblyVersion>2.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.AI.Projects.SimpleQnADataGenerationJobOptions</ReturnType>
+        <ReturnType>Azure.AI.Projects.SystemDataV3</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="maxSamples" Type="System.Int32" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="trainSplit" Type="System.Nullable&lt;System.Single&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="modelOptions" Type="Azure.AI.Projects.DataGenerationModelOptions" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="questionTypes" Type="System.Collections.Generic.IEnumerable&lt;Azure.AI.Projects.SimpleQnAFineTuningQuestionType&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="createdAt" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="createdBy" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="createdByType" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="lastModifiedAt" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="3" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
-        <param name="maxSamples"> Maximum number of samples to generate. </param>
-        <param name="trainSplit"> The proportion of the generated data to be used for training when the data is used for fine-tuning. The rest will be used for validation. Value should be between 0 and 1. </param>
-        <param name="modelOptions"> The LLM model options. </param>
-        <param name="questionTypes"> The question types to generate. Used only for fine-tuning scenarios. </param>
-        <summary> The options for a data generation job with SimpleQnA type. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.SimpleQnADataGenerationJobOptions" /> instance for mocking. </returns>
+        <param name="createdAt"> Timestamp of resource creation. </param>
+        <param name="createdBy"> Identity that created the resource. </param>
+        <param name="createdByType"> Type of identity that created the resource. </param>
+        <param name="lastModifiedAt"> Timestamp of last resource modification. </param>
+        <summary> System metadata for a resource. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.SystemDataV3" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
@@ -3563,131 +3212,33 @@
         <remarks>To be added.</remarks>
       </Docs>
     </Member>
-    <Member MemberName="ToolUseFineTuningDataGenerationJobOptions">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.ToolUseFineTuningDataGenerationJobOptions ToolUseFineTuningDataGenerationJobOptions (int maxSamples = 0, float? trainSplit = default, Azure.AI.Projects.DataGenerationModelOptions modelOptions = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.ToolUseFineTuningDataGenerationJobOptions ToolUseFineTuningDataGenerationJobOptions(int32 maxSamples, valuetype System.Nullable`1&lt;float32&gt; trainSplit, class Azure.AI.Projects.DataGenerationModelOptions modelOptions) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.ToolUseFineTuningDataGenerationJobOptions(System.Int32,System.Nullable{System.Single},Azure.AI.Projects.DataGenerationModelOptions)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function ToolUseFineTuningDataGenerationJobOptions (Optional maxSamples As Integer = 0, Optional trainSplit As Nullable(Of Single) = Nothing, Optional modelOptions As DataGenerationModelOptions = Nothing) As ToolUseFineTuningDataGenerationJobOptions" />
-      <MemberSignature Language="F#" Value="static member ToolUseFineTuningDataGenerationJobOptions : int * Nullable&lt;single&gt; * Azure.AI.Projects.DataGenerationModelOptions -&gt; Azure.AI.Projects.ToolUseFineTuningDataGenerationJobOptions" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.ToolUseFineTuningDataGenerationJobOptions (maxSamples, trainSplit, modelOptions)" />
+    <Member MemberName="UserProfileMemoryItem">
+      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.Memory.UserProfileMemoryItem UserProfileMemoryItem (string memoryId = default, DateTimeOffset updatedAt = default, string scope = default, string content = default);" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.Memory.UserProfileMemoryItem UserProfileMemoryItem(string memoryId, valuetype System.DateTimeOffset updatedAt, string scope, string content) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.UserProfileMemoryItem(System.String,System.DateTimeOffset,System.String,System.String)" />
+      <MemberSignature Language="VB.NET" Value="Public Shared Function UserProfileMemoryItem (Optional memoryId As String = Nothing, Optional updatedAt As DateTimeOffset = Nothing, Optional scope As String = Nothing, Optional content As String = Nothing) As UserProfileMemoryItem" />
+      <MemberSignature Language="F#" Value="static member UserProfileMemoryItem : string * DateTimeOffset * string * string -&gt; Azure.AI.Projects.Memory.UserProfileMemoryItem" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.UserProfileMemoryItem (memoryId, updatedAt, scope, content)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Projects</AssemblyName>
         <AssemblyVersion>2.1.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.AI.Projects.ToolUseFineTuningDataGenerationJobOptions</ReturnType>
+        <ReturnType>Azure.AI.Projects.Memory.UserProfileMemoryItem</ReturnType>
       </ReturnValue>
       <Parameters>
-        <Parameter Name="maxSamples" Type="System.Int32" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="trainSplit" Type="System.Nullable&lt;System.Single&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="modelOptions" Type="Azure.AI.Projects.DataGenerationModelOptions" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="memoryId" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="updatedAt" Type="System.DateTimeOffset" Index="1" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="scope" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
+        <Parameter Name="content" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
       </Parameters>
       <Docs>
-        <param name="maxSamples"> Maximum number of samples to generate. </param>
-        <param name="trainSplit"> The proportion of the generated data to be used for training when the data is used for fine-tuning. The rest will be used for validation. Value should be between 0 and 1. </param>
-        <param name="modelOptions"> The LLM model options. </param>
-        <summary> The options for a data generation job with ToolUse type. Used only for fine-tuning scenarios. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.ToolUseFineTuningDataGenerationJobOptions" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="TracesDataGenerationJobOptions">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.TracesDataGenerationJobOptions TracesDataGenerationJobOptions (int maxSamples = 0, float? trainSplit = default, Azure.AI.Projects.DataGenerationModelOptions modelOptions = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.TracesDataGenerationJobOptions TracesDataGenerationJobOptions(int32 maxSamples, valuetype System.Nullable`1&lt;float32&gt; trainSplit, class Azure.AI.Projects.DataGenerationModelOptions modelOptions) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.TracesDataGenerationJobOptions(System.Int32,System.Nullable{System.Single},Azure.AI.Projects.DataGenerationModelOptions)" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function TracesDataGenerationJobOptions (Optional maxSamples As Integer = 0, Optional trainSplit As Nullable(Of Single) = Nothing, Optional modelOptions As DataGenerationModelOptions = Nothing) As TracesDataGenerationJobOptions" />
-      <MemberSignature Language="F#" Value="static member TracesDataGenerationJobOptions : int * Nullable&lt;single&gt; * Azure.AI.Projects.DataGenerationModelOptions -&gt; Azure.AI.Projects.TracesDataGenerationJobOptions" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.TracesDataGenerationJobOptions (maxSamples, trainSplit, modelOptions)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.TracesDataGenerationJobOptions</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="maxSamples" Type="System.Int32" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="trainSplit" Type="System.Nullable&lt;System.Single&gt;" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="modelOptions" Type="Azure.AI.Projects.DataGenerationModelOptions" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="maxSamples"> Maximum number of samples to generate. </param>
-        <param name="trainSplit"> The proportion of the generated data to be used for training when the data is used for fine-tuning. The rest will be used for validation. Value should be between 0 and 1. </param>
-        <param name="modelOptions"> The LLM model options. </param>
-        <summary> The options for a data generation job with Traces type. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.TracesDataGenerationJobOptions" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="TracesDataGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.TracesDataGenerationJobSource TracesDataGenerationJobSource (string description = default, string agentId = default, string agentName = default, string agentVersion = default, DateTimeOffset? startTime = default, DateTimeOffset? endTime = default, int? maxTraces = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.TracesDataGenerationJobSource TracesDataGenerationJobSource(string description, string agentId, string agentName, string agentVersion, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; startTime, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; endTime, valuetype System.Nullable`1&lt;int32&gt; maxTraces) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.TracesDataGenerationJobSource(System.String,System.String,System.String,System.String,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.Nullable{System.Int32})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function TracesDataGenerationJobSource (Optional description As String = Nothing, Optional agentId As String = Nothing, Optional agentName As String = Nothing, Optional agentVersion As String = Nothing, Optional startTime As Nullable(Of DateTimeOffset) = Nothing, Optional endTime As Nullable(Of DateTimeOffset) = Nothing, Optional maxTraces As Nullable(Of Integer) = Nothing) As TracesDataGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member TracesDataGenerationJobSource : string * string * string * string * Nullable&lt;DateTimeOffset&gt; * Nullable&lt;DateTimeOffset&gt; * Nullable&lt;int&gt; -&gt; Azure.AI.Projects.TracesDataGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.TracesDataGenerationJobSource (description, agentId, agentName, agentVersion, startTime, endTime, maxTraces)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.TracesDataGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentId" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentVersion" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="startTime" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="endTime" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="maxTraces" Type="System.Nullable&lt;System.Int32&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="agentId"> The unique agent ID used to filter traces. Optional — when omitted, traces are filtered by `agent_name` (and `agent_version` if specified). </param>
-        <param name="agentName"> The agent name to fetch traces for. </param>
-        <param name="agentVersion"> The agent version. If not specified, traces for ALL versions of the agent are included within the time window. </param>
-        <param name="startTime"> Start of the time window (Unix timestamp in seconds) for fetching traces. </param>
-        <param name="endTime"> End of the time window (Unix timestamp in seconds). Defaults to current time. </param>
-        <param name="maxTraces"> Maximum number of traces to retrieve. </param>
-        <summary> Traces source for data generation jobs — conversation traces from Application Insights. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.TracesDataGenerationJobSource" /> instance for mocking. </returns>
-        <remarks>To be added.</remarks>
-      </Docs>
-    </Member>
-    <Member MemberName="TracesEvaluatorGenerationJobSource">
-      <MemberSignature Language="C#" Value="public static Azure.AI.Projects.TracesEvaluatorGenerationJobSource TracesEvaluatorGenerationJobSource (string description = default, string agentId = default, string agentName = default, string agentVersion = default, DateTimeOffset? startTime = default, DateTimeOffset? endTime = default, int? maxTraces = default);" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.AI.Projects.TracesEvaluatorGenerationJobSource TracesEvaluatorGenerationJobSource(string description, string agentId, string agentName, string agentVersion, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; startTime, valuetype System.Nullable`1&lt;valuetype System.DateTimeOffset&gt; endTime, valuetype System.Nullable`1&lt;int32&gt; maxTraces) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Azure.AI.Projects.AzureAIProjectsModelFactory.TracesEvaluatorGenerationJobSource(System.String,System.String,System.String,System.String,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.Nullable{System.Int32})" />
-      <MemberSignature Language="VB.NET" Value="Public Shared Function TracesEvaluatorGenerationJobSource (Optional description As String = Nothing, Optional agentId As String = Nothing, Optional agentName As String = Nothing, Optional agentVersion As String = Nothing, Optional startTime As Nullable(Of DateTimeOffset) = Nothing, Optional endTime As Nullable(Of DateTimeOffset) = Nothing, Optional maxTraces As Nullable(Of Integer) = Nothing) As TracesEvaluatorGenerationJobSource" />
-      <MemberSignature Language="F#" Value="static member TracesEvaluatorGenerationJobSource : string * string * string * string * Nullable&lt;DateTimeOffset&gt; * Nullable&lt;DateTimeOffset&gt; * Nullable&lt;int&gt; -&gt; Azure.AI.Projects.TracesEvaluatorGenerationJobSource" Usage="Azure.AI.Projects.AzureAIProjectsModelFactory.TracesEvaluatorGenerationJobSource (description, agentId, agentName, agentVersion, startTime, endTime, maxTraces)" />
-      <MemberType>Method</MemberType>
-      <AssemblyInfo>
-        <AssemblyName>Azure.AI.Projects</AssemblyName>
-        <AssemblyVersion>2.1.0.0</AssemblyVersion>
-      </AssemblyInfo>
-      <ReturnValue>
-        <ReturnType>Azure.AI.Projects.TracesEvaluatorGenerationJobSource</ReturnType>
-      </ReturnValue>
-      <Parameters>
-        <Parameter Name="description" Type="System.String" Index="0" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentId" Type="System.String" Index="1" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentName" Type="System.String" Index="2" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="agentVersion" Type="System.String" Index="3" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="startTime" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="4" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="endTime" Type="System.Nullable&lt;System.DateTimeOffset&gt;" Index="5" FrameworkAlternate="azure-dotnet-preview" />
-        <Parameter Name="maxTraces" Type="System.Nullable&lt;System.Int32&gt;" Index="6" FrameworkAlternate="azure-dotnet-preview" />
-      </Parameters>
-      <Docs>
-        <param name="description"> Optional description of what this source represents — helps the pipeline interpret its content (e.g., 'Company refund policy document' or 'Describes the agent's core capabilities'). </param>
-        <param name="agentId"> The unique agent ID used to filter traces. Optional — when omitted, traces are filtered by `agent_name` (and `agent_version` if specified). </param>
-        <param name="agentName"> The agent name to fetch traces for. </param>
-        <param name="agentVersion"> The agent version. If not specified, traces for ALL versions of the agent are included within the time window. </param>
-        <param name="startTime"> Start of the time window (Unix timestamp in seconds) for fetching traces. </param>
-        <param name="endTime"> End of the time window (Unix timestamp in seconds). Defaults to current time. </param>
-        <param name="maxTraces"> Maximum number of traces to retrieve. </param>
-        <summary> Traces source for evaluator generation jobs — conversation traces from Application Insights. </summary>
-        <returns> A new <see cref="T:Azure.AI.Projects.TracesEvaluatorGenerationJobSource" /> instance for mocking. </returns>
+        <param name="memoryId"> The unique ID of the memory item. </param>
+        <param name="updatedAt"> The last update time of the memory item. </param>
+        <param name="scope"> The namespace that logically groups and isolates memories, such as a user ID. </param>
+        <param name="content"> The content of the memory. </param>
+        <summary> A memory item specifically containing user profile information extracted from conversations, such as preferences, interests, and personal details. </summary>
+        <returns> A new <see cref="T:Azure.AI.Projects.Memory.UserProfileMemoryItem" /> instance for mocking. </returns>
         <remarks>To be added.</remarks>
       </Docs>
     </Member>

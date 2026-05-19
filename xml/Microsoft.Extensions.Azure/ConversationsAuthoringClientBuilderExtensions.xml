@@ -13,23 +13,23 @@
   </Base>
   <Interfaces />
   <Docs>
-    <summary> Extension methods to add <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient" /> to client builder. </summary>
+    <summary> Extension methods to add <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring" /> to client builder. </summary>
     <remarks>To be added.</remarks>
   </Docs>
   <Members>
-    <Member MemberName="AddConversationAnalysisAuthoringClient&lt;TBuilder&gt;">
-      <MemberSignature Language="C#" Value="public static Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoringClient&lt;TBuilder&gt; (this TBuilder builder, Uri endpoint) where TBuilder : Azure.Core.Extensions.IAzureClientFactoryBuilderWithCredential;" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Core.Extensions.IAzureClientBuilder`2&lt;class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient, class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoringClient&lt;(class Azure.Core.Extensions.IAzureClientFactoryBuilderWithCredential) TBuilder&gt;(!!TBuilder builder, class System.Uri endpoint) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoringClient``1(``0,System.Uri)" />
-      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function AddConversationAnalysisAuthoringClient(Of TBuilder As IAzureClientFactoryBuilderWithCredential) (builder As TBuilder, endpoint As Uri) As IAzureClientBuilder(Of ConversationAnalysisAuthoringClient, ConversationAnalysisAuthoringClientOptions)" />
-      <MemberSignature Language="F#" Value="static member AddConversationAnalysisAuthoringClient : 'Builder * Uri -&gt; Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient, Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; (requires 'Builder :&gt; Azure.Core.Extensions.IAzureClientFactoryBuilderWithCredential)" Usage="Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoringClient (builder, endpoint)" />
+    <Member MemberName="AddConversationAnalysisAuthoring&lt;TBuilder&gt;">
+      <MemberSignature Language="C#" Value="public static Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoring&lt;TBuilder&gt; (this TBuilder builder, Uri endpoint) where TBuilder : Azure.Core.Extensions.IAzureClientFactoryBuilderWithCredential;" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Core.Extensions.IAzureClientBuilder`2&lt;class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring, class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoring&lt;(class Azure.Core.Extensions.IAzureClientFactoryBuilderWithCredential) TBuilder&gt;(!!TBuilder builder, class System.Uri endpoint) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoring``1(``0,System.Uri)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function AddConversationAnalysisAuthoring(Of TBuilder As IAzureClientFactoryBuilderWithCredential) (builder As TBuilder, endpoint As Uri) As IAzureClientBuilder(Of ConversationAnalysisAuthoring, ConversationAnalysisAuthoringClientOptions)" />
+      <MemberSignature Language="F#" Value="static member AddConversationAnalysisAuthoring : 'Builder * Uri -&gt; Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring, Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; (requires 'Builder :&gt; Azure.Core.Extensions.IAzureClientFactoryBuilderWithCredential)" Usage="Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoring (builder, endpoint)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Language.Conversations.Authoring</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt;</ReturnType>
+        <ReturnType>Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt;</ReturnType>
       </ReturnValue>
       <TypeParameters>
         <TypeParameter Name="TBuilder">
@@ -45,25 +45,27 @@
       <Docs>
         <typeparam name="TBuilder">To be added.</typeparam>
         <param name="builder"> The builder to register with. </param>
-        <param name="endpoint"> Supported Cognitive Services endpoint e.g., https://&lt;resource-name&gt;.api.cognitiveservices.azure.com. </param>
-        <summary> Registers a <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient" /> instance. </summary>
+        <param name="endpoint"> Service endpoint. </param>
+        <summary> Registers a <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring" /> client with the specified <see cref="T:Azure.Core.Extensions.IAzureClientBuilder`2" />. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="endpoint" /> is null. </exception>
       </Docs>
     </Member>
-    <Member MemberName="AddConversationAnalysisAuthoringClient&lt;TBuilder&gt;">
-      <MemberSignature Language="C#" Value="public static Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoringClient&lt;TBuilder&gt; (this TBuilder builder, Uri endpoint, Azure.AzureKeyCredential credential) where TBuilder : Azure.Core.Extensions.IAzureClientFactoryBuilder;" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Core.Extensions.IAzureClientBuilder`2&lt;class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient, class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoringClient&lt;(class Azure.Core.Extensions.IAzureClientFactoryBuilder) TBuilder&gt;(!!TBuilder builder, class System.Uri endpoint, class Azure.AzureKeyCredential credential) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoringClient``1(``0,System.Uri,Azure.AzureKeyCredential)" />
-      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function AddConversationAnalysisAuthoringClient(Of TBuilder As IAzureClientFactoryBuilder) (builder As TBuilder, endpoint As Uri, credential As AzureKeyCredential) As IAzureClientBuilder(Of ConversationAnalysisAuthoringClient, ConversationAnalysisAuthoringClientOptions)" />
-      <MemberSignature Language="F#" Value="static member AddConversationAnalysisAuthoringClient : 'Builder * Uri * Azure.AzureKeyCredential -&gt; Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient, Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; (requires 'Builder :&gt; Azure.Core.Extensions.IAzureClientFactoryBuilder)" Usage="Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoringClient (builder, endpoint, credential)" />
+    <Member MemberName="AddConversationAnalysisAuthoring&lt;TBuilder&gt;">
+      <MemberSignature Language="C#" Value="public static Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoring&lt;TBuilder&gt; (this TBuilder builder, Uri endpoint, Azure.AzureKeyCredential credential) where TBuilder : Azure.Core.Extensions.IAzureClientFactoryBuilder;" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Core.Extensions.IAzureClientBuilder`2&lt;class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring, class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoring&lt;(class Azure.Core.Extensions.IAzureClientFactoryBuilder) TBuilder&gt;(!!TBuilder builder, class System.Uri endpoint, class Azure.AzureKeyCredential credential) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoring``1(``0,System.Uri,Azure.AzureKeyCredential)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function AddConversationAnalysisAuthoring(Of TBuilder As IAzureClientFactoryBuilder) (builder As TBuilder, endpoint As Uri, credential As AzureKeyCredential) As IAzureClientBuilder(Of ConversationAnalysisAuthoring, ConversationAnalysisAuthoringClientOptions)" />
+      <MemberSignature Language="F#" Value="static member AddConversationAnalysisAuthoring : 'Builder * Uri * Azure.AzureKeyCredential -&gt; Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring, Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; (requires 'Builder :&gt; Azure.Core.Extensions.IAzureClientFactoryBuilder)" Usage="Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoring (builder, endpoint, credential)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Language.Conversations.Authoring</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt;</ReturnType>
+        <ReturnType>Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt;</ReturnType>
       </ReturnValue>
       <TypeParameters>
         <TypeParameter Name="TBuilder">
@@ -80,26 +82,28 @@
       <Docs>
         <typeparam name="TBuilder">To be added.</typeparam>
         <param name="builder"> The builder to register with. </param>
-        <param name="endpoint"> Supported Cognitive Services endpoint e.g., https://&lt;resource-name&gt;.api.cognitiveservices.azure.com. </param>
-        <param name="credential"> A credential used to authenticate to an Azure Service. </param>
-        <summary> Registers a <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient" /> instance. </summary>
+        <param name="endpoint"> Service endpoint. </param>
+        <param name="credential"> A credential used to authenticate to the service. </param>
+        <summary> Registers a <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring" /> client with the specified <see cref="T:Azure.Core.Extensions.IAzureClientBuilder`2" />. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
+        <exception cref="T:System.ArgumentNullException">
+          <paramref name="endpoint" /> or <paramref name="credential" /> is null. </exception>
       </Docs>
     </Member>
-    <Member MemberName="AddConversationAnalysisAuthoringClient&lt;TBuilder,TConfiguration&gt;">
-      <MemberSignature Language="C#" Value="public static Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoringClient&lt;TBuilder,TConfiguration&gt; (this TBuilder builder, TConfiguration configuration) where TBuilder : Azure.Core.Extensions.IAzureClientFactoryBuilderWithConfiguration&lt;TConfiguration&gt;;" />
-      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Core.Extensions.IAzureClientBuilder`2&lt;class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient, class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoringClient&lt;(class Azure.Core.Extensions.IAzureClientFactoryBuilderWithConfiguration`1&lt;!!TConfiguration&gt;) TBuilder, TConfiguration&gt;(!!TBuilder builder, !!TConfiguration configuration) cil managed" />
-      <MemberSignature Language="DocId" Value="M:Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoringClient``2(``0,``1)" />
-      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function AddConversationAnalysisAuthoringClient(Of TBuilder As IAzureClientFactoryBuilderWithConfiguration(Of TConfiguration), TConfiguration As IAzureClientFactoryBuilderWithConfiguration(Of TConfiguration)) (builder As TBuilder, configuration As TConfiguration) As IAzureClientBuilder(Of ConversationAnalysisAuthoringClient, ConversationAnalysisAuthoringClientOptions)" />
-      <MemberSignature Language="F#" Value="static member AddConversationAnalysisAuthoringClient : 'Builder * 'Configuration -&gt; Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient, Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; (requires 'Builder :&gt; Azure.Core.Extensions.IAzureClientFactoryBuilderWithConfiguration&lt;'Configuration&gt;)" Usage="Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoringClient (builder, configuration)" />
+    <Member MemberName="AddConversationAnalysisAuthoring&lt;TBuilder,TConfiguration&gt;">
+      <MemberSignature Language="C#" Value="public static Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoring&lt;TBuilder,TConfiguration&gt; (this TBuilder builder, TConfiguration configuration) where TBuilder : Azure.Core.Extensions.IAzureClientFactoryBuilderWithConfiguration&lt;TConfiguration&gt;;" />
+      <MemberSignature Language="ILAsm" Value=".method public static hidebysig class Azure.Core.Extensions.IAzureClientBuilder`2&lt;class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring, class Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; AddConversationAnalysisAuthoring&lt;(class Azure.Core.Extensions.IAzureClientFactoryBuilderWithConfiguration`1&lt;!!TConfiguration&gt;) TBuilder, TConfiguration&gt;(!!TBuilder builder, !!TConfiguration configuration) cil managed" />
+      <MemberSignature Language="DocId" Value="M:Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoring``2(``0,``1)" />
+      <MemberSignature Language="VB.NET" Value="&lt;Extension()&gt;&#xA;Public Function AddConversationAnalysisAuthoring(Of TBuilder As IAzureClientFactoryBuilderWithConfiguration(Of TConfiguration), TConfiguration As IAzureClientFactoryBuilderWithConfiguration(Of TConfiguration)) (builder As TBuilder, configuration As TConfiguration) As IAzureClientBuilder(Of ConversationAnalysisAuthoring, ConversationAnalysisAuthoringClientOptions)" />
+      <MemberSignature Language="F#" Value="static member AddConversationAnalysisAuthoring : 'Builder * 'Configuration -&gt; Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring, Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt; (requires 'Builder :&gt; Azure.Core.Extensions.IAzureClientFactoryBuilderWithConfiguration&lt;'Configuration&gt;)" Usage="Microsoft.Extensions.Azure.ConversationsAuthoringClientBuilderExtensions.AddConversationAnalysisAuthoring (builder, configuration)" />
       <MemberType>Method</MemberType>
       <AssemblyInfo>
         <AssemblyName>Azure.AI.Language.Conversations.Authoring</AssemblyName>
         <AssemblyVersion>1.0.0.0</AssemblyVersion>
       </AssemblyInfo>
       <ReturnValue>
-        <ReturnType>Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt;</ReturnType>
+        <ReturnType>Azure.Core.Extensions.IAzureClientBuilder&lt;Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring,Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClientOptions&gt;</ReturnType>
       </ReturnValue>
       <TypeParameters>
         <TypeParameter Name="TBuilder">
@@ -117,8 +121,8 @@
         <typeparam name="TBuilder">To be added.</typeparam>
         <typeparam name="TConfiguration">To be added.</typeparam>
         <param name="builder"> The builder to register with. </param>
-        <param name="configuration"> The configuration values. </param>
-        <summary> Registers a <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoringClient" /> instance. </summary>
+        <param name="configuration"> The configuration to use for the client. </param>
+        <summary> Registers a <see cref="T:Azure.AI.Language.Conversations.Authoring.ConversationAnalysisAuthoring" /> client with the specified <see cref="T:Azure.Core.Extensions.IAzureClientBuilder`2" />. </summary>
         <returns>To be added.</returns>
         <remarks>To be added.</remarks>
       </Docs>

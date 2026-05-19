@@ -112,7 +112,7 @@
         <summary>
              Default Audience. Use to acquire a token for authorizing requests to any Azure Storage account
             
-             Resource ID: "https://storage.azure.com/ ".
+             Resource ID: "https://storage.azure.com".
             
              If no audience is specified, this is the default value.
              </summary>

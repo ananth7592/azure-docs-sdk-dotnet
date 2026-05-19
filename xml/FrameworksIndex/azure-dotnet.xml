@@ -129,7 +129,7 @@
     <Assembly Name="Azure.ResourceManager.DataLakeAnalytics" Version="1.1.2.0" />
     <Assembly Name="Azure.ResourceManager.DataLakeStore" Version="1.1.2.0" />
     <Assembly Name="Azure.ResourceManager.DataMigration" Version="1.0.0.0" />
-    <Assembly Name="Azure.ResourceManager.DataProtectionBackup" Version="1.7.1.0" />
+    <Assembly Name="Azure.ResourceManager.DataProtectionBackup" Version="1.8.0.0" />
     <Assembly Name="Azure.ResourceManager.DataShare" Version="1.1.2.0" />
     <Assembly Name="Azure.ResourceManager.Dell.Storage" Version="1.0.0.0" />
     <Assembly Name="Azure.ResourceManager.DesktopVirtualization" Version="1.3.2.0" />
@@ -182771,6 +182771,7 @@
       <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBackupValidateContent.BackupInstance" />
     </Type>
     <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext.#ctor" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext.#ctor(Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupRetentionTag)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
@@ -182782,6 +182783,19 @@
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#AdhocBasedBackupTriggerContext&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#AdhocBasedBackupTriggerContext&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.AdhocBasedBackupTriggerContext.AdhocBackupRetentionTagInfo" />
+    </Type>
+    <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.#ctor(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#AdlsBlobBackupDatasourceParametersForAutoProtection&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#AdlsBlobBackupDatasourceParametersForAutoProtection&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#AdlsBlobBackupDatasourceParametersForAutoProtection&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#AdlsBlobBackupDatasourceParametersForAutoProtection&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#AdlsBlobBackupDatasourceParametersForAutoProtection&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDatasourceParametersForAutoProtection.AutoProtectionSettings" />
     </Type>
     <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDataSourceSettings" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDataSourceSettings">
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.AdlsBlobBackupDataSourceSettings.#ctor(System.Collections.Generic.IEnumerable{System.String})" />
@@ -182824,6 +182838,7 @@
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.ArmDataProtectionBackupModelFactory.BackupValidateRestoreContent(Azure.ResourceManager.DataProtectionBackup.Models.BackupRestoreContent)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.ArmDataProtectionBackupModelFactory.BackupVaultResourceMoveDetails(System.String,System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset},System.String,System.String)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.ArmDataProtectionBackupModelFactory.BlobBackupDataSourceSettings(System.Collections.Generic.IEnumerable{System.String})" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.ArmDataProtectionBackupModelFactory.BlobBackupRuleBasedAutoProtectionSettings(System.Boolean,System.Collections.Generic.IEnumerable{Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule})" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.ArmDataProtectionBackupModelFactory.CrossRegionRestoreDetails(Azure.Core.AzureLocation,Azure.Core.ResourceIdentifier)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.ArmDataProtectionBackupModelFactory.CrossRegionRestoreJobContent(Azure.Core.AzureLocation,Azure.Core.ResourceIdentifier,System.Guid)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.ArmDataProtectionBackupModelFactory.CrossRegionRestoreJobsContent(Azure.Core.AzureLocation,Azure.Core.ResourceIdentifier)" />
@@ -183533,6 +183548,47 @@
       <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BcdrSecurityLevel.NotSupported" />
       <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BcdrSecurityLevel.Poor" />
     </Type>
+    <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.#ctor(System.String,Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode,Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType,System.String)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionRule&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionRule&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionRule&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionRule&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionRule&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.Mode" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.ObjectType" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.Pattern" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionRule.Type" />
+    </Type>
+    <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionSettings&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionSettings&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionSettings&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionSettings&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupAutoProtectionSettings&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupAutoProtectionSettings.Enabled" />
+    </Type>
+    <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.#ctor(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupDatasourceParametersForAutoProtection&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupDatasourceParametersForAutoProtection&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupDatasourceParametersForAutoProtection&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupDatasourceParametersForAutoProtection&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupDatasourceParametersForAutoProtection&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDatasourceParametersForAutoProtection.AutoProtectionSettings" />
+    </Type>
     <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDataSourceSettings" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDataSourceSettings">
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDataSourceSettings.#ctor(System.Collections.Generic.IEnumerable{System.String})" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDataSourceSettings.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
@@ -183545,6 +183601,43 @@
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDataSourceSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupDataSourceSettings&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDataSourceSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupDataSourceSettings&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupDataSourceSettings.ContainersList" />
+    </Type>
+    <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.#ctor(System.String)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.Equals(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.Equals(System.Object)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.GetHashCode" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.op_Equality(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType,Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.op_Implicit(System.String)~Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.op_Implicit(System.String)~System.Nullable{Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType}" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.op_Inequality(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType,Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.ToString" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupPatternType.Prefix" />
+    </Type>
+    <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.#ctor(System.Boolean)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.PersistableModelCreateCore(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.PersistableModelWriteCore(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupRuleBasedAutoProtectionSettings&gt;#Create(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.System#ClientModel#Primitives#IJsonModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupRuleBasedAutoProtectionSettings&gt;#Write(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupRuleBasedAutoProtectionSettings&gt;#Create(System.BinaryData,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupRuleBasedAutoProtectionSettings&gt;#GetFormatFromOptions(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.System#ClientModel#Primitives#IPersistableModel&lt;Azure#ResourceManager#DataProtectionBackup#Models#BlobBackupRuleBasedAutoProtectionSettings&gt;#Write(System.ClientModel.Primitives.ModelReaderWriterOptions)" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleBasedAutoProtectionSettings.Rules" />
+    </Type>
+    <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.#ctor(System.String)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.Equals(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.Equals(System.Object)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.GetHashCode" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.op_Equality(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode,Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.op_Implicit(System.String)~Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.op_Implicit(System.String)~System.Nullable{Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode}" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.op_Inequality(Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode,Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode)" />
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.ToString" />
+      <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.BlobBackupRuleMode.Exclude" />
     </Type>
     <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.CopyOnExpirySetting" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.CopyOnExpirySetting">
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.CopyOnExpirySetting.#ctor" />
@@ -184169,6 +184262,7 @@
       <Member Id="P:Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupVaultPatchProperties.SecuritySettings" />
     </Type>
     <Type Name="Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupVaultProperties" Id="T:Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupVaultProperties">
+      <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupVaultProperties.#ctor" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupVaultProperties.#ctor(System.Collections.Generic.IEnumerable{Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupStorageSetting})" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupVaultProperties.JsonModelCreateCore(System.Text.Json.Utf8JsonReader@,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
       <Member Id="M:Azure.ResourceManager.DataProtectionBackup.Models.DataProtectionBackupVaultProperties.JsonModelWriteCore(System.Text.Json.Utf8JsonWriter,System.ClientModel.Primitives.ModelReaderWriterOptions)" />
